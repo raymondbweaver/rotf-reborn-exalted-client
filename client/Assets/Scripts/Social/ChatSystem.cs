@@ -19,7 +19,7 @@ namespace RotfReborn.Social
         private readonly UiInput input = new UiInput { MaxLength = 128 };
         private readonly List<ChatPiece> laid = new List<ChatPiece>();
         private EmoteTable emotes = new EmoteTable();
-        private float laidFor; private bool typing, returnDown; private int openedFrame;
+        private float laidFor; private bool typing; private int openedFrame;
         private Func<ChatPiece, float> measure;
 
         protected override void Init()
@@ -44,7 +44,7 @@ namespace RotfReborn.Social
             Color32 c = color ?? Color.black;
             Add(new ChatLine { Name = name ?? "", Text = text ?? "", TextColor = c.r << 16 | c.g << 8 | c.b });
         }
-        public void Open(string prefix = "") { typing = input.Focused = true; input.Set(prefix); returnDown = false; openedFrame = Time.frameCount; log.ResetTeller(); }
+        public void Open(string prefix = "") { typing = input.Focused = true; input.Set(prefix); openedFrame = Time.frameCount; log.ResetTeller(); }
         public void Say(string text) => Ctx.Send(new PlayerText { Text = text });
 
         private void Add(ChatLine line) { line.Time = Ctx.Now; log.Add(line, Me); }
@@ -70,6 +70,7 @@ namespace RotfReborn.Social
             if (keys.Pressed("scrollChatDown")) log.ScrollDown();
         }
 
+        internal bool Typing => typing;
         private void Close() { typing = input.Focused = false; input.Text = ""; }
 
         private void Submit()
@@ -97,12 +98,9 @@ namespace RotfReborn.Social
             var e = Event.current;
             if (input.Focused)
             {
-                // The AIR client sends when Return goes up: sending when it goes down would let its key up open the field again.
-                if ((e.keyCode == KeyCode.Return || e.keyCode == KeyCode.KeypadEnter) && Time.frameCount > openedFrame)
-                {
-                    if (e.type == EventType.KeyDown) { returnDown = true; e.Use(); }
-                    else if (e.type == EventType.KeyUp && returnDown) { e.Use(); Submit(); return; }
-                }
+                // Sent when Return goes down, so the next key plays already. Its way up would open the field again (Unity tells the GUI first, then Tick): it is spent.
+                if (e.type == EventType.KeyDown && (e.keyCode == KeyCode.Return || e.keyCode == KeyCode.KeypadEnter) && Time.frameCount > openedFrame)
+                { e.Use(); Ctx.Get<IInput>()?.Spend(13); Submit(); return; }
                 if (e.type == EventType.KeyUp && e.keyCode == KeyCode.PageUp) { log.ScrollUp(); e.Use(); }
                 if (e.type == EventType.KeyUp && e.keyCode == KeyCode.PageDown) { log.ScrollDown(); e.Use(); }
             }

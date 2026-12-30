@@ -20,7 +20,7 @@ namespace RotfReborn.Controls
         private readonly List<int> held = new List<int>(), down = new List<int>(), up = new List<int>();
         private bool left, right, forward, back, rotateLeft, rotateRight, mouseDown, autofire, specialDown;
         private bool playerEnabled = true, hotKeysEnabled = true, typing, captured, focused = true;
-        private int repeatCode, repeatAt; private float wheel;
+        private int repeatCode, repeatAt, spent; private float wheel;
         private IOptions options; private MovementSystem movement; private ICombat combat; private IWorldView view;
 
         protected override void Init() { Ctx.Provide<IInput>(this); }
@@ -58,6 +58,8 @@ namespace RotfReborn.Controls
             SetPlayerMovement();
         }
 
+        public void Spend(int code) => spent = code;
+
         /// <summary>F1 to F12 and Insert work while a text field has the focus.</summary>
         private static bool WhileTyping(int code) => code >= 112 && code <= 123 || code == 45;
 
@@ -65,10 +67,10 @@ namespace RotfReborn.Controls
         {
             down.Clear(); up.Clear(); wheel = UnityEngine.Input.mouseScrollDelta.y;
             if (wheel != 0 && KeyCodes.Held(17) && (options?.Get("MouseWheelMScale", true) ?? true)) { if (Ctx.Screen == Screen.Game && !InOptions && Application.isFocused) ZoomBy(wheel > 0 ? 1 : -1); wheel = 0; }
-            if (Application.isFocused != focused) { focused = Application.isFocused; if (!focused) { Clear(); held.Clear(); repeatCode = 0; } } // onDeactivate
+            if (Application.isFocused != focused) { focused = Application.isFocused; if (!focused) { Clear(); held.Clear(); repeatCode = spent = 0; } } // onDeactivate
             if (!focused) return;
             for (int i = held.Count - 1; i >= 0; i--)
-                if (!KeyCodes.Held(held[i])) { int code = held[i]; held.RemoveAt(i); if (repeatCode == code) repeatCode = 0; up.Add(code); if (!InOptions) KeyUp(code); }
+                if (!KeyCodes.Held(held[i])) { int code = held[i]; held.RemoveAt(i); if (repeatCode == code) repeatCode = 0; if (spent == code) spent = 0; else up.Add(code); if (!InOptions) KeyUp(code); }
             if (UnityEngine.Input.anyKeyDown)
                 foreach (int code in KeyCodes.Known)
                     if (KeyCodes.Down(code)) { if (!held.Contains(code)) held.Add(code); repeatCode = code; repeatAt = now + RepeatDelay; KeyDown(code); }

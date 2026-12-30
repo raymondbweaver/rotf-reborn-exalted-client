@@ -208,6 +208,8 @@ namespace RotfReborn
         bool PlayerEnabled { get; set; } bool HotKeysEnabled { get; set; }
         /// <summary>mui_.clearInput: every held key and the mouse button count as released.</summary>
         void Clear();
+        /// <summary>The key (Flash code) that is down has done its work: letting it go is not reported.</summary>
+        void Spend(int code);
     }
 
     /// <summary>

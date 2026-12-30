@@ -10,16 +10,18 @@ namespace RotfReborn.Social
     /// -socialdemo chat|trade|invite|request|menu|group|guild|manage|board|create|popup|arena, with -replay: shows a window no capture has, from made-up packets.
     /// Together with -shot file.png ms (UiDemo) it makes a picture to lay beside the video.
     /// -socialdemo selftest types and clicks through the chat, a trade, an invite and a menu; the replay server then lists what was sent.
+    /// -socialdemo keys only watches: it logs each time the chat field opens or shuts, somebody else gets the keys, or the player begins or stops to walk (tools/side/keys.ps1 presses real keys).
     /// </summary>
     [GameSystem(5)]
     public sealed class SocialDemo : GameSystem
     {
         private static readonly string what = Environment.GetCommandLineArgs() is string[] a && Array.IndexOf(a, "-socialdemo") is int i && i >= 0 && i + 1 < a.Length ? a[i + 1] : null;
-        private int at = -1; private bool done;
+        private int at = -1; private bool done; private string seen;
 
         public override void Tick(int now, int dt)
         {
             if (what == null || done || !(Ctx.Get<ISession>()?.InWorld ?? false) || Ctx.Screen != Screen.Game || Ctx.World.Player == null) return;
+            if (what == "keys") { Watch(); return; }
             if (at < 0) at = now + 1500; if (now < at) return;
             done = true;
             if (what == "selftest") { test = Test().GetEnumerator(); return; }
@@ -42,6 +44,12 @@ namespace RotfReborn.Social
                 case "arena": Ctx.World.Info.Name = "Arena"; Ctx.Packets.Raise(new ImminentArenaWave { CurrentState = 1, Wave = 3 }); break;
                 case "popup": Ctx.Packets.Raise(new PopupNotification { Name = "Legendary" }); break;
             }
+        }
+
+        private void Watch()
+        {
+            var keys = Ctx.Get<IInput>() as Controls.InputSystem; string is_ = $"focus {Application.isFocused}, chat {((Ctx.Get<IChat>() as ChatSystem)?.Typing == true ? "open" : "shut")}, keys to {(keys?.Captured == true ? "text" : "game")}, walk {keys?.Analog}, look {World3D.FirstPerson.Looking}";
+            if (is_ != seen) { seen = is_; Debug.Log("keys: frame " + Time.frameCount + ": " + is_); }
         }
 
         // ---- selftest: one step per repaint; each runs events of its own through the real windows

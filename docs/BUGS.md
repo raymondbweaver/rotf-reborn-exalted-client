@@ -4,9 +4,16 @@ One entry each: what was seen, by whom, in which view, what is known, what becam
 
 | No | Reported | View | What was seen | State |
 |---|---|---|---|---|
+| 4 | 2026-12-30, play test of v2 | all | Enter sends the chat line, but the chat field stays open and the keys keep typing. | mended in v2.1, seen with real key presses from above and in first person |
 | 3 | 2026-12-30, a player | the dungeon Illusion; perhaps 3D | "Uvuewe boss sometimes disappears and starts lagging, and all boss illusions too can't see and bunch of lags." (There is also a realm boss `uvuvwevwevwe`.) | rebuilt as a scene; bosses were buried under their own shots: mended. The lag: this fight is drawn faster since v2 (3D 188 fps where it was 129 to 161, Magic 552 where it was 281 to 346, with three times the shots, on one fast laptop). The server's own fight has not been seen: to be confirmed by the player |
 | 2 | 2026-12-30, a player | Magic (flat, with real shots) | Some bosses disappear; in the 3D view they are there. | cause found and mended 2026-12-30, seen in a test; to be confirmed by the player |
 | 1 | 2026-12-30, a player | Classic (Normal, flat) | In the realm tiles begin to show the wrong tile, after some time of play. | very likely the same cause, mended 2026-12-30; to be confirmed by the player |
+
+## 4: the chat field that stayed open
+The field sent and closed when Enter went up. Unity hands a key to the GUI before the game's own `Tick` of the same frame, so `Tick` found the field closed, saw the same Enter go up, which is also the key that opens the chat, and opened
+it again in the next frame. Now the line goes out when Enter goes down, and that Enter's way up is not reported to anybody (`IInput.Spend`). A key pressed right after it plays already.
+Test: `tools/side/keys.ps1 -Out _local/keys` presses real keys in the real game: before, the field was open again one frame later and W wrote into it; after, W walks.
+The plain client (`main`, the owner's zip) has the same fault.
 
 ## 3: the Illusion fight
 The dungeon `Illusion` has four bosses of its own (`Breathing`, `Smashing`, `Flying` and `Shadow Encounter`, 0x8291 to 0x8294); their shots live ten seconds, so very many are in the air. What the server does there is not known
