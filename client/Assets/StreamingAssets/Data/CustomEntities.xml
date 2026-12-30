@@ -1,0 +1,6491 @@
+<Objects>
+	<Object type="0x4972" id="InvisDecoy">
+		<Class>Character</Class>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<Friendly/>
+		<CanUseTexes/>
+		<NoMiniMap/>
+	</Object>
+	<Object type="0x4973" id="Pirate Ally">
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rBeach</File>
+			<Index>1</Index>
+		</AnimatedTexture>
+		<Size>100</Size>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Projectile id="0">
+			<ObjectId>Blade</ObjectId>
+			<Damage>250</Damage>
+			<Speed>80</Speed>
+			<LifetimeMS>300</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x1554" id="Thessal Dropper">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>lofiObjBig</File>
+			<Index>0xb6</Index>
+		</Texture>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<XpMult>0</XpMult>
+		<Size>0</Size>
+		<NoMiniMap/>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x0731" id="Ocean Vent">
+		<Class>GameObject</Class>
+		<DrawOnGround/>
+		<Effect>Vent</Effect>
+		<Texture>
+			<File>lofiEnvironment2</File>
+			<Index>0x26</Index>
+		</Texture>
+	</Object>
+	<Object type="0x4977" id="Sea Slurp Home">
+		<Group>Ocean Trench</Group>
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>lofiChar216x8</File>
+			<Index>0x1b</Index>
+		</Texture>
+		<AltTexture id="1">
+			<Texture>
+				<File>lofiEnvironment2</File>
+				<Index>0x6d</Index>
+			</Texture>
+		</AltTexture>
+		<HitSound>monster/trees_hit</HitSound>
+		<DeathSound>monster/stone_walls_hit</DeathSound>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<XpMult>1.5</XpMult>
+		<Projectile id="0">
+			<ObjectId>Oryx Insect Sting</ObjectId>
+			<Speed>65</Speed>
+			<Damage>55</Damage>
+			<Size>100</Size>
+			<LifetimeMS>1000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Oryx Insect Sting Status</ObjectId>
+			<Speed>50</Speed>
+			<Damage>60</Damage>
+			<Size>120</Size>
+			<LifetimeMS>1000</LifetimeMS>
+		</Projectile>
+		<Size>120</Size>
+		<Defense>40</Defense>
+	</Object>
+	<Object type="0x4978" id="invisible Spawner">
+		<Class>Character</Class>
+		<Enemy />
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<NoMiniMap />
+		<XpMult>0.0</XpMult>
+		<StasisImmune />
+	</Object>
+	<Object type="0x495d" id="Hermit portal maker">
+		<Class>Character</Class>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<NoMiniMap />
+		<Size>0</Size>
+		<XpMult>0.0</XpMult>
+		<StasisImmune />
+	</Object>
+	<Object type="0x4979" id="InnerSanctum Task Master">
+		<Class>Character</Class>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<NoMiniMap />
+		<Size>0</Size>
+		<XpMult>0.0</XpMult>
+		<StasisImmune />
+	</Object>
+	<Object type="0x4780" id="ic Loot Balloon">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>lofiObj3</File>
+			<Index>0x466</Index>
+		</Texture>
+		<MaxHitPoints>45000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Size>160</Size>
+		<Exp>0</Exp>
+		<StasisImmune/>
+		<TrackLoot/>
+	</Object>
+	<Object id="Japanese Sign" type="0x9000">
+		<Class>GameObject</Class>
+		<Model>Japanese Sign</Model>
+		<Texture>
+			<File>customUV128x128</File>
+			<Index>0</Index>
+		</Texture>
+		<Static/>
+		<NoMiniMap/>
+		<ShadowSize>0</ShadowSize>
+	</Object>
+	<Object type="0x8280" id="Firebreather">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>26</Index>
+		</AnimatedTexture>
+		<Size>160</Size>
+		<MaxHitPoints>60000</MaxHitPoints>
+		<HitSound>monster/skeletons_hit</HitSound>
+		<DeathSound>monster/skeletons_death</DeathSound>
+		<Defense>20</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>FBShot3</ObjectId>
+			<Speed>110</Speed>
+			<Damage>135</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>FBShot2</ObjectId>
+			<Speed>80</Speed>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+			<MultiHit />
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>FBShot1</ObjectId>
+			<Speed>180</Speed>
+			<Damage>50</Damage>
+			<ConditionEffect duration="1.4">Dazed</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<PerRealmMax>1</PerRealmMax>
+	</Object>
+	<Object type="0x8281" id="Riverborn">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>27</Index>
+		</AnimatedTexture>
+		<ParalyzeImmune />
+		<HitSound>monster/skeletons_hit</HitSound>
+		<DeathSound>monster/skeletons_death</DeathSound>
+		<Size>160</Size>
+		<MaxHitPoints>49000</MaxHitPoints>
+		<Defense>15</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>RBShot1</ObjectId>
+			<Speed>200</Speed>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<MultiHit/>
+			<Damage>80</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>RBShot2</ObjectId>
+			<Speed>125</Speed>
+			<ConditionEffect duration="5">Blind</ConditionEffect>
+			<Damage>120</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>RBShot3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>130</Damage>
+			<ConditionEffect duration="4">Sick</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>RBShot4</ObjectId>
+			<Speed>90</Speed>
+			<Damage>280</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<PerRealmMax>1</PerRealmMax>
+	</Object>
+	<Object type="0x8282" id="Shadowscale">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>28</Index>
+		</AnimatedTexture>
+		<DazedImmune />
+		<ParalyzeImmune />
+		<HitSound>monster/skeletons_hit</HitSound>
+		<DeathSound>monster/skeletons_death</DeathSound>
+		<Size>160</Size>
+		<MaxHitPoints>58250</MaxHitPoints>
+		<Defense>0</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>SC Shot Long</ObjectId>
+			<Speed>150</Speed>
+			<Damage>100</Damage>
+			<Size>150</Size>
+			<ConditionEffect duration="5">Hallucinating</ConditionEffect>
+			<LifetimeMS>900</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>SC Shot Wide</ObjectId>
+			<Speed>60</Speed>
+			<Size>160</Size>
+			<Damage>380</Damage>
+			<ConditionEffect duration="10">Stunned</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SC Shot Long</ObjectId>
+			<Speed>210</Speed>
+			<ConditionEffect duration="1">Unstable</ConditionEffect>
+			<Damage>40</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Size>150</Size>
+		</Projectile>
+		<PerRealmMax>1</PerRealmMax>
+	</Object>
+	<Object type="0x8283" id="Treesmasher">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>29</Index>
+		</AnimatedTexture>
+		<HitSound>monster/skeletons_hit</HitSound>
+		<DeathSound>monster/skeletons_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>46000</MaxHitPoints>
+		<Defense>100</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>TM Shot Big</ObjectId>
+			<Speed>125</Speed>
+			<Damage>90</Damage>
+			<ConditionEffect duration="4">Weak</ConditionEffect>
+			<Size>130</Size>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TM Shot Small</ObjectId>
+			<Speed>125</Speed>
+			<Damage>125</Damage>
+			<ConditionEffect duration="5">Unstable</ConditionEffect>
+			<Size>130</Size>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<PerRealmMax>1</PerRealmMax>
+	</Object>
+	<Object type="0x8284" id="Treesmasher Ball">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x121</Index>
+		</Texture>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Projectile id="0">
+			<ObjectId>TM Shot Dark</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit />
+			<Damage>40</Damage>
+			<ConditionEffect duration="1">Hallucinating</ConditionEffect>
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+			<Size>130</Size>
+			<LifetimeMS>1100</LifetimeMS>
+		</Projectile>
+		<Size>150</Size>
+	</Object>
+	<Object type="0x8285" id="uvuvwevwevwe">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>24</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>42000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Size>100</Size>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StunImmune />
+		<DazedImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/goblins_death</DeathSound>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>UV Spear</ObjectId>
+			<Speed>50</Speed>
+			<ArmorPiercing />
+			<Damage>280</Damage>
+			<Size>105</Size>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>UV Coconut</ObjectId>
+			<Damage>100</Damage>
+			<Speed>90</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<Size>90</Size>
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+			<ConditionEffect duration="2">Quiet</ConditionEffect>
+			<Amplitude>1.5</Amplitude>
+			<Frequency>3</Frequency>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>UV Circle</ObjectId>
+			<Speed>50</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>7000</LifetimeMS>
+			<Size>90</Size>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<ConditionEffect duration="2">Confused</ConditionEffect>
+			<Amplitude>1.5</Amplitude>
+			<Frequency>3</Frequency>
+		</Projectile>
+		<PerRealmMax>1</PerRealmMax>
+	</Object>
+	<Object type="0x8286" id="Pulse">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>7</Index>
+		</AnimatedTexture>
+		<Size>90</Size>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<MaxHitPoints>53000</MaxHitPoints>
+		<Defense>75</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>TOT Dirt</ObjectId>
+			<Speed>60</Speed>
+			<Damage>140</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<Amplitude>0.8</Amplitude>
+			<Frequency>0.5</Frequency>
+			<Size>145</Size>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TOT Shot</ObjectId>
+			<Speed>20</Speed>
+			<Damage>60</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<Size>75</Size>
+			<ConditionEffect duration="1">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TOT Ghost</ObjectId>
+			<Speed>30</Speed>
+			<Damage>80</Damage>
+			<LifetimeMS>8000</LifetimeMS>
+			<Amplitude>0.2</Amplitude>
+			<Frequency>10</Frequency>
+			<Size>55</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x8287" id="Warbringer">
+		<Class>Character</Class>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>5</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>55000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>WB Long Shot</ObjectId>
+			<Speed>85</Speed>
+			<Damage>140</Damage>
+			<Size>90</Size>
+			<LifetimeMS>1300</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>WB Flag Shot</ObjectId>
+			<Speed>175</Speed>
+			<Damage>75</Damage>
+			<Size>90</Size>
+			<LifetimeMS>250</LifetimeMS>
+			<Amplitude>0.5</Amplitude>
+			<Frequency>1.20</Frequency>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>WB White Shot</ObjectId>
+			<Speed>70</Speed>
+			<Damage>160</Damage>
+			<Size>85</Size>
+			<LifetimeMS>2800</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x8288" id="God of Reptilians">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>30</Index>
+		</AnimatedTexture>
+		<HitSound>monster/sprite_god_hit</HitSound>
+		<DeathSound>monster/sprite_god_death</DeathSound>
+		<Size>190</Size>
+		<MaxHitPoints>56000</MaxHitPoints>
+		<StasisImmune />
+		<Defense>35</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax><Amplitude>1</Amplitude>
+		<Projectile id="0">
+			<ObjectId>GOR Star Shot</ObjectId>
+			<Speed>100</Speed>
+			<Size>120</Size>
+			<Damage>50</Damage>
+			<LifetimeMS>7000</LifetimeMS>
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>GOR Small Shot</ObjectId>
+			<Size>110</Size>
+			<Speed>90</Speed>
+			<ArmorPiercing />
+			<Damage>125</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>GOR Medium Shot</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>65</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<Amplitude>1.8</Amplitude>
+			<Frequency>5</Frequency>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>GOR Big Shot</ObjectId>
+			<Size>120</Size>
+			<Speed>190</Speed>
+			<Damage>45</Damage>
+			<LifetimeMS>7000</LifetimeMS>
+			<ConditionEffect duration="10">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>GOR Shot</ObjectId>
+			<Speed>100</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>7000</LifetimeMS>
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8289" id="Mysterious Card">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>50</Index>
+		</AnimatedTexture>
+		<HitSound>monster/slimes_hit</HitSound>
+		<DeathSound>monster/slimes_death</DeathSound>
+		<Size>200</Size>
+		<StunImmune />
+		<ParalyzeImmune />
+		<MaxHitPoints>62000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>MC Black</ObjectId>
+			<Speed>20</Speed>
+			<Damage>500</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>120</Size>
+			<ArmorPiercing />
+			<ConditionEffect duration="10">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>MC Red</ObjectId>
+			<Speed>100</Speed>
+			<Damage>225</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Size>120</Size>
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>MC Multi Card</ObjectId>
+			<Speed>95</Speed>
+			<Size>95</Size>
+			<Damage>100</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>MC Card</ObjectId>
+			<Speed>100</Speed>
+			<Size>100</Size>
+			<Damage>50</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x828A" id="Suspicious Looking Dragon">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0</Index>
+		</Texture>
+		<AltTexture id="1">
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="2">
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x01</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="3">
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x02</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="4">
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x03</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="5">
+			<AnimatedTexture>
+				<File>custom16x16chars</File>
+				<Index>22</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<HitSound>monster/dragons_hit</HitSound>
+		<DeathSound>monster/dragons_death</DeathSound>
+		<Size>200</Size>
+		<MaxHitPoints>42000</MaxHitPoints>
+		<Defense>40</Defense>
+		<StasisImmune />
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>SLD Small Shot</ObjectId>
+			<Speed>90</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<MultiHit />
+			<Size>100</Size>
+			<ConditionEffect duration="3">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>SLD Big Shot</ObjectId>
+			<Speed>120</Speed>
+			<Damage>160</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<Size>100</Size>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SLD Medium Shot</ObjectId>
+			<Speed>150</Speed>
+			<Damage>270</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<Size>100</Size>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x828B" id="Realm Giant">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>23</Index>
+		</AnimatedTexture>
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>300</Size>
+		<MaxHitPoints>95000</MaxHitPoints>
+		<Defense>55</Defense>
+		<StasisImmune />
+		<ParalyzeImmune />
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>RG Circle Bullet</ObjectId>
+			<Damage>100</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>3000</LifetimeMS>
+			<ArmorPiercing />
+			<MultiHit />
+			<ConditionEffect duration="3">Stunned</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>RG Star Bullet</ObjectId>
+			<Damage>125</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>3000</LifetimeMS>
+			<ArmorPiercing />
+			<MultiHit />
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x828C" id="Mad Jester">
+		<DisplayId>Mad Jester</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>25</Index>
+		</AnimatedTexture>
+		<HitSound>monster/skeletons_hit</HitSound>
+		<DeathSound>monster/skeletons_death</DeathSound>
+		<Size>125</Size>
+		<MaxHitPoints>80000</MaxHitPoints>
+		<Defense>10</Defense>
+		<StasisImmune />
+		<ParalyzeImmune />
+		<DazedImmune />
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<StasisImmune/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="0">
+			<ObjectId>MJ Green Ball</ObjectId>
+			<Speed>90</Speed>
+			<Damage>190</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>MJ Purple Ball</ObjectId>
+			<Speed>110</Speed>
+			<ArmorPiercing />
+			<Damage>90</Damage>
+			<ConditionEffect duration="5">Stunned</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>MJ Green Arrow</ObjectId>
+			<Speed>150</Speed>
+			<ConditionEffect duration="5">Quiet</ConditionEffect>
+			<MultiHit />
+			<Damage>90</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>MJ Purple Arrow</ObjectId>
+			<Speed>80</Speed>
+			<Damage>40</Damage>
+			<ConditionEffect duration="5">Unstable</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>MJ Purple Arrow</ObjectId>
+			<Speed>150</Speed>
+			<Damage>40</Damage>
+			<ConditionEffect duration="5">Unstable</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x828D" id="Cookie Monster">
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>55</Index>
+		</AnimatedTexture>
+		<ParalyzeImmune />
+		<StasisImmune />
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Size>125</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Exp>10000</Exp>
+		<Hero/>
+		<Quest/>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<StasisImmune/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<PerRealmMax>1</PerRealmMax>
+		<Projectile id="1">
+			<ObjectId>CM Chocolate Bullet</ObjectId>
+			<Speed>55</Speed>
+			<Size>110</Size>
+			<Damage>90</Damage>
+			<ArmorPiercing/>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>CM Pink Bullet</ObjectId>
+			<Damage>130</Damage>
+			<Speed>30</Speed>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+			<Amplitude>3.8</Amplitude>
+			<Frequency>2.6</Frequency>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>CM Brown Bullet</ObjectId>
+			<Speed>30</Speed>
+			<Size>120</Size>
+			<Damage>170</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x828E" id="The Asgard Guardian">
+		<Enemy />
+		<StasisImmune/>
+		<Class>Character</Class>
+		<Quest />
+		<Hero/>
+		<Encounter/>
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>48</Index>
+		</AnimatedTexture>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>95000</MaxHitPoints>
+		<StasisImmune />
+		<DazedImmune />
+		<ParalyzeImmune />
+		<Defense>38</Defense>
+		<Projectile id="1">
+			<ObjectId>AG B 3</ObjectId>
+			<Speed>120</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>AG B 2</ObjectId>
+			<Speed>75</Speed>
+			<Damage>250</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<ArmorPiercing />
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>AG B 1</ObjectId>
+			<Speed>25</Speed>
+			<Damage>480</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>AG B 4</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>700</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8291" id="Breathing Encounter">
+		<Enemy />
+		<Quest />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>57</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>26000</MaxHitPoints>
+		<XpGain>3500</XpGain>
+		<Defense>50</Defense>
+		<StasisImmune />
+		<Size>160</Size>
+		<StunImmune />
+		<Projectile id="1">
+			<ObjectId>Illusion Proj 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Illusion Proj 3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Illusion Proj 4</ObjectId>
+			<Speed>150</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Illusion Proj 1</ObjectId>
+			<Speed>60</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8292" id="Smashing Encounter">
+		<Enemy />
+		<Quest />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>58</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>45000</MaxHitPoints>
+		<XpGain>3500</XpGain>
+		<Defense>50</Defense>
+		<StasisImmune />
+		<DazedImmune />
+		<Size>160</Size>
+		<Projectile id="1">
+			<ObjectId>Illusion Proj 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Illusion Proj 3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Illusion Proj 4</ObjectId>
+			<Speed>150</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Illusion Proj 1</ObjectId>
+			<Speed>60</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8293" id="Flying Encounter">
+		<Enemy />
+		<Quest />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>60</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>19000</MaxHitPoints>
+		<XpGain>3500</XpGain>
+		<Defense>50</Defense>
+		<Size>160</Size>
+		<StasisImmune />
+		<ParalyzeImmune />
+		<Flying />
+		<Projectile id="1">
+			<ObjectId>Illusion Proj 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Illusion Proj 3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Illusion Proj 4</ObjectId>
+			<Speed>150</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Illusion Proj 1</ObjectId>
+			<Speed>60</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8294" id="Shadow Encounter">
+		<Enemy />
+		<Quest />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>59</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>30000</MaxHitPoints>
+		<XpGain>3500</XpGain>
+		<Defense>50</Defense>
+		<DazedImmune />
+		<ParalyzeImmune />
+		<StunImmune />
+		<Size>160</Size>
+		<Projectile id="1">
+			<ObjectId>Illusion Proj 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Illusion Proj 3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Illusion Proj 4</ObjectId>
+			<Speed>150</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Illusion Proj 1</ObjectId>
+			<Speed>60</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>10000</LifetimeMS>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x8295" id="Lucky Box Spawner">
+		<Class>Character</Class>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x8296" id="Craig, the Worst Nightmare">
+		<Class>Character</Class>
+		<Enemy/>
+		<StasisImmune/>
+		<ForceDamageIndicator/>
+		<AnimatedTexture>
+			<File>chars8x8rMid</File>
+			<Index>0x02</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>90000</MaxHitPoints>
+		<Exp>10000</Exp>
+		<Defense>55</Defense>
+		<Hero/>
+		<HealthBarBoss/>
+		<God/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Size>200</Size>
+		<Projectile id="0">
+			<ObjectId>Silver Shield</ObjectId>
+			<Damage>160</Damage>
+			<Speed>120</Speed>
+			<LifetimeMS>180</LifetimeMS>
+			<ConditionEffect duration="1.5">Stunned</ConditionEffect>
+			<Size>120</Size>
+			<Boomerang/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Purple Boomerang</ObjectId>
+			<Damage>123</Damage>
+			<Speed>60</Speed>
+			<Size>120</Size>
+			<LifetimeMS>5000</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x8297" id="Ortar">
+		<Class>Character</Class>
+		<Enemy/>
+		<Quest />
+		<StasisImmune/>
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>9</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>262000</MaxHitPoints>
+		<Defense>45</Defense>
+		<DazedImmune />
+		<Exp>10000</Exp>
+		<Defense>55</Defense>
+		<Hero/>
+		<HealthBarBoss/>
+		<God/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Size>100</Size>
+		<Projectile id="1">
+			<ObjectId>TOrtar Troll's Spit Proj</ObjectId>
+			<Speed>80</Speed>
+			<Damage>300</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<Size>125</Size>
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TOrtar Hornshot Proj</ObjectId>
+			<Speed>140</Speed>
+			<Damage>490</Damage>
+			<LifetimeMS>2900</LifetimeMS>
+			<Frequency>1</Frequency>
+			<Size>200</Size>
+			<ConditionEffect duration="4">Stunned</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TOrtar Power of the Enchantment Proj</ObjectId>
+			<Speed>40</Speed>
+			<Damage>210</Damage>
+			<LifetimeMS>6600</LifetimeMS>
+			<Amplitude>2</Amplitude>
+			<Frequency>3</Frequency>
+			<Size>80</Size>
+			<MultiHit />
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>460</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x8298" id="L. Bandito">
+		<Enemy />
+		<Class>Character</Class>
+		<Quest />
+		<StasisImmune/>
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>65</Index>
+		</AnimatedTexture>
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>125</Size>
+		<MaxHitPoints>210000</MaxHitPoints>
+		<ArmorBreakImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<Defense>80</Defense>
+		<Projectile id="1">
+			<ObjectId>LBandito Proj 1</ObjectId>
+			<Speed>70</Speed>
+			<Damage>160</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="2">Quiet</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x8299" id="L. Bandito's Explosive">
+		<Enemy />
+		<Class>Character</Class>
+		<NoMiniMap />
+		<StasisImmune/>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0cc</Index>
+		</Texture>
+		<Size>150</Size>
+		<MaxHitPoints>99999</MaxHitPoints>
+		<Defense>0</Defense>
+		<XpGain>0</XpGain>
+		<Projectile id="1">
+			<ObjectId>LBandito Proj 2</ObjectId>
+			<Speed>160</Speed>
+			<MultiHit />
+			<Damage>115</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>LBandito Proj 3</ObjectId>
+			<Speed>80</Speed>
+			<MultiHit />
+			<Damage>230</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x829A" id="Cracked Core">
+		<Enemy />
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Quest />
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>47</Index>
+		</AnimatedTexture>
+		<HitSound>monster/sprite_god_hit</HitSound>
+		<DeathSound>monster/sprite_god_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>265000</MaxHitPoints>
+		<StasisImmune />
+		<DazedImmune />
+		<Defense>60</Defense>
+		<Projectile id="1">
+			<ObjectId>SF CC 1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>150</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SF CC 2</ObjectId>
+			<Speed>80</Speed>
+			<Damage>270</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SF CC 3</ObjectId>
+			<Speed>60</Speed>
+			<Damage>340</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x829B" id="Coreling">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x16c</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x16d</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x16c</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>500</MaxHitPoints>
+		<Defense>150</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>150</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x829C" id="Gem Gem">
+		<Enemy />
+		<Quest />
+		<StasisImmune/>
+		<Level>20</Level>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x0a</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>85</Size>
+		<MaxHitPoints>165000</MaxHitPoints>
+		<Defense>115</Defense>
+		<DazedImmune />
+		<Projectile id="1">
+			<ObjectId>TGemGem Sharp Gem Slash Proj</ObjectId>
+			<Speed>40</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Size>160</Size>
+			<MultiHit />
+		</Projectile>
+		<DisplayId>Gem Gem</DisplayId>
+	</Object>
+	<Object type="0x829d" id="TGem Gem Green">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x26c</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>400</MaxHitPoints>
+		<Defense>60</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>180</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x829e" id="TGem Gem Pink">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x26d</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>380</MaxHitPoints>
+		<Defense>40</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>200</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x829f" id="TGem Gem Orange">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x26e</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>420</MaxHitPoints>
+		<Defense>70</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>160</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82A0" id="TGem Gem Blue">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x26f</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>420</MaxHitPoints>
+		<Defense>80</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>180</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82A1" id="TGem Gem Purple">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25f</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>370</MaxHitPoints>
+		<Defense>30</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>200</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82A2" id="TGem Gem Red">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25e</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>390</MaxHitPoints>
+		<Defense>50</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>220</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82A3" id="Zucc">
+		<Enemy />
+		<StasisImmune/>
+		<Class>Character</Class>
+		<Quest />
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>56</Index>
+		</AnimatedTexture>
+		<HitSound>monster/sprite_god_hit</HitSound>
+		<DeathSound>monster/sprite_god_death</DeathSound>
+		<Size>125</Size>
+		<MaxHitPoints>180000</MaxHitPoints>
+		<ParalyzeImmune />
+		<Defense>100</Defense>
+		<Projectile id="1">
+			<ObjectId>Zucc Proj 1</ObjectId>
+			<Speed>110</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="2">Quiet</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Zucc Proj 2</ObjectId>
+			<Damage>135</Damage>
+			<Speed>125</Speed>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="2">Dazed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Zucc Proj 3</ObjectId>
+			<Speed>80</Speed>
+			<Damage>280</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Amplitude>1</Amplitude>
+			<Frequency>2</Frequency>
+			<MultiHit />
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Zucc Proj 4</ObjectId>
+			<Speed>80</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82A4" id="Stonetaker">
+		<Enemy />
+		<Quest />
+		<StasisImmune/>
+		<Level>20</Level>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x08</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>212000</MaxHitPoints>
+		<Defense>120</Defense>
+		<StasisImmune />
+		<DazedImmune />
+		<Projectile id="1">
+			<ObjectId>TStonetaker Rain of Rocks Proj</ObjectId>
+			<Speed>80</Speed>
+			<Damage>180</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Size>125</Size>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TStonetaker Stonetaker's Anger Proj</ObjectId>
+			<Speed>30</Speed>
+			<Damage>220</Damage>
+			<LifetimeMS>9000</LifetimeMS>
+			<Frequency>1</Frequency>
+			<Size>175</Size>
+			<ConditionEffect duration="1">Stunned</ConditionEffect>
+			<ConditionEffect duration="4">Slowed</ConditionEffect>
+		</Projectile>
+		<DisplayId>Stonetaker</DisplayId>
+	</Object>
+	<Object type="0x82A5" id="TStonetaker Boulder">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25c</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>160</Size>
+		<StasisImmune/>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>1</MaxHitPoints>
+		<Defense>0</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>300</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="4">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TStonetaker Boulder Throw Proj</ObjectId>
+			<Speed>90</Speed>
+			<Damage>185</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<Size>175</Size>
+			<MultiHit />
+			<ArmorPiercing />
+		</Projectile>
+	</Object>
+	<Object type="0x82A6" id="Arcanica">
+		<Enemy />
+		<Class>Character</Class>
+		<Quest />
+		<Level>20</Level>
+		<StasisImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x06</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>85</Size>
+		<MaxHitPoints>115000</MaxHitPoints>
+		<Defense>90</Defense>
+		<Projectile id="1">
+			<ObjectId>TArcanica Arcane Beam Proj</ObjectId>
+			<Speed>60</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>1750</LifetimeMS>
+			<Size>230</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TArcanica Mana Extraction Proj</ObjectId>
+			<Speed>40</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Amplitude>4</Amplitude>
+			<Frequency>0.4</Frequency>
+			<Boomerang />
+			<ConditionEffect duration="4">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TArcanica Arcane Slash Proj</ObjectId>
+			<Speed>80</Speed>
+			<Damage>180</Damage>
+			<LifetimeMS>2800</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing />
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TArcanica Arcane Rush Proj</ObjectId>
+			<Speed>40</Speed>
+			<Damage>140</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Amplitude>0.2</Amplitude>
+			<Frequency>4</Frequency>
+			<PassesCover />
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>480</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+		<DisplayId>Arcanica</DisplayId>
+	</Object>
+	<Object type="0x82A7" id="Spikeflower">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x13</Index>
+		</AnimatedTexture>
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>495</MaxHitPoints>
+		<Defense>45</Defense>
+		<Projectile id="0">
+			<ObjectId>SF ShadowProj 1</ObjectId>
+			<Damage>115</Damage>
+			<Speed>95</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+		</Projectile>
+		<XpGain>550</XpGain>
+	</Object>
+	<Object type="0x82A8" id="Rockwater Shellkin">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x14</Index>
+		</AnimatedTexture>
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>375</MaxHitPoints>
+		<Defense>65</Defense>
+		<Projectile id="0">
+			<ObjectId>SF ShadowProj 2</ObjectId>
+			<Damage>180</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>400</LifetimeMS>
+			<ArmorPiercing />
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+		</Projectile>
+		<XpGain>550</XpGain>
+	</Object>
+	<Object type="0x82A9" id="Dirtsnail">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x15</Index>
+		</AnimatedTexture>
+		<HitSound>monster/undead_dwarves_hit</HitSound>
+		<DeathSound>monster/undead_dwarves_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>650</MaxHitPoints>
+		<Defense>55</Defense>
+		<Projectile id="0">
+			<ObjectId>SF PinkProj 1</ObjectId>
+			<Damage>150</Damage>
+			<Speed>150</Speed>
+			<LifetimeMS>160</LifetimeMS>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<XpGain>800</XpGain>
+	</Object>
+	<Object type="0x82AA" id="Fiarrot">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x16</Index>
+		</AnimatedTexture>
+		<HitSound>monster/undead_dwarves_hit</HitSound>
+		<DeathSound>monster/undead_dwarves_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>580</MaxHitPoints>
+		<Defense>75</Defense>
+		<Projectile id="0">
+			<ObjectId>SF PinkProj 2</ObjectId>
+			<Damage>75</Damage>
+			<Speed>140</Speed>
+			<LifetimeMS>425</LifetimeMS>
+			<ArmorPiercing />
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+		<XpGain>800</XpGain>
+	</Object>
+	<Object type="0x82AB" id="Living Skull">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x17</Index>
+		</AnimatedTexture>
+		<HitSound>monster/scorpions_hit</HitSound>
+		<DeathSound>monster/scorpions_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>240</MaxHitPoints>
+		<Defense>40</Defense>
+		<Projectile id="0">
+			<ObjectId>SF SandProj 1</ObjectId>
+			<Damage>80</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>600</LifetimeMS>
+			<ConditionEffect duration="1">Stunned</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+		<XpGain>275</XpGain>
+	</Object>
+	<Object type="0x82AC" id="Goldenvein Spitter">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x18</Index>
+		</AnimatedTexture>
+		<HitSound>monster/scorpions_hit</HitSound>
+		<DeathSound>monster/scorpions_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>320</MaxHitPoints>
+		<Defense>30</Defense>
+		<Projectile id="0">
+			<ObjectId>SF SandProj 2</ObjectId>
+			<Damage>115</Damage>
+			<Speed>125</Speed>
+			<LifetimeMS>500</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<XpGain>275</XpGain>
+	</Object>
+	<Object type="0x82AD" id="Snowitt">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x19</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>600</MaxHitPoints>
+		<Defense>55</Defense>
+		<Projectile id="0">
+			<ObjectId>SF BlueProj 1</ObjectId>
+			<Damage>165</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>1000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<XpGain>1380</XpGain>
+	</Object>
+	<Object type="0x82AE" id="Frostwood Hopper">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>chars8x8rHigh</File>
+			<Index>0x1a</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>850</MaxHitPoints>
+		<Defense>30</Defense>
+		<Projectile id="0">
+			<ObjectId>SF BlueProj 2</ObjectId>
+			<Damage>180</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>333</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="2">Dazed</ConditionEffect>
+		</Projectile>
+		<XpGain>1380</XpGain>
+	</Object>
+	<Object type="0x82AF" id="Tombstone Carrier">
+		<Enemy />
+		<Class>Character</Class>
+		<OnMiniMap color="0x007EB7" />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>34</Index>
+		</AnimatedTexture>
+		<HitSound>monster/greater_demons_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>12000</MaxHitPoints>
+		<Defense>35</Defense>
+		<StasisImmune />
+		<ArmorBreakImmune />
+		<Projectile id="1">
+			<ObjectId>Shovel Strike GD2</ObjectId>
+			<Speed>160</Speed>
+			<Damage>65</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<MultiHit />
+			<Size>125</Size>
+			<Amplitude>2</Amplitude>
+			<Frequency>1.8</Frequency>
+			<PassesCover />
+			<ConditionEffect duration="5">Speedy</ConditionEffect>
+			<ConditionEffect duration="3.6">Confused</ConditionEffect>
+		</Projectile>
+		<XpGain>1380</XpGain>
+	</Object>
+	<Object type="0x82B0" id="Spectral Sentry">
+		<Class>Character</Class>
+		<Enemy />
+		<Flying />
+		<OnMiniMap color="0xFFAD00" />
+		<SpecialEnemy />
+		<Hero />
+		<Quest />
+		<God />
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>1</Index>
+		</AnimatedTexture>
+		<DisplayId>Spectral Sentry</DisplayId>
+		<Size>150</Size>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Defense>55</Defense>
+		<XpMult>3</XpMult>
+		<Terrain>Mountains</Terrain>
+		<Projectile id="0">
+			<ObjectId>Spectral Slash Blue</ObjectId>
+			<Damage>125</Damage>
+			<Size>100</Size>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing />
+			<ConditionEffect duration="2.5">Dazed</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Spectral Slash Green</ObjectId>
+			<Damage>125</Damage>
+			<Size>100</Size>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing />
+			<ConditionEffect duration="2.5">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Spectral Slash Red</ObjectId>
+			<Damage>125</Damage>
+			<Size>100</Size>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+			<ArmorPiercing />
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B1" id="Rotten Corpse">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>35</Index>
+		</AnimatedTexture>
+		<StunImmune />
+		<ParalyzeImmune />
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Defense>105</Defense>
+		<StasisImmune />
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>550</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="5">Dazed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B2" id="Brain Eater">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>36</Index>
+		</AnimatedTexture>
+		<AdvancedCC />
+		<ParalyzeImmune />
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>17000</MaxHitPoints>
+		<Defense>155</Defense>
+		<StasisImmune />
+		<Projectile id="1">
+			<ObjectId>Brain Eater Attack</ObjectId>
+			<Damage>245</Damage>
+			<Speed>190</Speed>
+			<LifetimeMS>550</LifetimeMS>
+			<ConditionEffect duration="5">Weak</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B3" id="Spoilt Flesh">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>37</Index>
+		</AnimatedTexture>
+		<HitSound>monster/undead_dwarves_hit</HitSound>
+		<DeathSound>monster/undead_dwarves_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>32500</MaxHitPoints>
+		<Defense>70</Defense>
+		<StasisImmune />
+		<StunImmune />
+		<ParalyzeImmune />
+		<Projectile id="1">
+			<ObjectId>Spoilt Flesh Attack</ObjectId>
+			<Damage>415</Damage>
+			<Speed>95</Speed>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="5">Sick</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B4" id="Withering Soul">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>38</Index>
+		</AnimatedTexture>
+		<AdvancedCC />
+		<ParalyzeImmune />
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<Size>0</Size>
+		<MaxHitPoints>15250</MaxHitPoints>
+		<Defense>20</Defense>
+		<StasisImmune />
+		<Projectile id="1">
+			<ObjectId>Withering Soul Attack</ObjectId>
+			<Damage>300</Damage>
+			<Speed>145</Speed>
+			<LifetimeMS>4000</LifetimeMS>
+			<Size>100</Size>
+			<ConditionEffect duration="5">Quiet</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B5" id="Gravedigger">
+		<AdvancedCC />
+		<Enemy />
+		<Class>Character</Class>
+		<Quest />
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>31</Index>
+		</AnimatedTexture>
+		<AltTexture id="1">
+			<AnimatedTexture>
+				<File>custom16x16chars</File>
+				<Index>32</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="2">
+			<AnimatedTexture>
+				<File>custom16x16chars</File>
+				<Index>33</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<HitSound>monster/cyclops_hit</HitSound>
+		<DeathSound>monster/cyclops_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>195000</MaxHitPoints>
+		<Defense>85</Defense>
+		<StasisImmune />
+		<ArmorBreakImmune />
+		<Projectile id="1">
+			<ObjectId>Shovel Strike GD</ObjectId>
+			<Speed>110</Speed>
+			<Damage>180</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+			<Size>100</Size>
+			<Amplitude>1</Amplitude>
+			<Frequency>1</Frequency>
+			<PassesCover />
+			<ConditionEffect duration="2">Weak</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Soul Grab GD</ObjectId>
+			<Speed>100</Speed>
+			<Damage>500</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+			<Size>100</Size>
+			<ConditionEffect duration="8">Quiet</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Reclaim the Dead GD</ObjectId>
+			<Speed>120</Speed>
+			<Damage>275</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing />
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Rage GD</ObjectId>
+			<Speed>80</Speed>
+			<Damage>300</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<Size>100</Size>
+			<ConditionEffect duration="2">Darkness</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82B7" id="ASG Heimdallr">
+		<Enemy />
+		<Class>Character</Class>
+		<AdvancedCC />
+		<Quest />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x00</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>230000</MaxHitPoints>
+		<Defense>60</Defense>
+		<XpGain>15000</XpGain>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile7</ObjectId>
+			<Speed>180</Speed>
+			<MultiHit />
+			<Damage>120</Damage>
+			<ArmorPiercing />
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile8</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit />
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Stunned</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile9</ObjectId>
+			<Speed>160</Speed>
+			<MultiHit />
+			<Damage>160</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>ASG Projectile10</ObjectId>
+			<Speed>90</Speed>
+			<Damage>500</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+		</Projectile>
+		<DisplayId>Heimdallr</DisplayId>
+	</Object>
+	<Object type="0x82B8" id="ASG Odin">
+		<Enemy />
+		<Class>Character</Class>
+		<AdvancedCC />
+		<Quest />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x03</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>360000</MaxHitPoints>
+		<Defense>80</Defense>
+		<XpGain>30000</XpGain>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile19</ObjectId>
+			<Speed>140</Speed>
+			<MultiHit/>
+			<Damage>150</Damage>
+			<Amplitude>1.2</Amplitude>
+			<Frequency>1</Frequency>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile20</ObjectId>
+			<Speed>100</Speed>
+			<Damage>265</Damage>
+			<ConditionEffect duration="5">Paralyzed</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile21</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit/>
+			<Damage>175</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+		<DisplayId>Odin</DisplayId>
+	</Object>
+	<Object type="0x82B9" id="ASG Civilian1">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x05</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>50</MaxHitPoints>
+		<Defense>0</Defense>
+		<DisplayId>Civilian</DisplayId>
+	</Object>
+	<Object type="0x82BA" id="ASG Minion1">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x02</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>9800</MaxHitPoints>
+		<Defense>60</Defense>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile1</ObjectId>
+			<Speed>125</Speed>
+			<MultiHit />
+			<Damage>200</Damage>
+			<LifetimeMS>600</LifetimeMS>
+			<ArmorPiercing />
+		</Projectile>
+		<DisplayId>Golden Guardian</DisplayId>
+	</Object>
+	<Object type="0x82BB" id="ASG Minion2">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x03</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>12000</MaxHitPoints>
+		<Defense>70</Defense>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile2</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit />
+			<Damage>190</Damage>
+			<LifetimeMS>600</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile3</ObjectId>
+			<Speed>160</Speed>
+			<MultiHit />
+			<Damage>120</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Stunned</ConditionEffect>
+		</Projectile>
+		<DisplayId>Platinum Guardian</DisplayId>
+	</Object>
+	<Object type="0x82BC" id="ASG Minion3">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x04</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>16000</MaxHitPoints>
+		<Defense>70</Defense>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile4</ObjectId>
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+			<Speed>160</Speed>
+			<MultiHit />
+			<Damage>120</Damage>
+			<LifetimeMS>700</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile5</ObjectId>
+			<Speed>110</Speed>
+			<MultiHit />
+			<Damage>210</Damage>
+			<LifetimeMS>980</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile6</ObjectId>
+			<Speed>120</Speed>
+			<MultiHit />
+			<Damage>170</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+		</Projectile>
+		<DisplayId>Hela Guardian</DisplayId>
+	</Object>
+	<Object type="0x82BD" id="ASG Civilian2">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x06</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>50</MaxHitPoints>
+		<Defense>0</Defense>
+		<DisplayId>Civilian</DisplayId>
+	</Object>
+	<Object type="0x82BE" id="ASG Loki">
+		<Enemy />
+		<Class>Character</Class>
+		<AdvancedCC />
+		<Quest />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x01</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>280000</MaxHitPoints>
+		<Defense>65</Defense>
+		<XpGain>20000</XpGain>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile11</ObjectId>
+			<Speed>160</Speed>
+			<MultiHit/>
+			<Damage>180</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing/>
+			<Amplitude>1.5</Amplitude>
+			<Frequency>3</Frequency>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile12</ObjectId>
+			<Speed>140</Speed>
+			<MultiHit/>
+			<Damage>200</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="1">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile13</ObjectId>
+			<Speed>120</Speed>
+			<MultiHit/>
+			<Damage>240</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+		</Projectile>
+		<DisplayId>Loki</DisplayId>
+	</Object>
+	<Object type="0x82BF" id="ASG Thor">
+		<Enemy />
+		<Class>Character</Class>
+		<AdvancedCC />
+		<Quest />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x02</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>300000</MaxHitPoints>
+		<Defense>80</Defense>
+		<XpGain>25000</XpGain>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile14</ObjectId>
+			<Speed>135</Speed>
+			<MultiHit />
+			<ArmorPiercing />
+			<Damage>230</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile15</ObjectId>
+			<Speed>170</Speed>
+			<MultiHit />
+			<Damage>325</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<Amplitude>1.5</Amplitude>
+			<Frequency>3</Frequency>
+			<ConditionEffect duration="1">Quiet</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile16</ObjectId>
+			<Speed>140</Speed>
+			<MultiHit />
+			<Damage>165</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>ASG Projectile17</ObjectId>
+			<Speed>150</Speed>
+			<MultiHit />
+			<Damage>200</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>ASG Projectile18</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit />
+			<Damage>210</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="5">Silenced</ConditionEffect>
+		</Projectile>
+		<DisplayId>Thor</DisplayId>
+	</Object>
+	<Object type="0x82C0" id="ASG Hela">
+		<Enemy />
+		<Class>Character</Class>
+		<AdvancedCC />
+		<Quest />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x04</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>450000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>35000</XpGain>
+		<Projectile id="1">
+			<ObjectId>ASG Projectile22</ObjectId>
+			<Speed>160</Speed>
+			<MultiHit />
+			<Damage>160</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<ConditionEffect duration="3">Unstable</ConditionEffect>
+			<ConditionEffect duration="3">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>ASG Projectile23</ObjectId>
+			<Speed>100</Speed>
+			<MultiHit />
+			<Damage>200</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>ASG Projectile24</ObjectId>
+			<Speed>70</Speed>
+			<MultiHit />
+			<Damage>340</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<ConditionEffect duration="3">Unstable</ConditionEffect>
+			<ConditionEffect duration="3">Stunned</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>ASG Projectile25</ObjectId>
+			<Speed>60</Speed>
+			<MultiHit />
+			<Damage>400</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<ConditionEffect duration="3">Unstable</ConditionEffect>
+			<ConditionEffect duration="3">Paralyzed</ConditionEffect>
+		</Projectile>
+		<DisplayId>Hela</DisplayId>
+	</Object>
+	<Object type="0x82C1" id="Elder Medusa">
+		<Group>Gods</Group>
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>61</Index>
+		</AnimatedTexture>
+		<HitSound>monster/medusa_hit</HitSound>
+		<DeathSound>monster/medusa_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>55</Defense>
+		<God />
+		<XpGain>1250</XpGain>
+		<Elite />
+		<Projectile id="0">
+			<ObjectId>Elite Proj 2</ObjectId>
+			<Damage>145</Damage>
+			<Speed>80</Speed>
+			<Size>100</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Elite Proj 1</ObjectId>
+			<Damage>110</Damage>
+			<Speed>100</Speed>
+			<Size>100</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Dazed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82C2" id="Elder Ent God">
+		<Group>Gods</Group>
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>62</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ents_hit</HitSound>
+		<DeathSound>monster/ents_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>55</Defense>
+		<XpGain>1250</XpGain>
+		<God />
+		<Elite />
+		<Projectile id="0">
+			<ObjectId>Elite Proj 3</ObjectId>
+			<Damage>120</Damage>
+			<Speed>92</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="6">Slowed</ConditionEffect>
+			<Size>100</Size>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Elite Proj 1</ObjectId>
+			<Damage>100</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="8">Quiet</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x82C3" id="Elder Beholder">
+		<Group>Gods</Group>
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>63</Index>
+		</AnimatedTexture>
+		<HitSound>monster/beholder_hit</HitSound>
+		<DeathSound>monster/beholder_death</DeathSound>
+		<Size>150</Size>
+		<Elite />
+		<XpGain>1250</XpGain>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>110</Defense>
+		<Flying />
+		<God />
+		<Projectile id="0">
+			<ObjectId>Elite Proj 4</ObjectId>
+			<Damage>200</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>2700</LifetimeMS>
+			<ConditionEffect duration="2">Darkness</ConditionEffect>
+			<Size>120</Size>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Purple Star</ObjectId>
+			<Damage>60</Damage>
+			<Speed>70</Speed>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="5">Confused</ConditionEffect>
+			<ConditionEffect duration="10">Darkness</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Elite Proj 1</ObjectId>
+			<Damage>110</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<Size>100</Size>
+			<ConditionEffect duration="5">Stunned</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82C4" id="Elder Flying Brain">
+		<Group>Gods</Group>
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>64</Index>
+		</AnimatedTexture>
+		<XpGain>1250</XpGain>
+		<Elite />
+		<HitSound>monster/flying_brain_hit</HitSound>
+		<DeathSound>monster/flying_brain_death</DeathSound>
+		<Size>150</Size>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>80</Defense>
+		<Flying />
+		<God />
+		<Projectile id="0">
+			<ObjectId>Elite Proj 5</ObjectId>
+			<Damage>90</Damage>
+			<Speed>120</Speed>
+			<LifetimeMS>1800</LifetimeMS>
+			<ConditionEffect duration="10">Paralyzed</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Elite Proj 1</ObjectId>
+			<Damage>120</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="10">Slowed</ConditionEffect>
+			<Size>100</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x82C5" id="Epic Septavius the Ghost God">
+		<DisplayId>Septavius the Ghost God</DisplayId>
+		<Enemy />
+		<Class>Character</Class>
+		<StatisImmune />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>51</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghost_god_hit</HitSound>
+		<DeathSound>monster/ghost_god_death</DeathSound>
+		<Size>160</Size>
+		<MaxHitPoints>170000</MaxHitPoints>
+		<Defense>65</Defense>
+		<Flying />
+		<Quest />
+		<God />
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<Level>1</Level>
+		<XpGain>9000</XpGain>
+		<NoArticle />
+		<Projectile id="0">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>100</Speed>
+			<Damage>145</Damage>
+			<Size>30</Size>
+			<LifetimeMS>1500</LifetimeMS>
+			<ArmorPiercing />
+			<MultiHit />
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Brown Magic</ObjectId>
+			<Speed>90</Speed>
+			<Damage>100</Damage>
+			<Size>40</Size>
+			<LifetimeMS>2600</LifetimeMS>
+			<MultiHit />
+			<Boomerang />
+			<Amplitude>2</Amplitude>
+			<Frequency>2.5</Frequency>
+			<ConditionEffect duration="1">Quiet</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Yellow Star</ObjectId>
+			<Speed>80</Speed>
+			<Damage>135</Damage>
+			<Size>80</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="1.5">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>100</Speed>
+			<Damage>265</Damage>
+			<Size>80</Size>
+			<LifetimeMS>4000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>140</Speed>
+			<Damage>145</Damage>
+			<Size>60</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x82C6" id="Epic Stheno the Snake Queen">
+		<DisplayId>Stheno the Snake Queen</DisplayId>
+		<Class>Character</Class>
+		<StatisImmune />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>52</Index>
+		</AnimatedTexture>
+		<HitSound>monster/snake_queen_hit</HitSound>
+		<DeathSound>monster/snake_queen_death</DeathSound>
+		<Size>160</Size>
+		<MaxHitPoints>170000</MaxHitPoints>
+		<Defense>65</Defense>
+		<Enemy />
+		<God />
+		<DazedImmune />
+		<StasisImmune />
+		<Quest />
+		<Level>1</Level>
+		<XpGain>9000</XpGain>
+		<NoArticle />
+		<Projectile id="0">
+			<ObjectId>Blade</ObjectId>
+			<Speed>80</Speed>
+			<Damage>135</Damage>
+			<Size>100</Size>
+			<LifetimeMS>1500</LifetimeMS>
+			<ConditionEffect duration="2">Confused</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>80</Speed>
+			<Damage>125</Damage>
+			<Size>60</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Blind</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x82C7" id="Epic Limon the Sprite God">
+		<DisplayId>Limon the Sprite God</DisplayId>
+		<Class>Character</Class>
+		<StatisImmune />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>53</Index>
+		</AnimatedTexture>
+		<HitSound>monster/sprite_god_hit</HitSound>
+		<DeathSound>monster/sprite_god_death</DeathSound>
+		<MaxHitPoints>170000</MaxHitPoints>
+		<Size>160</Size>
+		<Defense>65</Defense>
+		<Flying />
+		<God />
+		<DazedImmune />
+		<StasisImmune />
+		<Quest />
+		<Level>1</Level>
+		<Enemy />
+		<XpGain>9000</XpGain>
+		<NoArticle />
+		<Projectile id="0">
+			<ObjectId>Red Fire</ObjectId>
+			<Speed>110</Speed>
+			<Damage>145</Damage>
+			<Size>110</Size>
+			<LifetimeMS>2300</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Blue Magic</ObjectId>
+			<Speed>70</Speed>
+			<Damage>200</Damage>
+			<Size>110</Size>
+			<LifetimeMS>2300</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Blue Magic</ObjectId>
+			<Speed>80</Speed>
+			<Damage>165</Damage>
+			<Size>110</Size>
+			<LifetimeMS>2300</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+
+	<Object type="0x82C8" id="Demon Warrior Minion">
+		<Group>Abyss Demons</Group>
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture><File>lofiChar28x8</File><Index>0x22</Index></Texture>
+		<HitSound>monster/abyss_demons_hit</HitSound>
+		<DeathSound>monster/abyss_demons_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>3500</MaxHitPoints>
+		<Defense>30</Defense>
+		<Projectile id="0">
+			<ObjectId>Red Fire</ObjectId>
+			<Damage>80</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82C9" id="Epic Archdemon Malphas">
+		<DisplayId>Archdemon Malphas</DisplayId>
+		<Group>Demons</Group>
+		<Enemy />
+		<Class>Character</Class>
+		<Flying />
+		<Quest />
+		<God />
+		<StasisImmune />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>54</Index>
+		</AnimatedTexture>
+		<HitSound>monster/demons_hit</HitSound>
+		<DeathSound>monster/demons_death</DeathSound>
+		<MaxHitPoints>170000</MaxHitPoints>
+		<Size>160</Size>
+		<Defense>65</Defense>
+		<XpGain>9000</XpGain>
+		<Projectile id="0">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>100</Speed>
+			<Damage>155</Damage>
+			<Size>60</Size>
+			<LifetimeMS>1500</LifetimeMS>
+			<ArmorPiercing />
+			<ConditionEffect duration="5">Armor Broken</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Silver Shield</ObjectId>
+			<Speed>72</Speed>
+			<Damage>165</Damage>
+			<Size>65</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="1">Stunned</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>White Bullet</ObjectId>
+			<Speed>80</Speed>
+			<Damage>275</Damage>
+			<Size>150</Size>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Silver Shield</ObjectId>
+			<Speed>110</Speed>
+			<Damage>200</Damage>
+			<Size>120</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="4">Weak</ConditionEffect>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>EpicProj1Abyss</ObjectId>
+			<Speed>110</Speed>
+			<Damage>40</Damage>
+			<Size>120</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>EpicProj2Abyss</ObjectId>
+			<Speed>110</Speed>
+			<Damage>80</Damage>
+			<Size>120</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<MultiHit />
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82CA" id="Asgard Spike">
+		<Class>Character</Class>
+		<Enemy />
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>100</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+		</Projectile>
+		<Animation prob="1" period="0">
+			<Frame time="0.1">
+				<Texture>
+					<File>oryxHordeObjects16x16</File>
+					<Index>0x0a</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>oryxHordeObjects16x16</File>
+					<Index>0x0b</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>oryxHordeObjects16x16</File>
+					<Index>0x0c</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>oryxHordeObjects16x16</File>
+					<Index>0x0b</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>oryxHordeObjects16x16</File>
+					<Index>0x0a</Index>
+				</Texture>
+			</Frame>
+			<Frame time="2">
+				<Texture>
+					<File>invisible</File>
+					<Index>0</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10</MaxHitPoints>
+		<XpMult>1</XpMult>
+		<Size>140</Size>
+		<ShadowSize>0</ShadowSize>
+		<Flying />
+	</Object>
+
+	<Object type="0x82CD" id="ROTF Oryx the Mad God">
+		<DisplayId>Oryx the Mad God</DisplayId>
+		<Enemy/>
+		<NoWiki/>
+		<StatisImmune />
+		<ForceDamageIndicator/>
+		<Class>Character</Class>
+		<Texture>
+			<File>lofiChar16x16</File>
+			<Index>0x54</Index>
+		</Texture>
+		<HitSound>monster/oryx_hit</HitSound>
+		<DeathSound>monster/oryx_death</DeathSound>
+		<Size>140</Size>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Defense>90</Defense>
+		<Quest/>
+		<God/>
+		<Oryx/>
+		<StasisImmune/>
+		<Level>1</Level>
+		<XpMult>1</XpMult>
+		<NoArticle/>
+		<Projectile id="0">
+			<ObjectId>Fire Bolt</ObjectId>
+			<Damage>200</Damage>
+			<Speed>70</Speed>
+			<Size>80</Size>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Green Star</ObjectId>
+			<Damage>220</Damage>
+			<Speed>70</Speed>
+			<Size>80</Size>
+			<LifetimeMS>2500</LifetimeMS>
+			<ConditionEffect duration="10">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Blade</ObjectId>
+			<Damage>350</Damage>
+			<Speed>100</Speed>
+			<Size>80</Size>
+			<LifetimeMS>450</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Purple Star</ObjectId>
+			<Damage>240</Damage>
+			<Speed>55</Speed>
+			<Size>80</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="9">Blind</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Blue Star</ObjectId>
+			<Damage>250</Damage>
+			<Speed>105</Speed>
+			<Size>80</Size>
+			<LifetimeMS>1200</LifetimeMS>
+			<ConditionEffect duration="9">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>Grey Star</ObjectId>
+			<Damage>220</Damage>
+			<Speed>45</Speed>
+			<Size>80</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="6">Quiet</ConditionEffect>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>Red Star</ObjectId>
+			<Damage>220</Damage>
+			<Speed>55</Speed>
+			<Size>80</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="13">
+			<ObjectId>Dark Gray Spinner</ObjectId>
+			<Speed>90</Speed>
+			<Size>200</Size>
+			<Damage>1</Damage>
+			<Size>50</Size>
+			<LifetimeMS>1800</LifetimeMS>
+			<ConditionEffect duration="10">Quiet</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="14">
+			<ObjectId>Gray Spinner</ObjectId>
+			<Speed>90</Speed>
+			<Size>200</Size>
+			<Damage>1</Damage>
+			<Size>50</Size>
+			<LifetimeMS>1800</LifetimeMS>
+			<ConditionEffect duration="8">Weak</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+	</Object>
+	<Object type="0x82CE" id="Anubis">
+		<DisplayId>Anubis</DisplayId>
+		<Enemy />
+		<StatisImmune />
+		<Quest />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>0x09</Index>
+		</AnimatedTexture>
+		<HitSound>monster/cave_pirates_hit</HitSound>
+		<DeathSound>monster/dark_elves_death</DeathSound>
+		<MaxHitPoints>123000</MaxHitPoints>
+		<Defense>55</Defense>
+		<StasisImmune />
+		<StunImmune />
+		<XpMult>.4</XpMult>
+		<Size>250</Size>
+		<Projectile id="0">
+			<ObjectId>MassiveFireball</ObjectId>
+			<Speed>70</Speed>
+			<Damage>140</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<Amplitude>0</Amplitude>
+			<Frequency>0</Frequency>
+			<MultiHit />
+			<Size>300</Size>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>SmallFireBallOne</ObjectId>
+			<Speed>125</Speed>
+			<Damage>140</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<Amplitude>0</Amplitude>
+			<Frequency>0</Frequency>
+			<Size>175</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x82CF" id="AnubisSarc">
+		<DisplayId>Sarcophagus of Anubis</DisplayId>
+		<Enemy />
+		<Class>Character</Class>
+		<StatisImmune />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>10</Index>
+		</AnimatedTexture>
+		<HitSound>monster/cave_pirates_hit</HitSound>
+		<DeathSound>monster/dark_elves_death</DeathSound>
+		<MaxHitPoints>85000</MaxHitPoints>
+		<Defense>85</Defense>
+		<XpMult>.4</XpMult>
+		<Size>100</Size>
+		<Projectile id="0">
+			<ObjectId>MassiveFireballTwo</ObjectId>
+			<Speed>70</Speed>
+			<Damage>135</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<Amplitude>0</Amplitude>
+			<Frequency>0</Frequency>
+			<Size>250</Size>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>SmallFireBallTwo</ObjectId>
+			<Speed>125</Speed>
+			<Damage>135</Damage>
+			<LifetimeMS>1700</LifetimeMS>
+			<Amplitude>0</Amplitude>
+			<Frequency>0</Frequency>
+			<Size>100</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x82D0" id="Pokerface">
+		<Enemy />
+		<Class>Character</Class>
+		<StatisImmune />
+		<OnMiniMap />
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>49</Index>
+		</AnimatedTexture>
+		<HitSound>monster/goblins_hit</HitSound>
+		<DeathSound>monster/greater_demons_death</DeathSound>
+		<Size>125</Size>
+		<DazedImmune />
+		<ParalyzeImmune />
+		<MaxHitPoints>40000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Projectile id="1">
+			<ObjectId>TSC Proj 1</ObjectId>
+			<Speed>160</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Size>120</Size>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TSC Proj 2</ObjectId>
+			<Speed>80</Speed>
+			<Damage>240</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Size>120</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x82D1" id="Lil' Card">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x00</Index>
+		</AnimatedTexture>
+		<HitSound>monster/slimes_hit</HitSound>
+		<DeathSound>monster/slimes_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>1250</MaxHitPoints>
+		<Defense>0</Defense>
+		<Projectile id="0">
+			<ObjectId>TSC Proj 6</ObjectId>
+			<Damage>150</Damage>
+			<Speed>80</Speed>
+			<LifetimeMS>1000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x82D2" id="Lil' Dice">
+		<Enemy />
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x01</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<MaxHitPoints>650</MaxHitPoints>
+		<Defense>50</Defense>
+		<Projectile id="0">
+			<ObjectId>TSC Proj 7</ObjectId>
+			<Damage>225</Damage>
+			<Speed>30</Speed>
+			<LifetimeMS>10000</LifetimeMS>
+			<MultiHit />
+		</Projectile>
+	</Object>
+	<Object type="0x82D3" id="TN Shade of Novus">
+		<Enemy />
+		<Class>Character</Class>
+		<Quest />
+		<Hero/>
+		<Level>20</Level>
+		<HealthBarBoss/>
+		<God/>
+		<Encounter/>
+		<TrackLoot/>
+		<StunImmune />
+		<ParalyzeImmune />
+		<StasisImmune />
+		<DazedImmune />
+		<ArmorBreakImmune />
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x017</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Shade of Novus</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Shade Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>175</Damage>
+			<ArmorPiercing />
+			<MultiHit />
+			<ConditionEffect duration="1.5">Weak</ConditionEffect>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Shade Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>150</Damage>
+			<ArmorPiercing />
+			<MultiHit />
+			<ConditionEffect duration="4">Slowed</ConditionEffect>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Shade Proj3</ObjectId>
+			<Speed>75</Speed>
+			<Damage>250</Damage>
+			<MultiHit />
+			<ConditionEffect duration="6">Armor Broken</ConditionEffect>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Shade Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>175</Damage>
+			<MultiHit />
+			<ConditionEffect duration="1">Confused</ConditionEffect>
+			<ConditionEffect duration="4">Weak</ConditionEffect>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Shade Proj1</ObjectId>
+			<Speed>60</Speed>
+			<Damage>350</Damage>
+			<MultiHit />
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82D4" id="Angry Yeti">
+		<Class>Character</Class>
+		<Enemy/>
+		<DisplayId>Angry Yeti</DisplayId>
+		<Quest />
+		<StatisImmune />
+		<Level>20</Level>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>26</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<MaxHitPoints>180000</MaxHitPoints>
+		<Defense>45</Defense>
+		<DazedImmune />
+		<StatisImmune />
+		<Exp>10000</Exp>
+		<Defense>65</Defense>
+		<Hero/>
+		<HealthBarBoss/>
+		<God/>
+		<TrackLoot/>
+		<Level>20</Level>
+		<Size>150</Size>
+		<Projectile id="0">
+			<ObjectId>Yeti Proj3</ObjectId>
+			<Damage>100</Damage>
+			<Speed>100</Speed>
+			<LifetimeMS>3500</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Yeti Proj5</ObjectId>
+			<Damage>100</Damage>
+			<Speed>90</Speed>
+			<Amplitude>0.5</Amplitude>
+			<Frequency>2</Frequency>
+			<Size>130</Size>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Yeti Proj6</ObjectId>
+			<Damage>100</Damage>
+			<Speed>90</Speed>
+			<Size>180</Size>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Yeti Proj8</ObjectId>
+			<Damage>100</Damage>
+			<Speed>90</Speed>
+			<Amplitude>2</Amplitude>
+			<Frequency>1.5</Frequency>
+			<Size>180</Size>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Yeti Proj4</ObjectId>
+			<Damage>100</Damage>
+			<Speed>90</Speed>
+			<Size>130</Size>
+			<LifetimeMS>1300</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x85D5" id="Yeti Totem">
+		<Enemy/>
+		<Class>Character</Class>
+		<StatisImmune />
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x34</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>84</Index>
+				</Texture>
+			</Frame>
+			<Frame time="1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>85</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>Yeti Proj7</ObjectId>
+			<Speed>50</Speed>
+			<Damage>60</Damage>
+			<ArmorPiercing/>
+			<Size>90</Size>
+			<LifetimeMS>1500</LifetimeMS>
+		</Projectile>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Size>120</Size>
+		<Static/>
+	</Object>
+	<Object type="0x82D6" id="TN Feral">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>70</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>27500</MaxHitPoints>
+		<Defense>60</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Feral</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Feral Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>125</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="2.5">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82D7" id="TN Wraith">
+		<Enemy/>
+		<Class>Character</Class>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>71</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>22500</MaxHitPoints>
+		<Defense>40</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Wraith</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Wraith Proj1</ObjectId>
+			<Speed>80</Speed>
+			<Damage>170</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="3">Silenced</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Wraith Proj2</ObjectId>
+			<Speed>80</Speed>
+			<Damage>155</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Blind</ConditionEffect>
+			<ConditionEffect duration="2">Confused</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82D8" id="TN Ghoul">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>73</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>29000</MaxHitPoints>
+		<Defense>75</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Ghoul</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Ghoul Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>275</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="1.5">Stunned</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Ghoul Proj1</ObjectId>
+			<Speed>120</Speed>
+			<Damage>35</Damage>
+			<Hook/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82D9" id="TN Skeleton">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>74</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>21000</MaxHitPoints>
+		<Defense>50</Defense>
+		<XpGain>0</XpGain>
+		<DisplayId>Skeleton</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Skeleton Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>135</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="4">Armor Broken</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82DA" id="TN Vampire">
+		<Enemy/>
+		<Class>Character</Class>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>75</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>60</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Vampire</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Vampire Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+			<ConditionEffect duration="1">Paralyzed</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Vampire Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>85</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x82DB" id="TN Voidling">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x08</Index>
+		</AnimatedTexture>
+		<Size>100</Size>
+		<MaxHitPoints>16000</MaxHitPoints>
+		<Defense>30</Defense>
+		<XpGain>1000</XpGain>
+		<DisplayId>Voidling</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Voidling Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>35</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+		</Projectile>
+	</Object>
+
+	<Object type="0x82DC" id="TN Boss Wraith">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>72</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Wraith</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Boss Wraith Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>240</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Hexed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x82DD" id="TN Chest1">
+		<DisplayId>Event Chest</DisplayId>
+		<ForceDamageIndicator/>
+		<Class>Character</Class>
+		<Enemy/>
+		<KeepDamageRecord/>
+		<Texture>
+			<File>d2LofiObjEmbed</File>
+			<Index>0x70</Index>
+		</Texture>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Size>160</Size>
+		<XpMult>5.13</XpMult>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x82DE" id="Fourfaced Vine">
+		<Enemy/>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>45</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>13500</MaxHitPoints>
+		<Defense>0</Defense>
+		<Projectile id="1">
+			<ObjectId>SF FV 1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>145</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SF FV 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>210</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+	</Object>
+	<Object type="0x82DF" id="Murtar">
+		<Enemy/>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>46</Index>
+		</AnimatedTexture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>250</Defense>
+		<Projectile id="1">
+			<ObjectId>SF M 1</ObjectId>
+			<Speed>200</Speed>
+			<Damage>85</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="5">Slowed</ConditionEffect>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x82E0" id="Veincraver">
+		<Enemy/>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>44</Index>
+		</AnimatedTexture>
+		<StasisImmune/>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>9000</MaxHitPoints>
+		<Defense>15</Defense>
+		<Projectile id="1">
+			<ObjectId>SF VC 1</ObjectId>
+			<Speed>110</Speed>
+			<Damage>300</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SF VC 2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>180</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="4">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SF VC 3</ObjectId>
+			<Speed>80</Speed>
+			<Damage>75</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>500</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82E1" id="TN Feral Ghoul">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>73</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>85000</MaxHitPoints>
+		<Defense>75</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Feral Ghoul</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Ghoul Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>275</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82E2" id="Razorwing">
+		<Enemy/>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>42</Index>
+		</AnimatedTexture>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>6000</MaxHitPoints>
+		<Defense>60</Defense>
+		<Projectile id="1">
+			<ObjectId>SF RW 1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SF RW 2</ObjectId>
+			<Speed>120</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SF RW 2</ObjectId>
+			<Speed>150</Speed>
+			<Damage>125</Damage>
+			<LifetimeMS>600</LifetimeMS>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>300</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82E3" id="TN Bel">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<CanManaHunger/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x0e</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Bel</DisplayId>
+		<AltTexture id="1">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>0x011</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="2">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>0x0f</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<Projectile id="0">
+			<ObjectId>TN Bel Proj1</ObjectId>
+			<Speed>80</Speed>
+			<Damage>120</Damage>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="4">Armor Broken</ConditionEffect>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Bel Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>150</Damage>
+			<ConditionEffect duration="3">Quiet</ConditionEffect>
+			<LifetimeMS>2100</LifetimeMS>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Bel Proj3</ObjectId>
+			<Speed>110</Speed>
+			<Damage>65</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Amplitude>3</Amplitude>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Bel Proj3</ObjectId>
+			<Speed>115</Speed>
+			<Damage>72</Damage>
+			<LifetimeMS>3500</LifetimeMS>
+			<ConditionEffect duration="1.5">Slowed</ConditionEffect>
+			<ConditionEffect duration="1.5">Weak</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Bel Proj2</ObjectId>
+			<Speed>65</Speed>
+			<Damage>400</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+	</Object>
+	<Object type="0x82E4" id="TN Thusala">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<CanManaHunger/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x010</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Thusala</DisplayId>
+		<AltTexture id="1">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>0x011</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<Projectile id="0">
+			<ObjectId>TN Thusala Proj1</ObjectId>
+			<Speed>85</Speed>
+			<Damage>135</Damage>
+			<ConditionEffect duration="2">Stunned</ConditionEffect>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Thusala Proj2</ObjectId>
+			<Speed>85</Speed>
+			<Damage>65</Damage>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<LifetimeMS>2100</LifetimeMS>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Thusala Proj3</ObjectId>
+			<Speed>55</Speed>
+			<Damage>400</Damage>
+			<LifetimeMS>2500</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Thusala Proj4</ObjectId>
+			<Speed>110</Speed>
+			<Damage>65</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<Amplitude>3</Amplitude>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Thusala Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>75</Damage>
+			<ConditionEffect duration="2">Confused</ConditionEffect>
+			<ConditionEffect duration="2">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>TN Thusala Proj1</ObjectId>
+			<Speed>65</Speed>
+			<Damage>650</Damage>
+			<ConditionEffect duration="12">Bleeding</ConditionEffect>
+			<Size>200</Size>
+			<LifetimeMS>4000</LifetimeMS>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>TN Thusala Proj5</ObjectId>
+			<Speed>75</Speed>
+			<Damage>350</Damage>
+			<ConditionEffect duration="4">Blind</ConditionEffect>
+			<ConditionEffect duration="4">Darkness</ConditionEffect>
+			<Size>140</Size>
+			<LifetimeMS>4000</LifetimeMS>
+			<ArmorPiercing/>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="7">
+			<ObjectId>TN Thusala Proj5</ObjectId>
+			<Speed>85</Speed>
+			<Damage>0</Damage>
+			<ConditionEffect duration="5">Paralyzed</ConditionEffect>
+			<Size>100</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="8">
+			<ObjectId>TN Thusala Proj3</ObjectId>
+			<Speed>35</Speed>
+			<Damage>600</Damage>
+			<Size>100</Size>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="9">
+			<ObjectId>TN Thusala Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<Size>100</Size>
+			<LifetimeMS>3000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x82E5" id="TN Switch0">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82E6" id="TN Switch1">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82E7" id="TN Diagon">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<CanManaHunger/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x015</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>285000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Diagon</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Diagon Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>400</Damage>
+			<Size>200</Size>
+			<MultiHit/>
+			<Amplitude>1.25</Amplitude>
+			<Frequency>1</Frequency>
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Diagon Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>85</Damage>
+			<Size>100</Size>
+			<MultiHit/>
+			<Amplitude>1</Amplitude>
+			<Frequency>3</Frequency>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Diagon Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>300</Damage>
+			<Size>100</Size>
+			<MultiHit/>
+			<LifetimeMS>6000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Diagon Proj3</ObjectId>
+			<Speed>25</Speed>
+			<Damage>550</Damage>
+			<Size>100</Size>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Diagon Proj4</ObjectId>
+			<Speed>85</Speed>
+			<Damage>65</Damage>
+			<Size>75</Size>
+			<MultiHit/>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82E8" id="TN Skeletal Monstrosity">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<CanManaHunger/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x016</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>275000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Skeletal Monstrosity</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Monstrosity Proj1</ObjectId>
+			<Speed>125</Speed>
+			<Damage>150</Damage>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Monstrosity Proj2</ObjectId>
+			<Speed>150</Speed>
+			<Size>130</Size>
+			<Damage>130</Damage>
+			<ArmorPiercing/>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Monstrosity Proj2</ObjectId>
+			<Speed>130</Speed>
+			<Size>200</Size>
+			<Damage>200</Damage>
+			<ArmorPiercing/>
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82E9" id="Pile of Bones God">
+		<Class>Character</Class>
+		<DisplayId>Pile of Bones</DisplayId>
+		<Enemy/>
+		<Texture>
+			<File>oryxHordeObjects16x16</File>
+			<Index>0x0e</Index>
+		</Texture>
+		<StasisImmune/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<HitSound>monster/eggs_hit</HitSound>
+		<DeathSound>monster/eggs_death</DeathSound>
+		<MaxHitPoints>3000</MaxHitPoints>
+		<Defense>0</Defense>
+		<XpMult>0.0</XpMult>
+		<Size>120</Size>
+		<ShadowSize>100</ShadowSize>
+		<PerRealmMax>20</PerRealmMax>
+		<Terrain>Mountains</Terrain>
+		<SpawnProb>1.0</SpawnProb>
+		<Level>20</Level>
+		<Projectile id="0">
+			<ObjectId>TN Diagon Proj4</ObjectId>
+			<Speed>100</Speed>
+			<Damage>350</Damage>
+			<Size>75</Size>
+			<MultiHit/>
+			<LifetimeMS>1200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82EA" id="TN Lycaon">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<CanManaHunger/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<TickAlways/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x012</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>400000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Lycaon</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Lycaon Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>260</Damage>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Lycaon Proj2</ObjectId>
+			<Speed>75</Speed>
+			<Damage>120</Damage>
+			<ConditionEffect duration="3">Paralyzed</ConditionEffect>
+			<ConditionEffect duration="3">Stunned</ConditionEffect>
+			<ConditionEffect duration="3">Silenced</ConditionEffect>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Lycaon Proj3</ObjectId>
+			<Speed>75</Speed>
+			<Damage>425</Damage>
+			<ConditionEffect duration="5">Slowed</ConditionEffect>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Lycaon Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>85</Damage>
+			<ConditionEffect duration="3">Confused</ConditionEffect>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Lycaon Proj4</ObjectId>
+			<Speed>75</Speed>
+			<Damage>120</Damage>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>TN Lycaon Proj1</ObjectId>
+			<Speed>75</Speed>
+			<Damage>85</Damage>
+			<ConditionEffect duration="3">Dazed</ConditionEffect>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82F0" id="TN Norghus">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<CanManaHunger/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x013</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>360000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Norghus</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Norghus Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Norghus Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>165</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="2">Stunned</ConditionEffect>
+			<ConditionEffect duration="2">Sick</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Norghus Proj3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Norghus Proj4</ObjectId>
+			<Speed>175</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="4">Dazed</ConditionEffect>
+			<ConditionEffect duration="4">Unstable</ConditionEffect>
+			<ConditionEffect duration="4">Confused</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Norghus Proj5</ObjectId>
+			<Speed>100</Speed>
+			<Damage>220</Damage>
+			<ArmorPiercing/>
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>TN Norghus Proj6</ObjectId>
+			<Speed>100</Speed>
+			<Damage>150</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>TN Norghus Proj6</ObjectId>
+			<Speed>100</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>3000</LifetimeMS>
+		</Projectile>
+		<Projectile id="7">
+			<ObjectId>TN Norghus Proj6</ObjectId>
+			<Speed>100</Speed>
+			<Size>100</Size>
+			<Damage>335</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+		</Projectile>
+		<Projectile id="8">
+			<ObjectId>TN Norghus Proj5</ObjectId>
+			<Speed>125</Speed>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<ConditionEffect duration="4">Dazed</ConditionEffect>
+			<ConditionEffect duration="4">Weak</ConditionEffect>
+			<LifetimeMS>5000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82F1" id="TN Elithor">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<CanManaHunger/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x014</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>320000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Elithor</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Elithor Proj1</ObjectId>
+			<Speed>70</Speed>
+			<Damage>150</Damage>
+			<ConditionEffect duration="4">Silenced</ConditionEffect>
+			<ConditionEffect duration="3.5">Confused</ConditionEffect>
+			<LifetimeMS>3750</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Elithor Proj2</ObjectId>
+			<Speed>130</Speed>
+			<Damage>160</Damage>
+			<ConditionEffect duration="1.5">Confused</ConditionEffect>
+			<LifetimeMS>2000</LifetimeMS>
+			<Wavy/>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Elithor Proj3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>125</Damage>
+			<ConditionEffect duration="2">Paralyzed</ConditionEffect>
+			<ConditionEffect duration="2">Stunned</ConditionEffect>
+			<LifetimeMS>2000</LifetimeMS>
+			<Wavy/>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Elithor Proj3</ObjectId>
+			<Speed>100</Speed>
+			<Damage>175</Damage>
+			<ConditionEffect duration="2">Stunned</ConditionEffect>
+			<LifetimeMS>2000</LifetimeMS>
+			<Wavy/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Gore Proj</ObjectId>
+			<Speed>250</Speed>
+			<Damage>175</Damage>
+			<ConditionEffect duration="5">Sick</ConditionEffect>
+			<LifetimeMS>5000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>TN Elithor Proj4</ObjectId>
+			<Speed>105</Speed>
+			<Damage>225</Damage>
+			<ConditionEffect duration="5">Bleeding</ConditionEffect>
+			<LifetimeMS>4500</LifetimeMS>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>TN Elithor Proj4</ObjectId>
+			<Speed>85</Speed>
+			<Damage>250</Damage>
+			<ConditionEffect duration="2.5">Paralyzed</ConditionEffect>
+			<LifetimeMS>3500</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82F2" id="TN Switch2">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82F3" id="TN Novus">
+		<Enemy/>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<CanManaHunger/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>0x018</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>525000</MaxHitPoints>
+		<Defense>100</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Novus</DisplayId>
+		<AltTexture id="1">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>0x019</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>115</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>60</Speed>
+			<Damage>450</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>TN Novus Proj3</ObjectId>
+			<Speed>70</Speed>
+			<Damage>225</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3">Sick</ConditionEffect>
+			<ConditionEffect duration="3">Quiet</ConditionEffect>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>TN Novus Proj4</ObjectId>
+			<Speed>100</Speed>
+			<Damage>10</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3">Sick</ConditionEffect>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<ConditionEffect duration="3">Quiet</ConditionEffect>
+			<LifetimeMS>3000</LifetimeMS>
+			<Hook/>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>115</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>450</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>100</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Bleeding</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="7">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>60</Speed>
+			<Damage>275</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Armor Broken</ConditionEffect>
+			<ConditionEffect duration="3.5">Dazed</ConditionEffect>
+			<ConditionEffect duration="3.5">Darkness</ConditionEffect>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="8">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>30</Speed>
+			<Damage>800</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="9">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>130</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="10">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>500</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="11">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>110</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Bleeding</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="12">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>60</Speed>
+			<Damage>300</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Armor Broken</ConditionEffect>
+			<ConditionEffect duration="3.5">Dazed</ConditionEffect>
+			<ConditionEffect duration="3.5">Darkness</ConditionEffect>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="13">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>30</Speed>
+			<Damage>880</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="14">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>160</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="15">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>550</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="16">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>130</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Bleeding</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="17">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>60</Speed>
+			<Damage>350</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Armor Broken</ConditionEffect>
+			<ConditionEffect duration="3.5">Dazed</ConditionEffect>
+			<ConditionEffect duration="3.5">Darkness</ConditionEffect>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="18">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>30</Speed>
+			<Damage>950</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="19">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>200</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="20">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>100</Speed>
+			<Damage>600</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="21">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>200</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Bleeding</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="22">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>60</Speed>
+			<Damage>400</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<ConditionEffect duration="3.5">Armor Broken</ConditionEffect>
+			<ConditionEffect duration="3.5">Dazed</ConditionEffect>
+			<ConditionEffect duration="3.5">Darkness</ConditionEffect>
+			<ConditionEffect duration="3.5">Weak</ConditionEffect>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="23">
+			<ObjectId>TN Novus Proj2</ObjectId>
+			<Speed>30</Speed>
+			<Damage>1000</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x82F4" id="TN Switch3">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82F5" id="TN Switch4">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82F6" id="TN Switch5">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x82F7" id="TN BarrierSHOOT">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj1</ObjectId>
+			<Speed>45</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x82F8" id="TN BarrierSHOOT2">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>Fire Bullet</ObjectId>
+			<Speed>45</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x82F9" id="TN BarrierSHOOT3">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>Fire Bullet</ObjectId>
+			<Speed>45</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x82FA" id="TN BarrierSHOOT4">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>Fire Bullet</ObjectId>
+			<Speed>45</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x82FB" id="TN BarrierSHOOT5">
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Projectile id="0">
+			<ObjectId>Fire Bullet</ObjectId>
+			<Speed>45</Speed>
+			<Damage>350</Damage>
+			<LifetimeMS>6000</LifetimeMS>
+			<ConditionEffect duration="3">Darkness</ConditionEffect>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+		</Projectile>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x82FC" id="TN Mysterious Figure">
+		<DisplayId>Mysterious Figure</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc0</Index>
+		</Texture>
+		<Size>200</Size>
+		<NoMiniMap/>
+		<MaxHitPoints>1000</MaxHitPoints>
+	</Object>
+	<Object type="0x82FD" id="TN Chest2">
+		<DisplayId>Event Chest</DisplayId>
+		<Class>Character</Class>
+		<ForceDamageIndicator/>
+		<Enemy/>
+		<KeepDamageRecord/>
+		<Texture>
+			<File>d2LofiObjEmbed</File>
+			<Index>0x70</Index>
+		</Texture>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Size>160</Size>
+		<XpMult>5.13</XpMult>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x82FE" id="TN Chest3">
+		<DisplayId>Event Chest</DisplayId>
+		<ForceDamageIndicator/>
+		<Class>Character</Class>
+		<Enemy/>
+		<KeepDamageRecord/>
+		<Texture>
+			<File>d2LofiObjEmbed</File>
+			<Index>0x70</Index>
+		</Texture>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Size>160</Size>
+		<XpMult>5.13</XpMult>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x82FF" id="TN Chest4">
+		<DisplayId>Event Chest</DisplayId>
+		<ForceDamageIndicator/>
+		<Class>Character</Class>
+		<Enemy/>
+		<KeepDamageRecord/>
+		<Texture>
+			<File>d2LofiObjEmbed</File>
+			<Index>0x70</Index>
+		</Texture>
+		<MaxHitPoints>225000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Size>160</Size>
+		<XpMult>5.13</XpMult>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3BA" id="Boneshatter Seeker">
+		<Class>Character</Class>
+		<StatisImmune />
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x33</Index>
+		</Texture>
+		<Size>120</Size>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Defense>0</Defense>
+		<Projectile id="0">
+			<ObjectId>TN Boneshatter Proj</ObjectId>
+			<Speed>150</Speed>
+			<Damage>150</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<Size>100</Size>
+			<ArmorPiercing/>
+			<PassesCover/>
+		</Projectile>
+	</Object>
+	<Object type="0x3BB" id="Ortar Enchantment Egg">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x257</Index>
+		</Texture>
+		<Size>180</Size>
+		<Effect color="0x5a97fa" rate="15" life=".5" lifeVariance="0" speed="2" speedVariance="2" size="8" rise="0" riseAcc="0" riseVariance="0" rangeX="4" rangeY="4">CustomParticles</Effect>
+	</Object>
+	<Object type="0x3BC" id="TN Bel Armor">
+		<Class>Character</Class>
+		<Texture>
+			<File>custom32x32</File>
+			<Index>0x00</Index>
+		</Texture>
+		<MaxHitPoints>75000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x3BD" id="TN Thusala Armor">
+		<Class>Character</Class>
+		<Texture>
+			<File>custom32x32</File>
+			<Index>0x01</Index>
+		</Texture>
+		<MaxHitPoints>75000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x3BE" id="TN Thusala Statue Spirit">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>72</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>15000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Statue Spirit</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Boss Wraith Proj1</ObjectId>
+			<Speed>100</Speed>
+			<Damage>120</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Hexed</ConditionEffect>
+			<ConditionEffect duration="2">Unstable</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3BF" id="Hoarfrost Swarm">
+		<Enemy/>
+		<Class>Character</Class>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>41</Index>
+		</AnimatedTexture>
+		<StasisImmune/>
+		<HitSound>monster/ghosts_hit</HitSound>
+		<DeathSound>monster/ghosts_death</DeathSound>
+		<MaxHitPoints>3250</MaxHitPoints>
+		<Defense>25</Defense>
+		<Projectile id="1">
+			<ObjectId>SF HS 1</ObjectId>
+			<Speed>120</Speed>
+			<Damage>50</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SF HS 1</ObjectId>
+			<Speed>120</Speed>
+			<Damage>90</Damage>
+			<LifetimeMS>600</LifetimeMS>
+			<ConditionEffect duration="6">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SF HS 2</ObjectId>
+			<Speed>150</Speed>
+			<Damage>130</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+			<ConditionEffect duration="4">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3C0" id="Hoarfrosty">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x189</Index>
+		</Texture>
+		<Animation prob="1" period="0.8">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x189</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x18a</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x18b</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x18a</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>100</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>250</MaxHitPoints>
+		<Defense>50</Defense>
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>110</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3C1" id="IP Queen">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>67</Index>
+		</AnimatedTexture>
+		<Size>100</Size>
+		<MaxHitPoints>125000</MaxHitPoints>
+		<Defense>50</Defense>
+		<Quest />
+		<God />
+		<Level>17</Level>
+		<XpMult>1</XpMult>
+		<NoArticle />
+		<Projectile id="0">
+			<ObjectId>Iced Missile</ObjectId>
+			<Damage>135</Damage>
+			<Speed>80</Speed>
+			<LifetimeMS>2500</LifetimeMS>
+			<Amplitude>.5</Amplitude>
+			<Frequencey>5</Frequencey>
+			<ArmorPiercing />
+			<ConditionEffect duration="5">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Ninja Star Ice</ObjectId>
+			<Damage>200</Damage>
+			<Speed>150</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="10">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Ice Shield</ObjectId>
+			<Damage>75</Damage>
+			<Speed>15</Speed>
+			<LifetimeMS>15000</LifetimeMS>
+			<Amplitude>2</Amplitude>
+			<Frequency>10</Frequency>
+			<MultiHit />
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Frozen Arrow</ObjectId>
+			<Damage>100</Damage>
+			<Speed>80</Speed>
+			<LifetimeMS>6000</LifetimeMS>
+			<MultiHit />
+			<Size>150</Size>
+		</Projectile>
+	</Object>
+	<Object type="0x3C2" id="IP Molten Flamekeeper">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>27</Index>
+		</AnimatedTexture>
+		<Size>250</Size>
+		<MaxHitPoints>320000</MaxHitPoints>
+		<Defense>65</Defense>
+		<XpGain>25000</XpGain>
+		<DisplayId>Molten Flamekeeper</DisplayId>
+		<Projectile id="1">
+			<ObjectId>Molten Proj3</ObjectId>
+			<Speed>120</Speed>
+			<Size>60</Size>
+			<Damage>150</Damage>
+			<LifetimeMS>4000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Molten Proj4</ObjectId>
+			<Speed>80</Speed>
+			<Damage>150</Damage>
+			<Size>300</Size>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="2">Bleeding</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Molten Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>75</Damage>
+			<Size>160</Size>
+			<ArmorPiercing/>
+			<LifetimeMS>4000</LifetimeMS>
+			<ConditionEffect duration="2">Sick</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Molten Proj1</ObjectId>
+			<Speed>95</Speed>
+			<Damage>70</Damage>
+			<Size>70</Size>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>Molten Proj5</ObjectId>
+			<Speed>95</Speed>
+			<Damage>150</Damage>
+			<Size>170</Size>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Blind</ConditionEffect>
+		</Projectile>
+		<Projectile id="6">
+			<ObjectId>Molten Proj5</ObjectId>
+			<Speed>95</Speed>
+			<Damage>90</Damage>
+			<Size>70</Size>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="7">
+			<ObjectId>Molten Proj4</ObjectId>
+			<Speed>95</Speed>
+			<Damage>90</Damage>
+			<Size>60</Size>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3C3" id="IP Molten Totem">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>66</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>120000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpGain>15000</XpGain>
+		<DisplayId>Molten Totem</DisplayId>
+		<Projectile id="1">
+			<ObjectId>Molten Totem Proj1</ObjectId>
+			<Speed>120</Speed>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>Molten Totem Proj2</ObjectId>
+			<Speed>120</Speed>
+			<Damage>80</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Blind</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>Molten Totem Proj3</ObjectId>
+			<Speed>120</Speed>
+			<Damage>60</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>Molten Totem Proj4</ObjectId>
+			<Speed>120</Speed>
+			<Damage>160</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+			<ConditionEffect duration="2">Sick</ConditionEffect>
+		</Projectile>
+		<Projectile id="5">
+			<ObjectId>Molten Totem Proj5</ObjectId>
+			<Speed>100</Speed>
+			<Damage>100</Damage>
+			<LifetimeMS>2000</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3C4" id="South Automated Defense Turret">
+		<Class>GameObject</Class>
+		<Enemy/>
+		<Model>Tower</Model>
+		<Texture><File>lofiObj3</File><Index>0x1aa</Index></Texture>
+		<StasisImmune/>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Invincible/>
+		<Projectile>
+			<ObjectId>Green Star</ObjectId>
+			<Speed>40</Speed>
+			<Damage>0</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration=".5">Confused</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3C5" id="North Automated Defense Turret">
+		<Class>GameObject</Class>
+		<Enemy/>
+		<Model>Tower</Model>
+		<Texture><File>lofiObj3</File><Index>0x1aa</Index></Texture>
+		<StasisImmune/>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Invincible/>
+		<Projectile>
+			<ObjectId>Green Star</ObjectId>
+			<Speed>40</Speed>
+			<Damage>0</Damage>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration=".5">Confused</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3C6" id="Tomb Frost Turret2">
+		<Group>Tomb Turrets</Group>
+		<Class>GameObject</Class>
+		<Model>Obelisk</Model>
+		<Enemy/>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<Texture><File>lofiEnvironment3</File><Index>0x44</Index></Texture>
+		<AltTexture id="1">
+			<Texture><File>lofiEnvironment3</File><Index>0x45</Index></Texture>
+		</AltTexture>
+		<Projectile>
+			<ObjectId>Ice Spinner</ObjectId>
+			<Speed>60</Speed>
+			<Damage>70</Damage>
+			<Size>70</Size>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3C7" id="TN Coffin">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>lofiObjBig</File>
+			<Index>0x22</Index>
+		</Texture>
+		<HitSound>monster/wooden_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<MaxHitPoints>35000</MaxHitPoints>
+		<Defense>30</Defense>
+		<Size>120</Size>
+		<ShadowSize>80</ShadowSize>
+		<TrackLoot/>
+	</Object>
+	<Object type="0x3C8" id="TN Mysterious Figure 2">
+		<DisplayId>Mysterious Figure</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc0</Index>
+		</Texture>
+		<Size>200</Size>
+		<NoMiniMap/>
+		<MaxHitPoints>1000</MaxHitPoints>
+	</Object>
+	<Object type="0x3C9" id="SP The Incinerator">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<Texture>
+			<File>custom32x32</File>
+			<Index>34</Index>
+		</Texture>
+		<Size>130</Size>
+		<MaxHitPoints>80000</MaxHitPoints>
+		<Defense>65</Defense>
+		<XpGain>25000</XpGain>
+		<DisplayId>The Incinerator</DisplayId>
+		<AltTexture id="0">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>34</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="1">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>35</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="2">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>36</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="3">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>37</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="4">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>38</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="5">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>39</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="6">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>40</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="7">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>41</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="8">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>42</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="9">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>43</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="10">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>44</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="11">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>45</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="12">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>46</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="13">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>47</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="14">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>48</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="15">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>49</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="16">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>50</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="17">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>37</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="18">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>38</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="19">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>39</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="20">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>40</Index>
+			</AnimatedTexture>
+		</AltTexture>
+
+		<AltTexture id="21">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>51</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="22">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>52</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="23">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>53</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="24">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>54</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="25">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>55</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="26">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>56</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="27">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>57</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="28">
+			<Texture>
+				<File>custom32x32</File>
+				<Index>58</Index>
+			</Texture>
+		</AltTexture>
+
+
+		<DeathAnimation>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>51</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>52</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>53</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>54</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>55</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>56</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>57</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>58</Index>
+				</Texture>
+			</Frame>
+		</DeathAnimation>
+
+		<Projectile id="1">
+			<ObjectId>SP Proj 1</ObjectId>
+			<Speed>105</Speed>
+			<Damage>90</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SP Proj 3</ObjectId>
+			<Speed>190</Speed>
+			<Damage>25</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<Size>150</Size>
+			<LifetimeMS>100</LifetimeMS>
+			<ConditionEffect duration="1">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SP Proj 4</ObjectId>
+			<Speed>90</Speed>
+			<Damage>110</Damage>
+			<MultiHit/>
+			<Size>120</Size>
+			<LifetimeMS>1500</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>SP Proj 6</ObjectId>
+			<Speed>105</Speed>
+			<Damage>100</Damage>
+			<MultiHit/>
+			<Size>120</Size>
+			<LifetimeMS>2500</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3CA" id="SP Generator">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>65</Defense>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xf6</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xf5</Index>
+			</Texture>
+		</RandomTexture>
+	</Object>
+	<Object type="0x3CB" id="SP Blue Spirit">
+		<Enemy/>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<DazedImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>76</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>8000</MaxHitPoints>
+		<Defense>60</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Blue Scorched Spirit</DisplayId>
+
+		<DeathAnimation>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xf7</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xf8</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xf9</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xfA</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xfB</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xfC</Index>
+				</Texture>
+			</Frame>
+		</DeathAnimation>
+
+		<Projectile id="0">
+			<ObjectId>SP Spirit Proj</ObjectId>
+			<Speed>100</Speed>
+			<Damage>80</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x3CC" id="SP Spinning Spirit">
+		<Enemy/>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<DazedImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>78</Index>
+		</AnimatedTexture>
+		<Size>125</Size>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>60</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Spinning Scorched Spirit</DisplayId>
+		<Projectile id="0">
+			<ObjectId>SP Proj 13</ObjectId>
+			<Speed>100</Speed>
+			<Damage>90</Damage>
+			<Size>90</Size>
+			<ConditionEffect duration="1">Slowed</ConditionEffect>
+			<LifetimeMS>1000</LifetimeMS>
+		</Projectile>
+		<ConditionEffect duration="1">Weak</ConditionEffect>
+	</Object>
+	<Object type="0x3CD" id="SP Lil Spirit">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom8x8chars</File>
+			<Index>0x09</Index>
+		</AnimatedTexture>
+
+		<DeathAnimation>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x390</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x391</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x392</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x393</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x394</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x395</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.1">
+				<Texture>
+					<File>custom8x8</File>
+					<Index>0x396</Index>
+				</Texture>
+			</Frame>
+		</DeathAnimation>
+
+		<Size>100</Size>
+		<MaxHitPoints>2000</MaxHitPoints>
+		<Defense>10</Defense>
+		<XpGain>1000</XpGain>
+		<DisplayId>Lil Spirit</DisplayId>
+		<Projectile id="0">
+			<ObjectId>SP Proj 5</ObjectId>
+			<Speed>100</Speed>
+			<Damage>35</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ArmorPiercing/>
+			<ConditionEffect duration="1">Slowed</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x3CE" id="SP The Flame">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<Level>20</Level>
+		<StasisImmune/>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>31</Index>
+		</AnimatedTexture>
+		<Size>150</Size>
+		<MaxHitPoints>110000</MaxHitPoints>
+		<Defense>65</Defense>
+		<XpGain>25000</XpGain>
+		<DisplayId>The Flame</DisplayId>
+		<Quest/>
+		<DeathAnimation>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>26</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>27</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>28</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>29</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>30</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>31</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>32</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.15">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>38</Index>
+				</Texture>
+			</Frame>
+		</DeathAnimation>
+
+		<Projectile id="1">
+			<ObjectId>SP Proj 12</ObjectId>
+			<Speed>85</Speed>
+			<Damage>90</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<LifetimeMS>1500</LifetimeMS>
+		</Projectile>
+		<Projectile id="2">
+			<ObjectId>SP Proj 8</ObjectId>
+			<Speed>80</Speed>
+			<Damage>80</Damage>
+			<ArmorPiercing/>
+			<MultiHit/>
+			<Size>120</Size>
+			<LifetimeMS>1500</LifetimeMS>
+			<ConditionEffect duration="1">Slowed</ConditionEffect>
+		</Projectile>
+		<Projectile id="3">
+			<ObjectId>SP Proj 10</ObjectId>
+			<Speed>90</Speed>
+			<Damage>110</Damage>
+			<Size>160</Size>
+			<LifetimeMS>1500</LifetimeMS>
+		</Projectile>
+		<Projectile id="4">
+			<ObjectId>SP Proj 12</ObjectId>
+			<Speed>40</Speed>
+			<Damage>110</Damage>
+			<ArmorPiercing/>
+			<LifetimeMS>900</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3CF" id="IP Chest">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<StasisImmune/>
+		<Texture>
+			<File>lofiObj3</File>
+			<Index>0x466</Index>
+		</Texture>
+		<MaxHitPoints>90000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Size>160</Size>
+		<Exp>69</Exp>
+		<StasisImmune/>
+		<TrackLoot/>
+	</Object>
+	<Object type="0x3D0" id="LH Colossus Rock 20">
+		<DisplayId>Marble Colossus Rock</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<NoMiniMap/>
+		<Enemy/>
+		<Texture>
+			<File>lostHallsObjects8x8</File>
+			<Index>31</Index>
+		</Texture>
+		<AltTexture id="1">
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x1e3</Index>
+			</Texture>
+		</AltTexture>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<Z>0.2</Z>
+		<Flying/>
+		<Sound id="0">spell/fire_spray</Sound>
+		<Projectile id="0">
+			<ObjectId>Blue Spiral</ObjectId>
+			<Damage>90</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>4000</LifetimeMS>
+			<MultiHit/>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x3D1" id="LH Colossus Rock 21">
+		<DisplayId>Marble Colossus Rock</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<NoMiniMap/>
+		<Enemy/>
+		<Texture>
+			<File>lostHallsObjects8x8</File>
+			<Index>31</Index>
+		</Texture>
+		<AltTexture id="1">
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x1e3</Index>
+			</Texture>
+		</AltTexture>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<Z>0.2</Z>
+		<Flying/>
+		<Sound id="0">spell/fire_spray</Sound>
+		<Projectile id="0">
+			<ObjectId>Colossal Spike</ObjectId>
+			<Damage>110</Damage>
+			<Speed>80</Speed>
+			<LifetimeMS>1000</LifetimeMS>
+			<MultiHit/>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x3D2" id="Pet Soda">
+		<DisplayId>Soda</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x78</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x78</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x79</Index>
+				</Texture>
+			</Frame>>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7a</Index>
+				</Texture>
+			</Frame>>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7b</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D3" id="Pet Fish">
+		<DisplayId>Fish</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x7c</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7c</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7d</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D4" id="Pet Puff">
+		<DisplayId>Puff</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x7e</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7e</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x7f</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D6" id="Pet Cute">
+		<DisplayId>Cute</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x1a</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1a</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1b</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D7" id="Pet Ball">
+		<DisplayId>Ball</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x1c</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1c</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1d</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1e</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x1f</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D8" id="Pet Bulb">
+		<DisplayId>Bulb</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc1</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc1</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc2</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3D9" id="Pet Snail">
+		<DisplayId>Snail</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc3</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc3</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc4</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3DA" id="Pet Flower">
+		<DisplayId>Flower</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc5</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc5</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc6</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3DB" id="Pet UP">
+		<DisplayId>UP</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc7</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc8</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<PetWardrobe/>
+	</Object>
+	<Object type="0x3DC" id="Pet DOWN">
+		<DisplayId>DOWN</DisplayId>
+		<Class>Character</Class>
+		<PetWardrobe/>
+		<StasisImmune/>
+		<Pet/>
+		<Enemy/>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xc9</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xc9</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0xcA</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+	</Object>
+	<Object type="0x3DD" id="TPulse Ghost from the Past">
+		<Enemy />
+		<Class>Character</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x253</Index>
+		</Texture>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<Size>145</Size>
+		<ShadowSize>0</ShadowSize>
+		<MaxHitPoints>680</MaxHitPoints>
+		<Defense>10</Defense>
+		<StasisImmune />
+		<ParalyzeImmune />
+		<StunImmune />
+		<DazedImmune />
+		<Projectile id="1">
+			<ObjectId>Invisible</ObjectId>
+			<Damage>180</Damage>
+			<Speed>0</Speed>
+			<LifetimeMS>200</LifetimeMS>
+		</Projectile>
+	</Object>
+	<Object type="0x3DE" id="LH Colossus Pillar 1">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>6</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Purple Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>75</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<MultiHit/>
+			<ArmorPiercing/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Purple Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>125</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<MultiHit/>
+			<ArmorPiercing/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3DF" id="LH Colossus Pillar 2">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>8</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>White Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="3">Weak</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>White Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="7">Weak</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E0" id="LH Colossus Pillar 3">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>7</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Green Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="3">Slowed</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Green Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="7">Slowed</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E1" id="LH Colossus Pillar 4">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>10</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Orange Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="3">Dazed</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Orange Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="7">Dazed</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E2" id="LH Colossus Pillar 5">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>9</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Blue Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Blue Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E3" id="LH Colossus Pillar 6">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>11</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Black Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="3">Blind</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Black Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="7">Blind</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E4" id="LH Colossus Pillar 7">
+		<DisplayId>Marble Colossus Pillar</DisplayId>
+		<Class>Character</Class>
+		<Enemy/>
+		<Group>Colossus Pillar</Group>
+		<Size>140</Size>
+		<ShadowSize>80</ShadowSize>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+		<AnimatedTexture>
+			<File>lostHallsChars16x16</File>
+			<Index>12</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>25000</MaxHitPoints>
+		<Defense>35</Defense>
+		<XpMult>0</XpMult>
+		<Projectile id="0">
+			<ObjectId>Red Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>100</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="3">Bleeding</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<Projectile id="1">
+			<ObjectId>Red Spiral</ObjectId>
+			<Size>100</Size>
+			<Damage>150</Damage>
+			<Speed>60</Speed>
+			<LifetimeMS>5000</LifetimeMS>
+			<ConditionEffect duration="7">Bleeding</ConditionEffect>
+			<MultiHit/>
+		</Projectile>
+		<StasisImmune/>
+	</Object>
+	<Object type="0x3E5" id="IP Green Key">
+		<Class>Character</Class>
+		<Texture>
+			<File>lofiObj3</File>
+			<Index>0xb6</Index>
+		</Texture>
+		<Size>80</Size>
+		<MaxHitPoints>1000</MaxHitPoints>
+		<NoMiniMap/>
+		<ShadowSize>80</ShadowSize>
+		<DeathSound>weapon/obsidian_dagger</DeathSound>
+	</Object>
+	<Object type="0x3E6" id="LH Colossus Rock 22">
+		<DisplayId>Marble Colossus Rock</DisplayId>
+		<Class>Character</Class>
+		<StasisImmune/>
+		<NoMiniMap/>
+		<Enemy/>
+		<Texture>
+			<File>lostHallsObjects8x8</File>
+			<Index>31</Index>
+		</Texture>
+		<AltTexture id="1">
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x1e3</Index>
+			</Texture>
+		</AltTexture>
+		<MaxHitPoints>10000</MaxHitPoints>
+		<Invincible/>
+		<Z>0.2</Z>
+		<Flying/>
+		<Sound id="0">spell/fire_spray</Sound>
+		<Projectile id="0">
+			<ObjectId>Blue Spiral</ObjectId>
+			<Damage>90</Damage>
+			<Speed>50</Speed>
+			<LifetimeMS>4000</LifetimeMS>
+			<MultiHit/>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x3E7" id="TN Mega Ghoul">
+		<Enemy/>
+		<Class>Character</Class>
+		<StunImmune/>
+		<ParalyzeImmune/>
+		<StasisImmune/>
+		<DazedImmune/>
+		<ArmorBreakImmune/>
+		<AnimatedTexture>
+			<File>custom16x16chars</File>
+			<Index>73</Index>
+		</AnimatedTexture>
+		<Size>250</Size>
+		<MaxHitPoints>162000</MaxHitPoints>
+		<Defense>75</Defense>
+		<XpGain>2500</XpGain>
+		<DisplayId>Mega Ghoul</DisplayId>
+		<Projectile id="0">
+			<ObjectId>TN Ghoul Proj1</ObjectId>
+			<Speed>140</Speed>
+			<Damage>200</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+		</Projectile>
+	</Object>
+
+</Objects>

@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <NoWarn>$(NoWarn);SYSLIB0014</NoWarn>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UnityManaged>C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Managed\UnityEngine</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Protocol\**\*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Contracts\**\*.cs" />
+    <!-- Everything of the session part that does not need a running Unity. -->
+    <Compile Include="..\..\client\Assets\Scripts\Session\*.cs" Exclude="..\..\client\Assets\Scripts\Session\*System.cs;..\..\client\Assets\Scripts\Session\AutoPlay.cs" />
+    <!-- Only so that the contracts compile; nothing here calls into Unity. -->
+    <Reference Include="$(UnityManaged)\UnityEngine.CoreModule.dll" />
+  </ItemGroup>
+</Project>

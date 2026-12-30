@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The whole client compiled against Unity's assemblies, so the tests use the real types. Only code that calls no engine function runs. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>UNITY_STANDALONE_WIN;UNITY_STANDALONE;UNITY_6000_0_OR_NEWER</DefineConstants>
+    <NoWarn>$(NoWarn);CS0649;CS0067;MSB3277</NoWarn>
+    <UnityManaged>C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Managed\UnityEngine</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\**\*.cs" />
+    <Reference Include="$(UnityManaged)\UnityEngine*.dll" />
+  </ItemGroup>
+</Project>

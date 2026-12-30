@@ -1,0 +1,2144 @@
+﻿<Objects>
+	<Object type="0x4969" id="Potion Storage">
+		<Class>PotionStorage</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x14</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.6">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x14</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.6">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x15</Index>
+				</Texture>
+			</Frame>>
+		</Animation>
+		<Static />
+		<ShadowSize>75</ShadowSize>
+	</Object>
+	<Object type="0x4970" id="Market Object">
+		<Class>MarketNPC</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x04</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="1.5">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x04</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x05</Index>
+				</Texture>
+			</Frame>>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x06</Index>
+				</Texture>
+			</Frame>>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x07</Index>
+				</Texture>
+			</Frame>>
+		</Animation>
+		<Static />
+	</Object>
+	<Object type="0x7020" id="Rune Object">
+		<Class>RunemasterNPC</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x34</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x34</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x35</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x36</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.3">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x37</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Size>200</Size>
+		<Static/>
+	</Object>
+	<Object type="0x7021" id="FB Water Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x61</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x63</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7022" id="FB Grass Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x60</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x62</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7023" id="RB Water Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x64</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x67</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7024" id="RB Grass Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x65</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x66</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7025" id="SC White Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x71</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x72</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7026" id="SC Purple Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x70</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x7027" id="TM Grass Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x42</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x43</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3628" id="GOR Tree">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x08</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3629" id="GOR Bush">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x09</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x362A" id="GOR Flower">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x0a</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x362B" id="GOR Pole">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x0b</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x362C" id="SkillTree Object">
+		<Class>SkilltreeNPC</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x58</Index>
+		</Texture>
+		<Animation prob="1" period="1.2">
+			<Frame time="0.6">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x058</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x059</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x05a</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x05b</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<Static />
+	</Object>
+	<Object type="0x362D" id="CM Choco Water Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x8b</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x362E" id="CM Choco Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x89</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x362f" id="CM Candy Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x88</Index>
+		</Texture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3630" id="Spaceship">
+		<Class>StarforceNPC</Class>
+		<Enemy/>
+		<MaxHitPoints>600</MaxHitPoints>
+		<AnimatedTexture>
+			<File>custom32x32chars</File>
+			<Index>11</Index>
+		</AnimatedTexture>
+		<AltTexture id="1">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>11</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="2">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>12</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<AltTexture id="3">
+			<AnimatedTexture>
+				<File>custom32x32chars</File>
+				<Index>13</Index>
+			</AnimatedTexture>
+		</AltTexture>
+		<ShadowSize>42</ShadowSize>
+		<Flying />
+		<Size>100</Size>
+	</Object>
+	<Object type="0x3631" id="SG Dark Small Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2b7</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2c7</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2d7</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2e7</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3632" id="SG White Small Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x277</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x287</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x297</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2a7</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3633" id="SG Dark Big Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa4</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa5</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa6</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa7</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3634" id="SG White Big Obj">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa0</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa1</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa2</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0xa3</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x3635" id="ASG Grey Obj 1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index> 0x98</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x3636" id="ASG Tp Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x99</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x3637" id="ASG Grey Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x9A</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x3638" id="ASG Rock Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x9B</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x3639" id="ASG Tree Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x9C</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x363a" id="ASG Flower Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x9D</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x363b" id="Asgard Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Asgard</DisplayId>
+		<DungeonName>Asgard</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x0d</Index>
+		</Texture>
+	</Object>
+	<Object type="0x363C" id="Teleporter Obj">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<Static />
+		<Teleport/>
+	</Object>
+	<Object type="0x363D" id="ASG WALL 1">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x9f</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x9e</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static/>
+		<FullOccupy/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<BlocksSight/>
+	</Object>
+	<Object type="0x363E" id="ILLU WALL">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x4b</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x4c</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static/>
+		<FullOccupy/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<BlocksSight/>
+	</Object>
+	<Object type="0x363F" id="Illusion Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Illusion</DisplayId>
+		<DungeonName>Illusion</DungeonName>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x38</Index>
+		</Texture>
+	</Object>
+	<Object type="0x3641" id="Craig's Castle Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Craig's Castle</DisplayId>
+		<DungeonName>Craigs Castle</DungeonName>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x0d</Index>
+		</Texture>
+	</Object>
+	<Object type="0x3642" id="TODD Wall">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x07c</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x07b</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x3643" id="Tomb of Decaying Death Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Tomb of Decaying Death</DisplayId>
+		<DungeonName>Tomb of Decaying Death</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x018</Index>
+		</Texture>
+	</Object>
+	<Object type="0x3644" id="Todd Bridge Closer">
+		<Class>Character</Class>
+		<Enemy />
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<MaxHitPoints>9999</MaxHitPoints>
+		<NoMiniMap />
+		<Size>0</Size>
+		<XpMult>0.0</XpMult>
+		<StasisImmune />
+		<DisplayId>{Todd bridge closer}</DisplayId>
+	</Object>
+	<Object type="0x3645" id="ASG Object1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x68</Index>
+		</Texture>
+		<OccupySquare />
+		<ShadowSize>0</ShadowSize>
+		<Size>150</Size>
+		<Static />
+	</Object>
+	<Object type="0x3646" id="ASG Object2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x69</Index>
+		</Texture>
+		<OccupySquare />
+		<ShadowSize>0</ShadowSize>
+		<Size>150</Size>
+		<Static />
+	</Object>
+	<Object type="0x3647" id="ASG Object3">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x6a</Index>
+		</Texture>
+		<OccupySquare />
+		<ShadowSize>0</ShadowSize>
+		<Size>150</Size>
+		<Static />
+	</Object>
+	<Object type="0x3648" id="ASG Object4">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x6b</Index>
+		</Texture>
+		<OccupySquare />
+		<ShadowSize>0</ShadowSize>
+		<Size>150</Size>
+		<Static />
+	</Object>
+	<Object type="0x3649" id="ASG Object5">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x6c</Index>
+		</Texture>
+		<OccupySquare />
+		<ShadowSize>0</ShadowSize>
+		<Size>150</Size>
+		<Static />
+	</Object>
+	<Object type="0x5729" id="ASG Wall2">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x08f</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x08e</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x572a" id="ASG Wall3">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x09f</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x09e</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x572b" id="ASG WallOpener 1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+		<UseBehaviour/>
+	</Object>
+	<Object type="0x572c" id="ASG WallOpener 2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+		<UseBehaviour/>
+	</Object>
+	<Object type="0x572d" id="ASG Gate1">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x010a</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x0fa</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x572e" id="ASG Gate2">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x010b</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x0fb</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x572f" id="ASG Gate3">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x010c</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x0fc</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x5730" id="ASG Gate4">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x010d</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x0fd</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x5731" id="ASG Gate5">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x010e</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x0fe</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x5732" id="ASG Hela Wall">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x7f</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x7e</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x5733" id="Invisible Dick">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>invisible</File>
+			<Index>0</Index>
+		</Texture>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5734" id="Epic Undead Lair Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Cavern of Septavius</DisplayId>
+		<DungeonName>Cavern of Septavius</DungeonName>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x034</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5735" id="Epic Snake Pit Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Stheno's Den</DisplayId>
+		<DungeonName>Stheno's Den</DungeonName>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x035</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5736" id="Epic Abyss of Demons Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Malphas' Hideout</DisplayId>
+		<DungeonName>Malphas' Hideout</DungeonName>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x037</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5737" id="Epic Sprite World Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Limon's Fantasy</DisplayId>
+		<DungeonName>Limon's Fantasy</DungeonName>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x036</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5738" id="Lucky Box Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Lucky Box</DisplayId>
+		<DungeonName>Lucky Box</DungeonName>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x010</Index>
+		</Texture>
+		<Size>120</Size>
+	</Object>
+	<Object type="0x5739" id="Oryx Ruins Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Oryx's Ruins</DisplayId>
+		<DungeonName>Oryx's Ruins</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>82</Index>
+		</Texture>
+	</Object>
+	<Object type="0x573A" id="Anubis Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Anubis' Lair</DisplayId>
+		<DungeonName>Anubis' Lair</DungeonName>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xd8</Index>
+		</Texture>
+	</Object>
+	<Object type="0x573B" id="Pokerface Wall">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x03e</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x03f</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<BlocksSight />
+	</Object>
+	<Object type="0x573C" id="Pokerface Destructible Wall">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x04e</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x04f</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<MaxHitPoints>500</MaxHitPoints>
+		<Static />
+		<FullOccupy />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<Enemy />
+		<XpMult>0.0</XpMult>
+		<BlocksSight />
+	</Object>
+	<Object type="0x573D" id="The Showcase Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>The Showcase</DisplayId>
+		<DungeonName>The Showcase</DungeonName>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xd3</Index>
+		</Texture>
+	</Object>
+	<Object type="0x573E" id="GL OSFrostwood">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f4</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f6</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f7</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x573f" id="GL OLFrostwood">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b8</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b9</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5740" id="GL OSSnowplains">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f2</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f3</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f5</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2f8</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5741" id="GL OLSnowplains">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0ba</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0bb</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0bc</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0bd</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5742" id="GL OSFlamefeather Dirt">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2de</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2ee</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2fe</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5743" id="GL OSFlamefeather Grass">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x30d</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x30e</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x30f</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x31e</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x31f</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5744" id="GL OLFlamefeather Trees">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0a8</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0a9</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0aa</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0ab</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0ac</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5745" id="GL OLFlamefeather Bush">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0ad</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0ae</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0af</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x5746" id="TN Gravestone">
+		<Class>GameObject</Class>
+		<MinSize>90</MinSize>
+		<MaxSize>120</MaxSize>
+		<SizeStep>5</SizeStep>
+		<ShadowSize>0</ShadowSize>
+		<RandomTexture>
+			<Texture>
+				<File>lofiObjBig</File>
+				<Index>0x8b</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x2e2</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObjBig</File>
+				<Index>0x8c</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x2e3</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x2e4</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+		<EnemyOccupySquare />
+		<XpMult>0.0</XpMult>
+		<HitSound>monster/rocks_hit</HitSound>
+		<DeathSound>monster/rocks_death</DeathSound>
+	</Object>
+	<Object type="0x5747" id="Twilight Necropolis Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Twilight Necropolis</DisplayId>
+		<DungeonName>Twilight Necropolis</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00e</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5748" id="Market Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Market</DisplayId>
+		<DungeonName>Market</DungeonName>
+		<ShowName />
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x014</Index>
+		</Texture>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x5749" id="GL OSSplinterspire Grass">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2bc</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2bd</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2be</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574A" id="GL OLSplinterspire Grass">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b4</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b5</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b6</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574B" id="GL OSSplinterspire Rock">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x27f</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x28f</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x29f</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574C" id="GL OLSplinterspire Rock">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b0</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b1</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b2</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x0b3</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574D" id="GL OSSplinterspire Water">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2af</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x2bf</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574E" id="GL OLSplinterspire Water">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x0b7</Index>
+		</Texture>
+		<Static />
+		<OccupySquare />
+	</Object>
+	<Object type="0x574F" id="TN Listener0">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5750" id="TN Listener1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5751" id="TN Listener2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5752" id="TN Listener3">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5753" id="TN Listener4">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5754" id="TN Listener5">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5755" id="TN Listener6">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5756" id="TN Barrier">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x044</Index>
+		</Texture>
+		<Animation prob="1" period="0.4">
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x044</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.2">
+				<Texture>
+					<File>custom16x16</File>
+					<Index>0x045</Index>
+				</Texture>
+			</Frame>
+		</Animation>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Size>100</Size>
+	</Object>
+	<Object type="0x5757" id="TN Listener7">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5758" id="TN Listener8">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x5759" id="TN Book1">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="370, 209" Title="The beauty of the beholders 1" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`The`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x575A" id="TN Book2">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="381, 209" Title="The beauty of the beholders 2" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`evil`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x575b" id="TN Book3">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="381, 219" Title="The beauty of the beholders 3" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`eye`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x575C" id="TN Book4">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="370, 267" Title="The beauty of the beholders 4" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`is`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x575D" id="TN Book5">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="371, 209" Title="The beauty of the beholders 5" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`plucked`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x575E" id="TN Book6">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="381, 239" Title="The beauty of the beholders 6" Description="The book is filled with ancient markings. There is only one recognizable word on this page:`out.`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+
+	<Object type="0x575F" id="TN Book7">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="287, 297" Title="Guide to the Ethereal Farplane 1" Description="The book is written in unfamiliar language. You only understand few of the words:`The body dies`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5761" id="TN Book8">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="287, 258" Title="Guide to the Ethereal Farplane 2" Description="The book is written in unfamiliar language. You only understand few of the words:`Lives on forever.`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5762" id="TN Book9">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="308, 280" Title="Guide to the Ethereal Farplane 3" Description="The book is written in unfamiliar language. You only understand few of the words:`But the spirit`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5763" id="TN Book10">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="369, 357" Title="The Secrets of the Blood 1" Description="The book is contains only tattered and torn pages. The missing information makes the entire page illegible. You only make out two words:`All the things`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5764" id="TN Book11">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="349, 327" Title="The Secrets of the Blood 2" Description="The book is contains only tattered and torn pages. The missing information makes the entire page illegible. You only make out two words:`hidden shall`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5765" id="TN Book12">
+		<Class>Book</Class>
+		<Texture>
+			<File>parasiteDenObjects8x8</File>
+			<Index>0x3b</Index>
+		</Texture>
+		<Book Name="329, 317" Title="The Secrets of the Blood 3" Description="The book is contains only tattered and torn pages. The missing information makes the entire page illegible. You only make out two words:`be revealed.`"/>
+		<Size>120</Size>
+		<Static/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+	</Object>
+	<Object type="0x5766" id="Icy Peaks Portal">
+		<Class>Portal</Class>
+		<IntergamePortal/>
+		<DisplayId>Icy Peaks Portal</DisplayId>
+		<DungeonName>Icy Peaks</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>83</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5767" id="IP Switch 1">
+		<Class>GameObject</Class>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>chars16x16dEncounters2</File>
+			<Index>70</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>200</Defense>
+		<Exp>0</Exp>
+	</Object>
+	<Object type="0x5768" id="IP Switch 2">
+		<Class>GameObject</Class>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>chars16x16dEncounters2</File>
+			<Index>70</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>200</Defense>
+		<Exp>0</Exp>
+	</Object>
+	<Object type="0x5769" id="IP Switch 3">
+		<Class>GameObject</Class>
+		<Enemy/>
+		<AnimatedTexture>
+			<File>chars16x16dEncounters2</File>
+			<Index>70</Index>
+		</AnimatedTexture>
+		<MaxHitPoints>5000</MaxHitPoints>
+		<Defense>200</Defense>
+		<Exp>0</Exp>
+	</Object>
+	<Object type="0x576A" id="IP Listener0">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x576B" id="IP Listener1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x576C" id="IP Listener2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00d</Index>
+		</Texture>
+		<ShadowSize>0</ShadowSize>
+		<Size>0</Size>
+		<NoMiniMap />
+	</Object>
+	<Object type="0x576D" id="IP Wooden Gate">
+		<Class>Wall</Class>
+		<RandomTexture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x44f</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x450</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x451</Index>
+			</Texture>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x452</Index>
+			</Texture>
+		</RandomTexture>
+		<Top>
+			<Texture>
+				<File>lofiObj3</File>
+				<Index>0x453</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/wooden_walls_hit</HitSound>
+		<DeathSound>monster/wooden_walls_death</DeathSound>
+		<Static/>
+		<FullOccupy/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<BlocksSight/>
+	</Object>
+	<Object type="0x576E" id="Scorched Plains Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>The Scorched Plains</DisplayId>
+		<DungeonName>Scorched Plains</DungeonName>
+		<AltTexture id="1">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x11</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="2">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x12</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="3">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x13</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="4">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x14</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="5">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x15</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="6">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x16</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="7">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x17</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="8">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x18</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="9">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x19</Index>
+			</Texture>
+		</AltTexture>
+		<AltTexture id="10">
+			<Texture>
+				<File>animations16x16</File>
+				<Index>0x1a</Index>
+			</Texture>
+		</AltTexture>
+		<Texture>
+			<File>animations16x16</File>
+			<Index>0x10</Index>
+		</Texture>
+	</Object>
+	<Object type="0x576F" id="SP Tree">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x100</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x101</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x102</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x103</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x110</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x111</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x112</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x113</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+		<Wind/>
+	</Object>
+	<Object type="0x5770" id="SP Rock">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x104</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x105</Index>
+			</Texture>
+			<Texture>
+				<File>custom16x16</File>
+				<Index>0x106</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+		<EnemyOccupySquare/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x5771" id="SP Sign 1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf0</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5772" id="SP Sign 2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf1</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5773" id="SP Sign 3">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf2</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5774" id="SP Sign 4">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf3</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5775" id="SP Wooden thing 1">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf4</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5776" id="SP Wooden thing 2">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf5</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5777" id="SP Wooden thing 3">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0xf6</Index>
+		</Texture>
+		<Static />
+	</Object>
+	<Object type="0x5778" id="SP Grass Light 1">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35c</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35d</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35e</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35f</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36c</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36d</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36e</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36f</Index>
+			</Texture>
+		</RandomTexture>
+		<Wind/>
+	</Object>
+	<Object type="0x5779" id="SP Grass Dark 1">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x358</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x359</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35a</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x35b</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x368</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x369</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36a</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x36b</Index>
+			</Texture>
+		</RandomTexture>
+		<Wind/>
+	</Object>
+	<Object type="0x577A" id="SP Little Rock">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x34c</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x34d</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x34e</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x34f</Index>
+			</Texture>
+		</RandomTexture>
+	</Object>
+	<Object type="0x577B" id="SP Little Water Rock">
+		<Class>GameObject</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x366</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x367</Index>
+			</Texture>
+		</RandomTexture>
+		<Static />
+	</Object>
+	<Object type="0x577C" id="SP Fire Tree">
+		<Class>GameObject</Class>
+		<Texture>
+			<File>custom32x32</File>
+			<Index>22</Index>
+		</Texture>
+		<Animation prob="1.0">
+			<Frame time="0.4">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>22</Index>
+				</Texture>
+			</Frame>
+			<Frame time="0.4">
+				<Texture>
+					<File>custom32x32</File>
+					<Index>23</Index>
+				</Texture>
+			</Frame>>
+		</Animation>
+		<Static />
+	</Object>
+	<Object type="0x577D" id="SP Wall">
+		<Class>Wall</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x371</Index>
+		</Texture>
+		<Top>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x370</Index>
+			</Texture>
+		</Top>
+		<HitSound>monster/stone_walls_hit</HitSound>
+		<DeathSound>monster/stone_walls_death</DeathSound>
+		<Static/>
+		<FullOccupy/>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<BlocksSight/>
+	</Object>
+	<Object type="0x577F" id="Scorched Plains IMG">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<Texture>
+			<File>animations16x16</File>
+			<Index>0x18</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5780" id="Admin Arena Portal">
+		<Class>Portal</Class>
+		<IntergamePortal />
+		<DisplayId>Admin Arena</DisplayId>
+		<DungeonName>Admin Arena</DungeonName>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00c</Index>
+		</Texture>
+	</Object>
+	<Object type="0x5781" id="Monarch Chest">
+		<Class>Character</Class>
+		<Enemy />
+		<Texture>
+			<File>lofiObj3</File>
+			<Index>0x466</Index>
+		</Texture>
+		<MaxHitPoints>170000</MaxHitPoints>
+		<Defense>35</Defense>
+		<Size>100</Size>
+		<XpMult>0.0</XpMult>
+	</Object>
+	<Object type="0x5782" id="MBC Pillar Spawner">
+		<Enemy/>
+		<Class>Character</Class>
+		<Texture>
+			<File>autumnNexusObjects16x16</File>
+			<Index>0xc7</Index>
+		</Texture>
+		<Size>100</Size>
+		<MaxHitPoints>20000</MaxHitPoints>
+		<Defense>35</Defense>
+		<ShadowSize>0</ShadowSize>
+		<Flying/>
+		<OccupySquare/>
+	</Object>
+	<Object type="0x5783" id="TN Statue1">
+		<Class>Character</Class>
+		<Enemy/>
+		<Defense>75</Defense>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00b</Index>
+		</Texture>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj5</ObjectId>
+			<Speed>100</Speed>
+			<Damage>220</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="2.5">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+	<Object type="0x5784" id="TN Statue2">
+		<Class>Character</Class>
+		<Enemy/>
+		<Defense>75</Defense>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00b</Index>
+		</Texture>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj6</ObjectId>
+			<Speed>100</Speed>
+			<Damage>75</Damage>
+			<LifetimeMS>500</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="2.5">Bleeding</ConditionEffect>
+			<ArmorPiercing/>
+		</Projectile>
+	</Object>
+	<Object type="0x5785" id="TN Statue3">
+		<Class>Character</Class>
+		<Enemy/>
+		<Defense>75</Defense>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00b</Index>
+		</Texture>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj7</ObjectId>
+			<Speed>100</Speed>
+			<Damage>220</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="2.5">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+
+	<Object type="0x5786" id="TN Statue0">
+		<Class>Character</Class>
+		<Enemy/>
+		<Defense>75</Defense>
+		<Texture>
+			<File>custom16x16</File>
+			<Index>0x00b</Index>
+		</Texture>
+		<OccupySquare/>
+		<EnemyOccupySquare/>
+		<MaxHitPoints>150000</MaxHitPoints>
+		<Projectile id="0">
+			<ObjectId>TN Novus Proj4</ObjectId>
+			<Speed>100</Speed>
+			<Damage>110</Damage>
+			<LifetimeMS>1000</LifetimeMS>
+			<ConditionEffect duration="2">Slowed</ConditionEffect>
+			<ConditionEffect duration="2.5">Bleeding</ConditionEffect>
+		</Projectile>
+	</Object>
+
+</Objects>

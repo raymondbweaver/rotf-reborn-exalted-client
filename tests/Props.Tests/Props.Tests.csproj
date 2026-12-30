@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Trees, stones, walls and things of World3D without Unity running: vectors and colours are plain C# in Unity's own assembly. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UnityManaged>C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Managed\UnityEngine</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Magic\ShotStyle.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\Prop*.cs" Exclude="..\..\client\Assets\Scripts\World3D\Props.cs;..\..\client\Assets\Scripts\World3D\Props.View.cs;..\..\client\Assets\Scripts\World3D\Props.Walls.cs;..\..\client\Assets\Scripts\World3D\Props.Shops.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\Mould.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\GroundStyle.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\WorldView\WorldAtlas.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\WorldView\Bitmap.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Protocol\**\*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Contracts\Defs.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Data\*.cs" Exclude="..\..\client\Assets\Scripts\Data\DataSystem.cs;..\..\client\Assets\Scripts\Data\SpriteStore.cs;..\..\client\Assets\Scripts\Data\ContactSheet.cs" />
+    <Reference Include="$(UnityManaged)\UnityEngine.CoreModule.dll" />
+  </ItemGroup>
+</Project>

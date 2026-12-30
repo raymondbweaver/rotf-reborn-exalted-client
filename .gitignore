@@ -1,0 +1,31 @@
+# reference material and anything holding logins: this PC only, never committed
+/reference/
+/Rotf Reborn (1)/
+*.pcapng
+/_local/
+login.dat
+# Unity
+/client/Library/
+/client/Temp/
+/client/Logs/
+/client/obj/
+/client/UserSettings/
+/client/Build*/
+/client/*.csproj
+/client/*.sln
+/client/*.slnx
+bin/
+obj/
+__pycache__/
+.vs/
+.vscode/
+/videocapture*
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+/dist/
+# the figures that come with the game: 147 MB, made by tools/side/stock.ps1 before a build
+/client/Assets/StreamingAssets/World3D/figures.stock
+/client/Assets/StreamingAssets/World3D/figures.stock.meta

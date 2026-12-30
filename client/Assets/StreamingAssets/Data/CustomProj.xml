@@ -1,0 +1,2525 @@
+<Objects>
+	<Object type="0x4974" id="Recurve Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customAssets8x8</File>
+			<Index>0x06</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5570" id="RBShot1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x100</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5571" id="RBShot2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x101</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5572" id="RBShot3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x102</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5573" id="RBShot4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x103</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5574" id="TM Shot Big">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x120</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5574" id="TM Shot Big">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x120</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5575" id="TM Shot Dark">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x122</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5576" id="TM Shot Small">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x123</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5577" id="FBShot1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xf0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5578" id="FBShot2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xf1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5579" id="FBShot3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xf2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557A" id="SC Shot Long">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x110</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557B" id="SC Shot Big">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x111</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557C" id="SC Shot Wide">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x112</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557D" id="UV Spear">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x11</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557E" id="UV Coconut">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x12</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x557F" id="UV Circle">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x13</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5580" id="TOT Stone">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x252</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5581" id="TOT Ghost">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x254</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x5582" id="TOT Dirt">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x255</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5583" id="TOT Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x256</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5584" id="WB Long Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x242</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5585" id="WB Flag Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x243</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5586" id="WB White Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x244</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5587" id="GOR Small Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x134</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5588" id="GOR Medium Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x135</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5589" id="GOR Star Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x137</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x558A" id="GOR Big Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x136</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x558B" id="MC Black">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x6d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x558C" id="MC Red">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x6e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x558D" id="MC Card">
+		<Class>Projectile</Class>
+		<RandomTexture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x5d</Index>
+			</Texture>
+			<Texture>
+				<File>custom8x8</File>
+				<Index>0x5e</Index>
+			</Texture>
+		</RandomTexture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x558E" id="MC Multi Card">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x6f</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x558F" id="SLD Small Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x30</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5590" id="SLD Big Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x31</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5591" id="SLD Medium Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x32</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5592" id="FBHead Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x81</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5593" id="FB Dagger Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x71</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5594" id="SS Sword Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xc1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5595" id="TSP Branch Katana">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xd1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5596" id="RBP Winged Wand">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xa1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5597" id="MJ Green Ball">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x20</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x5598" id="MJ Purple Ball">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x21</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x5599" id="MJ Green Arrow">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x22</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x559A" id="MJ Purple Arrow">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x23</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x559B" id="RG Circle Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x02</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x559C" id="RG Star Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x03</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x559D" id="CM Chocolate Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x54</Index>
+		</Texture>
+	</Object>
+	<Object type="0x559E" id="CM Pink Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x55</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x559F" id="CM Brown Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x56</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A0" id="Realm Power Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x01</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A1" id="Windcutter Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x41</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A2" id="Sword Of Oryx Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x13c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A3" id="Sweaweed Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x91</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A4" id="Shadowscale Horn Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xb1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A5" id="The Split Arrow Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xe1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A6" id="Elder Flying Brain Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbf</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A7" id="Elder Bullet Purple">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbb</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A8" id="Rotting Arm Projectile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xC6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55A9" id="Shovel Projectile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xB6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55AA" id="Tombstone Projectile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x7D</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55AB" id="War Axe Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x9f</Index>
+		</Texture>
+		<Rotation>100</Rotation>
+	</Object>
+	<Object type="0x55AC" id="Fallen Sword Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x41</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x55AE" id="Frost Sword Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x8c</Index>
+		</Texture>
+		<AngleCorrection>2</AngleCorrection>
+	</Object>
+
+	<Object type="0x55Af" id="Hallow's End Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x8e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x55b0" id="Flagpole Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x241</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x55b1" id="Treesmasher Star Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xd2</Index>
+		</Texture>
+		<Rotation>100</Rotation>
+	</Object>
+	<Object type="0x55b2" id="Poker Dagger Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xd6</Index>
+		</Texture>
+		<Rotation>100</Rotation>
+	</Object>
+
+	<Object type="0x55b3" id="Nature Staff Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x138</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x55b4" id="Nature Spell Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x139</Index>
+		</Texture>
+		<AngleCorrection>-1</AngleCorrection>
+	</Object>
+	<Object type="0x55b5" id="Carnivorous Sentinel Spell Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xb6</Index>
+		</Texture>
+		<AngleCorrection>-1</AngleCorrection>
+	</Object>
+	<Object type="0x55b6" id="TN Annihilation Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x12f</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55b7" id="Hela Wand Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x206</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55b8" id="Odin Quiver Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f7</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55b9" id="Mjolnir Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1e5</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55ba" id="Music Spell Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1c9</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55bb" id="Loki Dagger Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1d6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55bC" id="Gungir Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55bD" id="TOrtar Troll's Spit Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x266</Index>
+		</Texture>
+	</Object>
+	<Object type="0x55bE" id="TOrtar Hornshot Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x267</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55bf" id="TOrtar Power of the Enchantment Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x268</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c0" id="LBandito Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xcb</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c1" id="handcannonProj">
+		<Class>Projectile</Class>
+		<RandomTexture>
+			<Texture>
+				<File>customspecial8x8</File>
+				<Index>0x7e</Index>
+			</Texture>
+			<Texture>
+				<File>customspecial8x8</File>
+				<Index>0x7f</Index>
+			</Texture>
+		</RandomTexture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c2" id="LBandito Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xcd</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c3" id="LBandito Proj 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xce</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c4" id="SF CC 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x15c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c5" id="SF CC 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x15d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c6" id="SF CC 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x15e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c7" id="TGemGem Sharp Gem Slash Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x26b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c8" id="Zucc Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xd8</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55c9" id="Zucc Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xd9</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cA" id="Zucc Proj 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xdA</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cB" id="Zucc Proj 4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xdb</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cC" id="TStonetaker Rain of Rocks Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cD" id="TStonetaker Stonetaker's Anger Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cE" id="TStonetaker Boulder Throw Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x25d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55cf" id="TArcanica Arcane Beam Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x248</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d0" id="TArcanica Mana Extraction Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x249</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d1" id="TArcanica Arcane Slash Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x24a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d2" id="TArcanica Arcane Rush Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x24b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d3" id="SF ShadowProj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x184</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d4" id="SF ShadowProj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x194</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d5" id="SF PinkProj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x194</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d6" id="SF PinkProj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x24b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d7" id="SF SandProj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x192</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d8" id="SF SandProj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1a2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55d9" id="SF BlueProj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x191</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55da" id="SF BlueProj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1a1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55db" id="Shovel Strike GD2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xd9</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55de" id="Spectral Cloak Proj">
+		<Class>Projectile</Class>
+		<RandomTexture>
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x8e</Index>
+			</Texture>
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x8f</Index>
+			</Texture>
+			<Texture>
+				<File>lostHallsObjects8x8</File>
+				<Index>0x90</Index>
+			</Texture>
+		</RandomTexture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x55df" id="Spoilt Flesh Attack">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e0" id="Brain Eater Attack">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e1" id="Withering Soul Attack">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0f</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e2" id="Rotten Corpse Attack">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e3" id="Shovel Strike GD">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x08</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e4" id="Soul Grab GD">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x09</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e5" id="Reclaim the Dead GD">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e6" id="Rage GD">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x0b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e7" id="ASG Projectile1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1c0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e8" id="ASG Projectile2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1d0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55e9" id="ASG Projectile3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1d1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eA" id="ASG Projectile4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1e0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eB" id="ASG Projectile5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1e1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eC" id="ASG Projectile6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1e2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eD" id="ASG Projectile7">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eE" id="ASG Projectile8">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55eF" id="ASG Projectile9">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F0" id="ASG Projectile10">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1f3</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F1" id="ASG Projectile11">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x200</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F2" id="ASG Projectile12">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x201</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F3" id="ASG Projectile13">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x202</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F4" id="ASG Projectile14">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x210</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F5" id="ASG Projectile15">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x211</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F6" id="ASG Projectile16">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x212</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F7" id="ASG Projectile17">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x213</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F8" id="ASG Projectile18">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x214</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55F9" id="ASG Projectile19">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x220</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FA" id="ASG Projectile20">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x221</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FB" id="ASG Projectile21">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x222</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FC" id="ASG Projectile22">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x230</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FD" id="ASG Projectile23">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x231</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FE" id="ASG Projectile24">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x232</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x55FF" id="ASG Projectile25">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x233</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x5600" id="Elite Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbb</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5601" id="Elite Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbc</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5602" id="Elite Proj 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbd</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5603" id="Elite Proj 4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbe</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5604" id="Elite Proj 5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xbf</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5605" id="Destructor Bolt">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x46</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5606" id="demonshot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xab</Index>
+		</Texture>
+		<AngleCorrection>0</AngleCorrection>
+	</Object>
+	<Object type="0x5607" id="EpicProj1Abyss">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x46</Index>
+		</Texture>
+		<AngleCorrection>0</AngleCorrection>
+	</Object>
+	<Object type="0x5608" id="EpicProj2Abyss">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x46</Index>
+		</Texture>
+		<AngleCorrection>0</AngleCorrection>
+	</Object>
+	<Object type="0x5609" id="AG P Arrow">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x106</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x560a" id="AG P Quiver">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x107</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x560b" id="AG B 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x116</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x560c" id="AG B 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x117</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x560d" id="AG B 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x118</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x560e" id="AG B 4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x119</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x560F" id="LGod Arrow">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xc4</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A0" id="aquaticshot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xa2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A1" id="otdaggthingyhue">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xce</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A2" id="Red bow thingy projectile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xaa</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A3" id="Morning Wand Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xb1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A4" id="Acid Katana_Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xc9</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A5" id="Acid StarSh">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xc6</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+
+	<Object type="0x56A6" id="Himura's Katana_Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x9b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A7" id="ancientshot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xbc</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56A8" id="Starfish Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x5d</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+
+	<Object type="0x56A9" id="Brain Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x4c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56AA" id="DCannon Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x4e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56AB" id="Yeti Horn Bullet">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x41</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56Ac" id="RiKatanaSlash">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x022</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56Ad" id="RiShruiProj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x023</Index>
+		</Texture>
+		<Rotation>150</Rotation>
+	</Object>
+	<Object type="0x56Ae" id="Illusion Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xab</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56Af" id="Illusion Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xac</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B0" id="Illusion Proj 4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xae</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56B1" id="MassiveFireball">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile16x16</File>
+			<Index>0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B2" id="SmallFireBallOne">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x20</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56B3" id="MassiveFireballTwo">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile16x16</File>
+			<Index>1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B4" id="SmallFireBallTwo">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x21</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B5" id="TSC Proj 6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x7d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B6" id="TSC Proj 7">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x8d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x56B7" id="TSC Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x5d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B8" id="TSC Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x5e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56B9" id="TN Apex Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x131</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BA" id="TN Claw Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x13d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BB" id="TN Gore Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x12a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BC" id="TN Limb Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x140</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BD" id="TN Reaper Bow Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x121</Index>
+		</Texture>
+		<Rotation>100</Rotation>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BE" id="TN Bone Wand Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x146</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56BF" id="TN Slash Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x139</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C0" id="TN Decap Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x130</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C1" id="Starbuster Bolt">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x13</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C2" id="Starlight Magic">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x14</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C3" id="Celestial Magic">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x15</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C4" id="Starlight Arrow">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x16</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C5" id="Stardust Slash">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x17</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C6" id="Comet Slash">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x18</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C7" id="Stardust Quiver Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x12</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C8" id="Stardust Spinner">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x11</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x56C9" id="Stardust Shield">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x10</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c1" id="TN Shade Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf1</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c2" id="TN Shade Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf2</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c3" id="TN Shade Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf3</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c4" id="TN Feral Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf4</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c5" id="TN Vampire Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf5</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c6" id="TN Vampire Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c7" id="TN Ghoul Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf7</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c8" id="TN Wraith Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf8</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57c9" id="TN Wraith Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xf9</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57ca" id="TN Skeleton Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xfa</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57cb" id="TN Voidling Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xfb</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57cc" id="TN Bel Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xfc</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57cd" id="TN Bel Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xfd</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57ce" id="TN Bel Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xfe</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x58cf" id="TN Thusala Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xff</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57cf" id="TN Thusala Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x100</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d0" id="TN Thusala Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x101</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d1" id="TN Thusala Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x102</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d2" id="TN Thusala Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x103</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d3" id="Yeti Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x40</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d4" id="Yeti Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x41</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d5" id="Yeti Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x42</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d6" id="Yeti Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x43</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d7" id="Yeti Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x44</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d8" id="Yeti Proj6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x45</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57d9" id="Yeti Proj7">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x46</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57da" id="Yeti Proj8">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x47</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57dB" id="SF FV 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1a4</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57dC" id="SF FV 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1a5</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57dD" id="SF M 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1a6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57dE" id="SF RW 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x195</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57dF" id="SF RW 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x196</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e0" id="SF RF 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x197</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e1" id="SF VC 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x19a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x1FD2" id="SF VC 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x19b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e2" id="SF VC 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x19c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e3" id="TN Diagon Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10f</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e4" id="TN Diagon Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x110</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e5" id="TN Diagon Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x111</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e6" id="TN Diagon Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x112</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e7" id="TN Monstrosity Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x113</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57e9" id="TN Monstrosity Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x114</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57eA" id="TN Lycaon Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x115</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57eb" id="TN Lycaon Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x116</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57ec" id="TN Lycaon Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x117</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57ed" id="TN Lycaon Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x118</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57eE" id="TN Norghus Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x109</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57eF" id="TN Norghus Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F0" id="TN Norghus Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F1" id="TN Norghus Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F2" id="TN Norghus Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F3" id="TN Norghus Proj6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x10e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F4" id="TN Elithor Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x105</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F5" id="TN Elithor Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x106</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F6" id="TN Elithor Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x107</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F7" id="TN Elithor Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x108</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F8" id="TN Boss Wraith Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x104</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57F9" id="TN Novus Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x119</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FA" id="TN Novus Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11a</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FB" id="TN Novus Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FC" id="TN Novus Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FD" id="TN Novus Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11d</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FE" id="TN Novus Proj6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11e</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x57FF" id="TN Novus Proj7">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x11f</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5800" id="TN Boneshatter Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x14b</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x5801" id="GreeniProj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x0ef</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A02" id="Hornshot Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x261</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A03" id="Wand Full of Mana Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x247</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A04" id="SF HS 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x187</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A05" id="SF HS 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x188</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A06" id="Chocolate Missle">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0xb3</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A07" id="Bone Star Projectile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x2C</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x6A08" id="Molten Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x50</Index>
+		</Texture>
+		<Rotation>150</Rotation>
+	</Object>
+	<Object type="0x6A09" id="Molten Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x51</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A0A" id="Molten Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x52</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A0B" id="Molten Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x53</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A0C" id="Molten Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x54</Index>
+		</Texture>
+		<Rotation>150</Rotation>
+	</Object>
+
+	<Object type="0x6A0D" id="Molten Totem Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x31</Index>
+		</Texture>
+		<Rotation>150</Rotation>
+	</Object>
+	<Object type="0x6A0E" id="Molten Totem Proj2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x32</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A0F" id="Molten Totem Proj3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x33</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A10" id="Molten Totem Proj4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x34</Index>
+		</Texture>
+		<Rotation>150</Rotation>
+	</Object>
+	<Object type="0x6A11" id="Molten Totem Proj5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x35</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A12" id="IP Proj1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>cursedLibraryObjects8x8</File>
+			<Index>0x51</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A13" id="RiKatanaSlash2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x26</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A14" id="Ice Shatter Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x40</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A15" id="Enchanted Uru Sword Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x1c6</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A16" id="Illusion Proj 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0xad</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A17" id="Bark Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x05c</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A18" id="SP Proj 1">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x80</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A19" id="SP Proj 2">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x81</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A1A" id="SP Proj 3">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x82</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A1B" id="SP Proj 4">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x83</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A1C" id="SP Proj 5">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x84</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A1D" id="SP Proj 6">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x85</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+
+	<Object type="0x6A1E" id="SP Proj 7">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x90</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A1F" id="SP Proj 8">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x91</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A20" id="SP Proj 9">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x92</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A21" id="SP Proj 10">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x93</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A22" id="SP Proj 11">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x94</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A23" id="SP Proj 12">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x95</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A24" id="SP Proj 13">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0xA0</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+		<Rotation>70</Rotation>
+	</Object>
+	<Object type="0x6A25" id="SP Spirit Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x70</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A26" id="Flameblast Staff Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x62</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A27" id="Blazetalon Proj">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customprojectile8x8</File>
+			<Index>0x63</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A28" id="GOR Shot">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>custom8x8</File>
+			<Index>0x137</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A29" id="Ice Shield">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x026</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A2A" id="Iced Missile">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>customspecial8x8</File>
+			<Index>0x027</Index>
+		</Texture>
+		<AngleCorrection>1</AngleCorrection>
+	</Object>
+	<Object type="0x6A2B" id="Cosmic Ninja Star">
+		<Class>Projectile</Class>
+		<Texture>
+			<File>galacticItems</File>
+			<Index>0x36</Index>
+		</Texture>
+		<Rotation>70</Rotation>
+	</Object>
+</Objects>

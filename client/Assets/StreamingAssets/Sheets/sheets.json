@@ -1,0 +1,1918 @@
+[
+ {
+  "name": "lofiChar8x8",
+  "kind": "static",
+  "file": "Sheets/lofiCharEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiChar16x8",
+  "kind": "static",
+  "file": "Sheets/lofiCharEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 8
+ },
+ {
+  "name": "lofiChar16x16",
+  "kind": "static",
+  "file": "Sheets/lofiCharEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiChar28x8",
+  "kind": "static",
+  "file": "Sheets/lofiChar2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiChar216x8",
+  "kind": "static",
+  "file": "Sheets/lofiChar2Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 8
+ },
+ {
+  "name": "lofiChar216x16",
+  "kind": "static",
+  "file": "Sheets/lofiChar2Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiCharBig",
+  "kind": "static",
+  "file": "Sheets/lofiCharBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiEnvironment",
+  "kind": "static",
+  "file": "Sheets/lofiEnvironmentEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiEnvironment2",
+  "kind": "static",
+  "file": "Sheets/lofiEnvironment2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiEnvironment3",
+  "kind": "static",
+  "file": "Sheets/lofiEnvironment3Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiInterface",
+  "kind": "static",
+  "file": "Sheets/lofiInterfaceEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "redLootBag",
+  "kind": "static",
+  "file": "Sheets/redLootBagEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiInterfaceBig",
+  "kind": "static",
+  "file": "Sheets/lofiInterfaceBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiInterface2",
+  "kind": "static",
+  "file": "Sheets/lofiInterface2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj",
+  "kind": "static",
+  "file": "Sheets/lofiObjEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj2",
+  "kind": "static",
+  "file": "Sheets/lofiObj2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj3",
+  "kind": "static",
+  "file": "Sheets/lofiObj3Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj4",
+  "kind": "static",
+  "file": "Sheets/lofiObj4Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj5",
+  "kind": "static",
+  "file": "Sheets/lofiObj5Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj5new",
+  "kind": "static",
+  "file": "Sheets/lofiObj5bEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObj6",
+  "kind": "static",
+  "file": "Sheets/lofiObj6Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiObjBig",
+  "kind": "static",
+  "file": "Sheets/lofiObjBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiObj40x40",
+  "kind": "static",
+  "file": "Sheets/lofiObj40x40Embed_.png",
+  "mask": null,
+  "cellW": 40,
+  "cellH": 40
+ },
+ {
+  "name": "lofiProjs",
+  "kind": "static",
+  "file": "Sheets/lofiProjsEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiParticlesShocker",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesShockerEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiParticlesBeam",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesBeamEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 32
+ },
+ {
+  "name": "lofiParticlesSkull",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesSkullEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 32
+ },
+ {
+  "name": "lofiParticlesElectric",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesElectricEmbed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "lofiProjsBig",
+  "kind": "static",
+  "file": "Sheets/lofiProjsBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiParts",
+  "kind": "static",
+  "file": "Sheets/lofiPartsEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "stars",
+  "kind": "static",
+  "file": "Sheets/starsEmbed_.png",
+  "mask": null,
+  "cellW": 5,
+  "cellH": 5
+ },
+ {
+  "name": "textile4x4",
+  "kind": "static",
+  "file": "Sheets/textile4x4Embed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "textile5x5",
+  "kind": "static",
+  "file": "Sheets/textile5x5Embed_.png",
+  "mask": null,
+  "cellW": 5,
+  "cellH": 5
+ },
+ {
+  "name": "textile9x9",
+  "kind": "static",
+  "file": "Sheets/textile9x9Embed_.png",
+  "mask": null,
+  "cellW": 9,
+  "cellH": 9
+ },
+ {
+  "name": "textile10x10",
+  "kind": "static",
+  "file": "Sheets/textile10x10Embed_.png",
+  "mask": null,
+  "cellW": 10,
+  "cellH": 10
+ },
+ {
+  "name": "inner_mask",
+  "kind": "static",
+  "file": "Sheets/innerMaskEmbed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "sides_mask",
+  "kind": "static",
+  "file": "Sheets/sidesMaskEmbed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "outer_mask",
+  "kind": "static",
+  "file": "Sheets/outerMaskEmbed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "innerP1_mask",
+  "kind": "static",
+  "file": "Sheets/innerP1MaskEmbed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "innerP2_mask",
+  "kind": "static",
+  "file": "Sheets/innerP2MaskEmbed_.png",
+  "mask": null,
+  "cellW": 4,
+  "cellH": 4
+ },
+ {
+  "name": "d3LofiObjEmbed",
+  "kind": "static",
+  "file": "Sheets/d3LofiObjEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "d3LofiObjEmbed16",
+  "kind": "static",
+  "file": "Sheets/d3LofiObjEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "d3LofiObjBigEmbed",
+  "kind": "static",
+  "file": "Sheets/d3LofiObjBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "d2LofiObjEmbed",
+  "kind": "static",
+  "file": "Sheets/d2LofiObjEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "d2LofiObjBigEmbed",
+  "kind": "static",
+  "file": "Sheets/d2LofiObjBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "d1lofiObjBig",
+  "kind": "static",
+  "file": "Sheets/d1LofiObjBigEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "cursorsEmbed",
+  "kind": "static",
+  "file": "Sheets/cursorsEmbed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "mountainTempleObjects8x8",
+  "kind": "static",
+  "file": "Sheets/mountainTempleObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "mountainTempleObjects16x16",
+  "kind": "static",
+  "file": "Sheets/mountainTempleObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "oryxHordeObjects8x8",
+  "kind": "static",
+  "file": "Sheets/oryxHordeObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "oryxHordeObjects16x16",
+  "kind": "static",
+  "file": "Sheets/oryxHordeObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "battleOryxObjects8x8",
+  "kind": "static",
+  "file": "Sheets/battleOryxObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "battleOryxObjects16x16",
+  "kind": "static",
+  "file": "Sheets/battleOryxObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "santaWorkshopObjects8x8",
+  "kind": "static",
+  "file": "Sheets/santaWorkshopObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "santaWorkshopObjects16x16",
+  "kind": "static",
+  "file": "Sheets/santaWorkshopObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "parasiteDenObjects8x8",
+  "kind": "static",
+  "file": "Sheets/parasiteDenObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "parasiteDenObjects16x16",
+  "kind": "static",
+  "file": "Sheets/parasiteDenObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "stPatricksObjects8x8",
+  "kind": "static",
+  "file": "Sheets/stPatricksObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "stPatricksObjects16x16",
+  "kind": "static",
+  "file": "Sheets/stPatricksObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "buffedBunnyObjects8x8",
+  "kind": "static",
+  "file": "Sheets/buffedBunnyObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "buffedBunnyObjects16x16",
+  "kind": "static",
+  "file": "Sheets/buffedBunnyObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "theMachineObjects8x8",
+  "kind": "static",
+  "file": "Sheets/theMachineObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "theMachineObjects16x16",
+  "kind": "static",
+  "file": "Sheets/theMachineObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "SakuraEnvironment16x16",
+  "kind": "static",
+  "file": "Sheets/SakuraEnvironment16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "SakuraEnvironment8x8",
+  "kind": "static",
+  "file": "Sheets/SakuraEnvironment8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "HanamiParts",
+  "kind": "static",
+  "file": "Sheets/HanamiParts8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "summerNexusObjects8x8",
+  "kind": "static",
+  "file": "Sheets/summerNexusObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "summerNexusObjects16x16",
+  "kind": "static",
+  "file": "Sheets/summerNexusObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "autumnNexusObjects8x8",
+  "kind": "static",
+  "file": "Sheets/autumnNexusObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "autumnNexusObjects16x16",
+  "kind": "static",
+  "file": "Sheets/autumnNexusObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "xmasNexusObjects8x8",
+  "kind": "static",
+  "file": "Sheets/xmasNexusObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "xmasNexusObjects16x16",
+  "kind": "static",
+  "file": "Sheets/xmasNexusObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "epicHiveObjects8x8",
+  "kind": "static",
+  "file": "Sheets/epicHiveObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "epicHiveObjects16x16",
+  "kind": "static",
+  "file": "Sheets/epicHiveObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lostHallsObjects8x8",
+  "kind": "static",
+  "file": "Sheets/lostHallsObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lostHallsObjects16x16",
+  "kind": "static",
+  "file": "Sheets/lostHallsObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "cnidarianReefObjects8x8",
+  "kind": "static",
+  "file": "Sheets/cnidarianReefObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "cnidarianReefObjects16x16",
+  "kind": "static",
+  "file": "Sheets/cnidarianReefObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "magicWoodsObjects8x8",
+  "kind": "static",
+  "file": "Sheets/magicWoodsObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "magicWoodsObjects16x16",
+  "kind": "static",
+  "file": "Sheets/magicWoodsObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "secludedThicketObjects8x8",
+  "kind": "static",
+  "file": "Sheets/secludedThicketObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "secludedThicketObjects16x16",
+  "kind": "static",
+  "file": "Sheets/secludedThicketObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiGravestone8x8",
+  "kind": "static",
+  "file": "Sheets/lofiGravestoneEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lofiGravestone16x8",
+  "kind": "static",
+  "file": "Sheets/lofiGravestoneEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 8
+ },
+ {
+  "name": "lofiGravestone16x16",
+  "kind": "static",
+  "file": "Sheets/lofiGravestoneEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "cursedLibraryObjects8x8",
+  "kind": "static",
+  "file": "Sheets/cursedLibraryObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "cursedLibraryObjects16x16",
+  "kind": "static",
+  "file": "Sheets/cursedLibraryObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lairOfDraconisObjects8x8",
+  "kind": "static",
+  "file": "Sheets/lairOfDraconisObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lairOfDraconisObjects16x16",
+  "kind": "static",
+  "file": "Sheets/lairOfDraconisObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lairOfShaitanObjects8x8",
+  "kind": "static",
+  "file": "Sheets/lairOfShaitanObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "lairOfShaitanObjects16x16",
+  "kind": "static",
+  "file": "Sheets/lairOfShaitanObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "alienInvasionObjects8x8",
+  "kind": "static",
+  "file": "Sheets/alienInvasionObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "alienInvasionObjects16x16",
+  "kind": "static",
+  "file": "Sheets/alienInvasionObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "crystalCaveObjects8x8",
+  "kind": "static",
+  "file": "Sheets/crystalCaveObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "crystalCaveObjects16x16",
+  "kind": "static",
+  "file": "Sheets/crystalCaveObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "fungalCavernObjects8x8",
+  "kind": "static",
+  "file": "Sheets/fungalCavernObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "fungalCavernObjects16x16",
+  "kind": "static",
+  "file": "Sheets/fungalCavernObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "innerWorkingsObjects8x8",
+  "kind": "static",
+  "file": "Sheets/innerWorkingsObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "innerWorkingsObjects16x16",
+  "kind": "static",
+  "file": "Sheets/innerWorkingsObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "lofiparticlesMusicNotes",
+  "kind": "static",
+  "file": "Sheets/lofi_particlesMusicNotesEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "oryxSanctuaryObjects8x8",
+  "kind": "static",
+  "file": "Sheets/oryxSanctuaryObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "oryxSanctuaryObjects16x16",
+  "kind": "static",
+  "file": "Sheets/oryxSanctuaryObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "oryxSanctuaryObjects32x32",
+  "kind": "static",
+  "file": "Sheets/oryxSanctuaryObjects32x32Embed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "lofiParticlesHolyBeam",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesHolyBeamEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 32
+ },
+ {
+  "name": "lofiParticlesMeteor",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesMeteorEmbed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "lofiParticlesTelegraph",
+  "kind": "static",
+  "file": "Sheets/lofiParticlesTelegraphEmbed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "archbishopObjects8x8",
+  "kind": "static",
+  "file": "Sheets/archbishopObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "archbishopObjects16x16",
+  "kind": "static",
+  "file": "Sheets/archbishopObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "archbishopObjects64x64",
+  "kind": "static",
+  "file": "Sheets/archbishopObjects64x64Embed_.png",
+  "mask": null,
+  "cellW": 64,
+  "cellH": 64
+ },
+ {
+  "name": "ancientRuinsObjects8x8",
+  "kind": "static",
+  "file": "Sheets/ancientRuinsObjects8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "ancientRuinsObjects16x16",
+  "kind": "static",
+  "file": "Sheets/ancientRuinsObjects16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "emotes",
+  "kind": "static",
+  "file": "Sheets/Emotes.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "animEmotes",
+  "kind": "static",
+  "file": "Sheets/AnimEmotes.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "customAssets8x8",
+  "kind": "static",
+  "file": "Sheets/CustomAssets8x8.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "customUV128x128",
+  "kind": "static",
+  "file": "Sheets/CustomUV128x128.png",
+  "mask": null,
+  "cellW": 128,
+  "cellH": 128
+ },
+ {
+  "name": "custom16x16",
+  "kind": "static",
+  "file": "Sheets/custom16x16.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "animations16x16",
+  "kind": "static",
+  "file": "Sheets/animations16x16.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "custom8x8",
+  "kind": "static",
+  "file": "Sheets/custom8x8.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "customspecial8x8",
+  "kind": "static",
+  "file": "Sheets/specialcustom8x8.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "customprojectile8x8",
+  "kind": "static",
+  "file": "Sheets/customprojectile8x8.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "customprojectile16x16",
+  "kind": "static",
+  "file": "Sheets/customprojectile8x8.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16
+ },
+ {
+  "name": "skillTreeNodes8x8",
+  "kind": "static",
+  "file": "Sheets/SkillTree8x8.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "galacticItems",
+  "kind": "static",
+  "file": "Sheets/galacticItems.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8
+ },
+ {
+  "name": "custom32x32",
+  "kind": "static",
+  "file": "Sheets/custom32x32.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32
+ },
+ {
+  "name": "chars8x8rBeach",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rBeachEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8dBeach",
+  "kind": "animated",
+  "file": "Sheets/chars8x8dBeachEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "2"
+ },
+ {
+  "name": "chars8x8rLow1",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rLow1Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rLow2",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rLow2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rMid",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rMidEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rMid2",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rMid2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rHigh",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rHighEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rHero1",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rHero1Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rHero2",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rHero2Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8dHero1",
+  "kind": "animated",
+  "file": "Sheets/chars8x8dHero1Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x16dMountains1",
+  "kind": "animated",
+  "file": "Sheets/chars16x16dMountains1Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x16dMountains2",
+  "kind": "animated",
+  "file": "Sheets/chars16x16dMountains2Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "2"
+ },
+ {
+  "name": "chars8x8dEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars8x8dEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "2"
+ },
+ {
+  "name": "chars8x8rEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars16x8dEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars16x8dEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 8,
+  "sheetW": 112,
+  "sheetH": 8,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x8rEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars16x8rEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 8,
+  "sheetW": 112,
+  "sheetH": 8,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x16dEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars16x16dEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x16dEncounters2",
+  "kind": "animated",
+  "file": "Sheets/chars16x16dEncounters2Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "2"
+ },
+ {
+  "name": "chars16x16rEncounters",
+  "kind": "animated",
+  "file": "Sheets/chars16x16rEncountersEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "d3Chars8x8rEmbed",
+  "kind": "animated",
+  "file": "Sheets/d3Chars8x8rEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "d3Chars16x16rEmbed",
+  "kind": "animated",
+  "file": "Sheets/d3Chars16x16rEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "d2Chars16x16rEmbed",
+  "kind": "animated",
+  "file": "Sheets/d2Chars16x16rEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "players",
+  "kind": "animated",
+  "file": "Sheets/playersEmbed_.png",
+  "mask": "Sheets/playersMaskEmbed_.png",
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 24,
+  "facing": "0"
+ },
+ {
+  "name": "playerskins",
+  "kind": "animated",
+  "file": "Sheets/playersSkinsEmbed_.png",
+  "mask": "Sheets/playersSkinsMaskEmbed_.png",
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 24,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rPets1",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rPets1Embed_.png",
+  "mask": "Sheets/chars8x8rPets1MaskEmbed_.png",
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "chars8x8rPets2",
+  "kind": "animated",
+  "file": "Sheets/chars8x8rPets2Embed_.png",
+  "mask": "Sheets/chars8x8rPets1MaskEmbed_.png",
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "petsDivine",
+  "kind": "animated",
+  "file": "Sheets/petsDivineEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "playerskins16",
+  "kind": "animated",
+  "file": "Sheets/playersSkins16Embed_.png",
+  "mask": "Sheets/playersSkins16MaskEmbed_.png",
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 48,
+  "facing": "0"
+ },
+ {
+  "name": "d1chars16x16r",
+  "kind": "animated",
+  "file": "Sheets/d1Chars16x16rEmbed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "parasiteDenChars8x8",
+  "kind": "animated",
+  "file": "Sheets/parasiteDenChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "parasiteDenChars16x16",
+  "kind": "animated",
+  "file": "Sheets/parasiteDenChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "stPatricksChars8x8",
+  "kind": "animated",
+  "file": "Sheets/stPatricksChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "stPatricksChars16x16",
+  "kind": "animated",
+  "file": "Sheets/stPatricksChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "buffedBunnyChars16x16",
+  "kind": "animated",
+  "file": "Sheets/buffedBunnyChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "theMachineChars8x8",
+  "kind": "animated",
+  "file": "Sheets/theMachineChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "theMachineChars16x16",
+  "kind": "animated",
+  "file": "Sheets/theMachineChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "theGoldenArcher",
+  "kind": "animated",
+  "file": "Sheets/theGoldenArcherEmbed_.png",
+  "mask": "Sheets/theGoldenArcherMaskEmbed_.png",
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 24,
+  "facing": "0"
+ },
+ {
+  "name": "mountainTempleChars8x8",
+  "kind": "animated",
+  "file": "Sheets/mountainTempleChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "mountainTempleChars16x16",
+  "kind": "animated",
+  "file": "Sheets/mountainTempleChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "oryxHordeChars8x8",
+  "kind": "animated",
+  "file": "Sheets/oryxHordeChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "oryxHordeChars16x16",
+  "kind": "animated",
+  "file": "Sheets/oryxHordeChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "battleOryxChars8x8",
+  "kind": "animated",
+  "file": "Sheets/battleOryxChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "battleOryxChars16x16",
+  "kind": "animated",
+  "file": "Sheets/battleOryxChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "santaWorkshopChars8x8",
+  "kind": "animated",
+  "file": "Sheets/santaWorkshopChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "santaWorkshopChars16x16",
+  "kind": "animated",
+  "file": "Sheets/santaWorkshopChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "Hanami8x8chars",
+  "kind": "animated",
+  "file": "Sheets/Hanami8x8charsEmbed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 64,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "summerNexusChars8x8",
+  "kind": "animated",
+  "file": "Sheets/summerNexusChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "summerNexusChars16x16",
+  "kind": "animated",
+  "file": "Sheets/summerNexusChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "autumnNexusChars16x16",
+  "kind": "animated",
+  "file": "Sheets/autumnNexusChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "autumnNexusChars8x8",
+  "kind": "animated",
+  "file": "Sheets/autumnNexusChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "xmasNexusChars8x8",
+  "kind": "animated",
+  "file": "Sheets/xmasNexusChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "xmasNexusChars16x16",
+  "kind": "animated",
+  "file": "Sheets/xmasNexusChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "epicHiveChars8x8",
+  "kind": "animated",
+  "file": "Sheets/epicHiveChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "epicHiveChars16x16",
+  "kind": "animated",
+  "file": "Sheets/epicHiveChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "lostHallsChars16x16",
+  "kind": "animated",
+  "file": "Sheets/lostHallsChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "lostHallsChars8x8",
+  "kind": "animated",
+  "file": "Sheets/lostHallsChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "magicWoodsChars8x8",
+  "kind": "animated",
+  "file": "Sheets/magicWoodsChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "magicWoodsChars16x16",
+  "kind": "animated",
+  "file": "Sheets/magicWoodsChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "secludedThicketChars8x8",
+  "kind": "animated",
+  "file": "Sheets/secludedThicketChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "secludedThicketChars16x16",
+  "kind": "animated",
+  "file": "Sheets/secludedThicketChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "cursedLibraryChars8x8",
+  "kind": "animated",
+  "file": "Sheets/cursedLibraryChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "cursedLibraryChars16x16",
+  "kind": "animated",
+  "file": "Sheets/cursedLibraryChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "cursedLibraryCharsAvalon16x16",
+  "kind": "animated",
+  "file": "Sheets/cursedLibraryCharsAvalon16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 48,
+  "facing": "0"
+ },
+ {
+  "name": "lairOfDraconisChars8x8",
+  "kind": "animated",
+  "file": "Sheets/lairOfDraconisChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "lairOfDraconisChars16x16",
+  "kind": "animated",
+  "file": "Sheets/lairOfDraconisChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "lairOfShaitanChars16x16",
+  "kind": "animated",
+  "file": "Sheets/lairOfShaitanChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "alienInvasionChars8x8",
+  "kind": "animated",
+  "file": "Sheets/alienInvasionChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "alienInvasionChars16x16",
+  "kind": "animated",
+  "file": "Sheets/alienInvasionChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "fungalCavernChars8x8",
+  "kind": "animated",
+  "file": "Sheets/fungalCavernChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "fungalCavernChars16x16",
+  "kind": "animated",
+  "file": "Sheets/fungalCavernChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "crystalCaveChars8x8",
+  "kind": "animated",
+  "file": "Sheets/crystalCaveChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "crystalCaveChars16x16",
+  "kind": "animated",
+  "file": "Sheets/crystalCaveChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "innerWorkingsChars8x8",
+  "kind": "animated",
+  "file": "Sheets/innerWorkingsChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "innerWorkingsChars16x16",
+  "kind": "animated",
+  "file": "Sheets/innerWorkingsChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "oryxSanctuaryChars8x8",
+  "kind": "animated",
+  "file": "Sheets/oryxSanctuaryChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "oryxSanctuaryChars16x16",
+  "kind": "animated",
+  "file": "Sheets/oryxSanctuaryChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "oryxSanctuaryChars32x32",
+  "kind": "animated",
+  "file": "Sheets/oryxSanctuaryChars32x32Embed_.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32,
+  "sheetW": 224,
+  "sheetH": 32,
+  "facing": "0"
+ },
+ {
+  "name": "archbishopChars8x8",
+  "kind": "animated",
+  "file": "Sheets/archbishopChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "archbishopChars16x16",
+  "kind": "animated",
+  "file": "Sheets/archbishopChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "ancientRuinsChars8x8",
+  "kind": "animated",
+  "file": "Sheets/ancientRuinsChars8x8Embed_.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ },
+ {
+  "name": "ancientRuinsChars16x16",
+  "kind": "animated",
+  "file": "Sheets/ancientRuinsChars16x16Embed_.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 112,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "custom16x16chars",
+  "kind": "animated",
+  "file": "Sheets/custom16x16chars.png",
+  "mask": null,
+  "cellW": 16,
+  "cellH": 16,
+  "sheetW": 128,
+  "sheetH": 16,
+  "facing": "0"
+ },
+ {
+  "name": "custom32x32chars",
+  "kind": "animated",
+  "file": "Sheets/custom32x32chars.png",
+  "mask": null,
+  "cellW": 32,
+  "cellH": 32,
+  "sheetW": 256,
+  "sheetH": 32,
+  "facing": "0"
+ },
+ {
+  "name": "custom8x8chars",
+  "kind": "animated",
+  "file": "Sheets/custom8x8chars.png",
+  "mask": null,
+  "cellW": 8,
+  "cellH": 8,
+  "sheetW": 56,
+  "sheetH": 8,
+  "facing": "0"
+ }
+]

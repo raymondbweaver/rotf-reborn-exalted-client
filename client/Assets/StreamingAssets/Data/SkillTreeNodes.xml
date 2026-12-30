@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<Runes>
+    <Rune id="1" type="Node" amount="3" addType="Raw" stat="Wisdom"/>
+    <Rune id="2" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="3" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="4" type="Node" amount="2" addType="Percentage" stat="Wisdom"/>
+    <Rune id="5" type="Node" amount="1" addType="Percentage" stat="Wisdom"/>
+    <Rune id="6" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="7" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+    <Rune id="8" type="Node" amount="2" addType="Raw" stat="Wisdom"/>
+    <Rune id="9" type="Node" amount="1" addType="Percentage" stat="Wisdom"/>
+    <Rune id="10" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="11" type="Node" amount="3" addType="Percentage" stat="Wisdom"/>
+    <Rune id="12" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="13" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+
+    <Rune id="14" type="Node" amount="1" addType="Percentage" stat="Wisdom"/>
+    <Rune id="15" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="16" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="17" type="Main" stat="Survivor">
+        <MainBoost type="Percentage" stat="Health" value="18"/>
+        <MainBoost type="Percentage" stat="Mana" value="18"/>
+        <MainBoost type="Percentage" stat="Attack" value="-9"/>
+        <MainBoost type="Percentage" stat="rof" value="4"/>
+    </Rune>
+	<Rune id="18" type="Node" amount="1" addType="Raw" stat="Attack"/>
+    <Rune id="19" type="Node" amount="1" addType="Raw" stat="Dexterity"/>	
+    <Rune id="20" type="Node" amount="2" addType="Raw" stat="Attack"/>	
+    <Rune id="21" type="Node" amount="1" addType="Raw" stat="Dexterity"/>	
+    <Rune id="22" type="Node" amount="2" addType="Raw" stat="Dexterity"/>	
+    <Rune id="23" type="Main" stat="Infiltrator">
+        <MainBoost type="Percentage" stat="Speed" value="5"/>
+        <MainBoost type="Raw" stat="Evasion" value="25"/>
+        <MainBoost type="Percentage" stat="Defense" value="-20"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-5"/>
+        <MainBoost type="Percentage" stat="Attack" value="-5"/>
+        <MainBoost type="Percentage" stat="Vit" value="-5"/>
+        <MainBoost type="Percentage" stat="Health" value="-5"/>
+    </Rune>
+    <Rune id="24" type="Node" amount="1" addType="Raw" stat="Dexterity"/>	
+    <Rune id="25" type="Node" amount="1" addType="Raw" stat="Dexterity"/>	
+    <Rune id="26" type="Node" amount="1" addType="Raw" stat="Attack"/>
+	
+	<Rune id="27" type="Node" amount="2" addType="Percentage" stat="rof"/>
+    <Rune id="28" type="Node" amount="1" addType="Percentage" stat="rof"/>
+    <Rune id="29" type="Node" amount="1" addType="Raw" stat="Dexterity"/>
+    <Rune id="30" type="Node" amount="1" addType="Raw" stat="Attack"/>
+	<Rune id="31" type="Node" amount="1" addType="Raw" stat="Attack"/>
+    <Rune id="32" type="Node" amount="2" addType="Percentage" stat="rof"/>	
+    <Rune id="33" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="34" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="35" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="36" type="Node" amount="2" addType="Raw" stat="Defense"/>
+    <Rune id="37" type="Node" amount="2" addType="Raw" stat="Speed"/>	
+    <Rune id="38" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+    <Rune id="39" type="Node" amount="1" addType="Raw" stat="Defense"/>
+	
+	<Rune id="40" type="Node" amount="2" addType="Percentage" stat="Speed"/>
+    <Rune id="41" type="Node" amount="4" addType="Percentage" stat="Defense"/>
+    <Rune id="42" type="Node" amount="1" addType="Raw" stat="Defense"/>
+    <Rune id="43" type="Node" amount="1" addType="Raw" stat="Speed"/>
+	<Rune id="44" type="Node" amount="1" addType="Raw" stat="Defense"/>
+    <Rune id="45" type="Node" amount="2" addType="Raw" stat="Speed"/>	
+    <Rune id="46" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+    <Rune id="47" type="Node" amount="2" addType="Raw" stat="Speed"/>	
+    <Rune id="48" type="Node" amount="2" addType="Raw" stat="Defense"/>	
+    <Rune id="49" type="Node" amount="1" addType="Percentage" stat="Attack"/>
+    <Rune id="50" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+    <Rune id="51" type="Node" amount="2" addType="Raw" stat="Vitality"/>	
+    <Rune id="52" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+	
+	<Rune id="53" type="Node" amount="1" addType="Percentage" stat="Attack"/>
+    <Rune id="54" type="Node" amount="2" addType="Raw" stat="Vitality"/>
+    <Rune id="55" type="Node" amount="2" addType="Percentage" stat="Vitality"/>
+    <Rune id="56" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+	<Rune id="57" type="Node" amount="2" addType="Percentage" stat="Vitality"/>
+    <Rune id="58" type="Node" amount="5" addType="Percentage" stat="Defense"/>	
+    <Rune id="59" type="Node" amount="2" addType="Percentage" stat="Attack"/>	
+    <Rune id="60" type="Node" amount="3" addType="Percentage" stat="Vitality"/>	
+    <Rune id="61" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+    <Rune id="62" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+    <Rune id="63" type="Node" amount="2" addType="Percentage" stat="Vitality"/>	
+    <Rune id="64" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+    <Rune id="65" type="Node" amount="10" addType="Raw" stat="Health"/>
+	
+	<Rune id="66" type="Node" amount="5" addType="Raw" stat="Mana"/>
+    <Rune id="67" type="Node" amount="10" addType="Raw" stat="Mana"/>
+    <Rune id="68" type="Node" amount="5" addType="Raw" stat="Health"/>
+    <Rune id="69" type="Main" stat="Sentinel">
+        <MainBoost type="Percentage" stat="Defense" value="40"/>
+        <MainBoost type="Percentage" stat="Health" value="10"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-8"/>
+        <MainBoost type="Percentage" stat="rof" value="-8"/>
+    </Rune>
+	<Rune id="70" type="Node" amount="3" addType="Percentage" stat="Health"/>
+    <Rune id="71" type="Node" amount="3" addType="Percentage" stat="Mana"/>	
+    <Rune id="72" type="Node" amount="3" addType="Percentage" stat="Mana"/>	
+    <Rune id="73" type="Node" amount="10" addType="Raw" stat="Health"/>	
+    <Rune id="74" type="Node" amount="10" addType="Raw" stat="Mana"/>	
+    <Rune id="75" type="Main" stat="Looter">
+        <MainBoost type="Percentage" stat="LootBoost" value="15"/>
+        <MainBoost type="Percentage" stat="Health" value="-12"/>
+        <MainBoost type="Percentage" stat="Mana" value="-12"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-7"/>
+        <MainBoost type="Percentage" stat="Attack" value="-7"/>
+        <MainBoost type="Percentage" stat="Wisdom" value="-7"/>
+        <MainBoost type="Percentage" stat="Defense" value="-4"/>
+        <MainBoost type="Percentage" stat="Speed" value="-4"/>
+        <MainBoost type="Percentage" stat="Vitality" value="-4"/>
+    </Rune>
+    <Rune id="76" type="Node" amount="5" addType="Raw" stat="Health"/>	
+    <Rune id="77" type="Node" amount="5" addType="Raw" stat="Health"/>	
+    <Rune id="78" type="Node" amount="5" addType="Raw" stat="Mana"/>
+	
+	<Rune id="79" type="Node" amount="5" addType="Raw" stat="Mana"/>
+    <Rune id="80" type="Node" amount="2" addType="Percentage" stat="Health"/>
+    <Rune id="81" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+    <Rune id="82" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+	<Rune id="83" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+    <Rune id="84" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>	
+    <Rune id="85" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>	
+    <Rune id="86" type="Node" amount="1" addType="Raw" stat="Evasion"/>	
+    <Rune id="87" type="Node" amount="2" addType="Raw" stat="Evasion"/>	
+    <Rune id="88" type="Node" amount="1" addType="Raw" stat="Evasion"/>
+    <Rune id="89" type="Node" amount="1" addType="Raw" stat="Evasion"/>	
+    <Rune id="90" type="Node" amount="3" addType="Raw" stat="Evasion"/>	
+    <Rune id="91" type="Node" amount="4" addType="Percentage" stat="Evasion"/>
+	
+	<Rune id="92" type="Node" amount="1" addType="Raw" stat="Evasion"/>
+    <Rune id="93" type="Node" amount="2" addType="Raw" stat="Evasion"/>
+    <Rune id="94" type="Node" amount="3" addType="Percentage" stat="Evasion"/>
+    <Rune id="95" type="Node" amount="2" addType="Raw" stat="Speed"/>
+	<Rune id="96" type="Node" amount="1" addType="Raw" stat="Speed"/>
+    <Rune id="97" type="Node" amount="3" addType="Percentage" stat="Speed"/>	
+    <Rune id="98" type="Node" amount="1" addType="Percentage" stat="Speed"/>	
+    <Rune id="99" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>	
+    <Rune id="100" type="Node" amount="1" addType="Raw" stat="Evasion"/>	
+    <Rune id="101" type="Node" amount="1" addType="Raw" stat="Speed"/>
+    <Rune id="102" type="Node" amount="5" addType="Raw" stat="Health"/>	
+    <Rune id="103" type="Node" amount="5" addType="Raw" stat="Mana"/>	
+    <Rune id="104" type="Node" amount="2" addType="Percentage" stat="Health"/>
+	
+	<Rune id="105" type="Node" amount="2" addType="Percentage" stat="Mana"/>
+    <Rune id="106" type="Node" amount="3" addType="Percentage" stat="Health"/>
+    <Rune id="107" type="Node" amount="3" addType="Percentage" stat="Mana"/>
+    <Rune id="108" type="Node" amount="10" addType="Raw" stat="Health"/>
+	<Rune id="109" type="Node" amount="10" addType="Raw" stat="Mana"/>
+    <Rune id="110" type="Node" amount="1" addType="Percentage" stat="rof"/>	
+    <Rune id="111" type="Node" amount="1" addType="Percentage" stat="rof"/>	
+    <Rune id="112" type="Node" amount="1" addType="Raw" stat="Attack"/>	
+    <Rune id="113" type="Node" amount="1" addType="Raw" stat="Dexterity"/>	
+    <Rune id="114" type="Node" amount="1" addType="Raw" stat="Attack"/>
+    <Rune id="115" type="Node" amount="2" addType="Percentage" stat="Dexterity"/>	
+    <Rune id="116" type="Node" amount="2" addType="Percentage" stat="Attack"/>	
+    <Rune id="117" type="Node" amount="2" addType="Raw" stat="Wisdom"/>
+	
+	<Rune id="118" type="Node" amount="2" addType="Percentage" stat="Wisdom"/>
+    <Rune id="119" type="Node" amount="4" addType="Percentage" stat="Wisdom"/>
+    <Rune id="120" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="121" type="Main" stat="Maniac">
+        <MainBoost type="Percentage" stat="Dexterity" value="10"/>
+        <MainBoost type="Percentage" stat="rof" value="5"/>
+        <MainBoost type="Percentage" stat="Attack" value="-12"/>
+        <MainBoost type="Percentage" stat="Health" value="-8"/>
+        <MainBoost type="Percentage" stat="Speed" value="-4"/>
+        <MainBoost type="Percentage" stat="Vitality" value="-4"/>
+    </Rune>
+	<Rune id="122" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="123" type="Node" amount="1" addType="Raw" stat="Wisdom"/>	
+    <Rune id="124" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+    <Rune id="125" type="Node" amount="2" addType="Raw" stat="Vitality"/>	
+    <Rune id="126" type="Node" amount="1" addType="Percentage" stat="Vitality"/>	
+    <Rune id="127" type="Main" stat="Butcher">
+        <MainBoost type="Percentage" stat="Attack" value="10"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-6"/>
+        <MainBoost type="Percentage" stat="rof" value="-5"/>
+        <MainBoost type="Percentage" stat="Speed" value="-4"/>
+        <MainBoost type="Percentage" stat="Defense" value="-4"/>
+        <MainBoost type="Percentage" stat="Wisdom" value="-3"/>
+        <MainBoost type="Percentage" stat="Vitality" value="-3"/>
+    </Rune>
+    <Rune id="128" type="Node" amount="10" addType="Raw" stat="Health"/>	
+    <Rune id="129" type="Node" amount="5" addType="Raw" stat="Health"/>	
+    <Rune id="130" type="Node" amount="10" addType="Raw" stat="Health"/>
+	
+	<Rune id="131" type="Node" amount="1" addType="Percentage" stat="Vitality"/>
+    <Rune id="132" type="Node" amount="1" addType="Percentage" stat="rof"/>
+    <Rune id="133" type="Node" amount="1" addType="Percentage" stat="Dexterity"/>
+    <Rune id="134" type="Node" amount="1" addType="Percentage" stat="Dexterity"/>
+	<Rune id="135" type="Node" amount="1" addType="Percentage" stat="rof"/>
+	<Rune id="136" type="Node" amount="1" addType="Raw" stat="Evasion"/>
+    <Rune id="137" type="Node" amount="1" addType="Percentage" stat="Evasion"/>	
+    <Rune id="138" type="Node" amount="2" addType="Raw" stat="Evasion"/>	
+    <Rune id="139" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="140" type="Node" amount="3" addType="Raw" stat="Health"/>	
+    <Rune id="141" type="Node" amount="3" addType="Raw" stat="Mana"/>
+    <Rune id="142" type="Node" amount="1" addType="Percentage" stat="Health"/>	
+    <Rune id="143" type="Node" amount="1" addType="Percentage" stat="Mana"/>	
+	
+	<Rune id="144" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="145" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+    <Rune id="146" type="Node" amount="1" addType="Raw" stat="Speed"/>
+    <Rune id="147" type="Node" amount="1" addType="Raw" stat="Attack"/>
+	<Rune id="148" type="Node" amount="2" addType="Percentage" stat="Defense"/>
+	<Rune id="149" type="Node" amount="1" addType="Raw" stat="Defense"/>
+    <Rune id="150" type="Node" amount="2" addType="Raw" stat="Defense"/>	
+    <Rune id="151" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+    <Rune id="152" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+    <Rune id="153" type="Node" amount="2" addType="Percentage" stat="Defense"/>	
+    <Rune id="154" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+    <Rune id="155" type="Node" amount="2" addType="Percentage" stat="Defense"/>	
+    <Rune id="156" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+	
+	<Rune id="157" type="Node" amount="1" addType="Percentage" stat="rof"/>
+    <Rune id="158" type="Node" amount="1" addType="Raw" stat="Attack"/>
+    <Rune id="159" type="Node" amount="1" addType="Percentage" stat="rof"/>
+    <Rune id="160" type="Node" amount="1" addType="Raw" stat="Attack"/>
+	<Rune id="161" type="Node" amount="1" addType="Raw" stat="Speed"/>
+	<Rune id="162" type="Node" amount="1" addType="Raw" stat="Speed"/>
+    <Rune id="163" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="164" type="Node" amount="1" addType="Raw" stat="Speed"/>	
+    <Rune id="165" type="Node" amount="1" addType="Percentage" stat="Speed"/>	
+    <Rune id="166" type="Node" amount="1" addType="Percentage" stat="Speed"/>	
+    <Rune id="167" type="Node" amount="1" addType="Percentage" stat="Speed"/>
+    <Rune id="168" type="Node" amount="3" addType="Raw" stat="Evasion"/>	
+    <Rune id="169" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+	
+	<Rune id="170" type="Node" amount="1" addType="Raw" stat="Wisdom"/>
+    <Rune id="171" type="Node" amount="2" addType="Percentage" stat="rof"/>
+    <Rune id="172" type="Node" amount="2" addType="Percentage" stat="Vitality"/>
+    <Rune id="173" type="Main" stat="Juggernaut">
+        <MainBoost type="Percentage" stat="Vitality" value="20"/>
+        <MainBoost type="Percentage" stat="Health" value="12"/>
+        <MainBoost type="Percentage" stat="Defense" value="-5"/>
+        <MainBoost type="Percentage" stat="Speed" value="-5"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-5"/>
+        <MainBoost type="Percentage" stat="Attack" value="-5"/>
+    </Rune>
+	<Rune id="174" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+	<Rune id="175" type="Node" amount="5" addType="Raw" stat="Health"/>
+    <Rune id="176" type="Node" amount="5" addType="Raw" stat="Mana"/>	
+    <Rune id="177" type="Node" amount="1" addType="Percentage" stat="Health"/>	
+    <Rune id="178" type="Node" amount="1" addType="Percentage" stat="Mana"/>	
+    <Rune id="179" type="Main" stat="Adept">
+        <MainBoost type="Percentage" stat="Wisdom" value="20"/>
+        <MainBoost type="Percentage" stat="Mana" value="12"/>
+        <MainBoost type="Percentage" stat="Defense" value="-5"/>
+        <MainBoost type="Percentage" stat="Speed" value="-5"/>
+        <MainBoost type="Percentage" stat="Dexterity" value="-5"/>
+        <MainBoost type="Percentage" stat="Attack" value="-5"/>
+    </Rune>
+    <Rune id="180" type="Node" amount="2" addType="Raw" stat="Attack"/>
+    <Rune id="181" type="Node" amount="2" addType="Raw" stat="Defense"/>	
+    <Rune id="182" type="Node" amount="3" addType="Percentage" stat="Defense"/>	
+	
+	<Rune id="183" type="Node" amount="1" addType="Raw" stat="Defense"/>
+    <Rune id="184" type="Node" amount="1" addType="Percentage" stat="Defense"/>
+    <Rune id="185" type="Node" amount="1" addType="Raw" stat="Vitality"/>
+	<Rune id="186" type="Node" amount="1" addType="Raw" stat="Attack"/>
+	<Rune id="187" type="Node" amount="1" addType="Raw" stat="Dexterity"/>
+	<Rune id="188" type="Node" amount="1" addType="Raw" stat="Speed"/>
+    <Rune id="189" type="Node" amount="1" addType="Raw" stat="Defense"/>	
+    <Rune id="190" type="Node" amount="1" addType="Raw" stat="Vitality"/>	
+    <Rune id="191" type="Node" amount="1" addType="Raw" stat="Wisdom"/>	
+	<Rune id="192" type="Node" amount="5" addType="Raw" stat="Health"/>
+    <Rune id="193" type="Node" amount="5" addType="Raw" stat="Mana"/>
+    <Rune id="194" type="Node" amount="2" addType="Raw" stat="Evasion"/>	
+    <Rune id="195" type="Node" amount="1" addType="Percentage" stat="LootBoost"/>
+	
+</Runes>

@@ -1,0 +1,26 @@
+// Works out once where grass and stones stand, whenever the land in view changes. The drawing then only bends and lights them.
+#pragma kernel Meadow
+#pragma kernel Rubble
+#pragma exclude_renderers glcore gles3
+#define COMPUTE 1
+#include "Soil3D.cginc"
+struct Tuft { float2 at; float2 more; float3 color; float up; };
+StructuredBuffer<float2> _Tiles; uint _Count, _Each; AppendStructuredBuffer<Tuft> _Out;
+
+[numthreads(64, 1, 1)]
+void Meadow(uint3 id : SV_DispatchThreadID)
+{
+    uint n = id.x + id.y * 4096 * 16; if (n >= _Count * _Each) return; float2 corner = _Tiles[n / _Each]; float k = n % _Each; float2 r = float2(hash2(corner * 1.37 + k * 3.1), hash2(corner * 2.11 + k * 5.7 + 9)), w = corner + r; int own = kindAt(w).r;
+    if (own != 1 && plain(w).r > .5) return;
+    Land l; int under = groundAt(w, l); float thick = mixn(w, .22);
+    if (under == 1) { float rim = l.low.g > 0 || l.top != l.low.r ? saturate((l.share - .45) * 3) : 1; if (thick < .30 + .1 * r.x || rim < r.y * .9) return; float3 own2 = lin(l.top == 1 ? l.cTop : l.cLow); float chill = cold(w); if (hash2(w * 9.7) < chill * .72) return; Tuft t; t.at = w; t.more = float2(thick * lerp(.55, 1, rim), r.y); t.color = lerp(own2, float3(.096, .138, .044) * (dot(own2, .33) * 2.6 + .4), .66) * lerp(1, float3(1.5, 1.08, .60), smoothstep(.50, .68, mixn(w + 43, .06)) * .8); t.color = lerp(t.color, float3(.235, .185, .08), saturate(chill * 1.5) * .85); t.more.x *= 1 - .45 * chill; t.up = lift(w); _Out.Append(t); return; }
+}
+
+[numthreads(64, 1, 1)]
+void Rubble(uint3 id : SV_DispatchThreadID)
+{
+    uint n = id.x + id.y * 4096 * 16; if (n >= _Count * _Each) return; float2 corner = _Tiles[n / _Each]; float k = n % _Each; float2 r = float2(hash2(corner * 1.93 + k * 4.1), hash2(corner * 2.71 + k * 6.3 + 5)), w = corner + r;
+    float field = smoothstep(.40, .72, mixn(w, .16)); Land l; int under = groundAt(w, l); if (under < 2 || under > 5) return; float rim = l.share < .999 && l.share > .001 ? 1 - abs(l.share - .5) * 2 : 0; // more of them where one land ends
+    if (hash2(corner * 3.7 + k) > max(field, rim * .8) * (under == 3 ? .09 + rim * .6 : under == 2 ? .40 : .9)) return;
+    float3 c = lin(under == l.top ? l.cTop : l.cLow); float g = dot(c, .333); Tuft t; t.at = w; t.more = float2(lerp(.016, .080, pow(hash2(w * 31), 3)) * (under == 5 ? 1.25 : 1), r.x * 40); t.color = under == 3 ? float3(.13, .13, .14) * (.6 + r.y) : lerp(g, c, .7) * (.55 + .7 * r.y); t.up = lift(w); _Out.Append(t);
+}

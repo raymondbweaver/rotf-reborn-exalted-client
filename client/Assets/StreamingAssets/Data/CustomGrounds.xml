@@ -1,0 +1,2133 @@
+﻿<GroundTypes>
+    <Ground type="0x2000" id="FB Red Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x61</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2001" id="FB Red Water">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x60</Index>
+        </Texture>
+        <Sink/>
+        <BlendPriority>2</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+    </Ground>
+    <Ground type="0x2002" id="RB Green Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x63</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2003" id="RB Green Water">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x62</Index>
+        </Texture>
+        <Sink/>
+        <BlendPriority>2</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+    </Ground>
+    <Ground type="0x2004" id="SC White Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x64</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+    </Ground>
+    <Ground type="0x2005" id="SC Purple Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x65</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2006" id="TM Dirt">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x66</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+    </Ground>
+    <Ground type="0x2007" id="TM Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x67</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2008" id="GOR Green Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x140</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x2009" id="GOR Brown Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x141</Index>
+        </Texture>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+    <Ground type="0x200A" id="GOR Plank Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x142</Index>
+        </Texture>
+        <BlendPriority>3</BlendPriority>
+    </Ground>
+    <Ground type="0x200B" id="GOR Plank Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x143</Index>
+        </Texture>
+        <BlendPriority>3</BlendPriority>
+    </Ground>
+    <Ground type="0x200C" id="GOR Stone">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x144</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x200D" id="GOR Stone Symbol">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x145</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x200E" id="GOR Grass Light">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x146</Index>
+        </Texture>
+        <BlendPriority>6</BlendPriority>
+    </Ground>
+    <Ground type="0x200F" id="GOR Grass Dark">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x133</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2010" id="GOR Brown Squares">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x147</Index>
+        </Texture>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+    <Ground type="0x2011" id="CM Brick Up">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x57</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2012" id="CM Brick Down">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x58</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2013" id="CM Cross">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x59</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2014" id="CM Water">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x5A</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <Sink/>
+    </Ground>
+    <Ground type="0x2015" id="CM Slab">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x5b</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2016" id="CM Slab2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x5c</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2017" id="SG Dirt left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2b0</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2018" id="SG Dirt Top">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2b1</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2019" id="SG Dirt Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2b2</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201A" id="SG Dirt Mid Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c0</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201B" id="SG Dirt Mid Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c1</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201C" id="SG Dirt Mid Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c2</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201D" id="SG Dirt Bottom Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d0</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201E" id="SG Dirt Bottom Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d1</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x201F" id="SG Dirt Bottom Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d2</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2020" id="SG Dirt">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b3</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b4</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b5</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b6</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x2022" id="SG Dirt Corner Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c3</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2023" id="SG Dirt Corner Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c4</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2024" id="SG Dirt Corner Bottom Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d3</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2025" id="SG Dirt Corner Bottom Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d4</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2026" id="SG Dirt Horizontal">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2e2</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2e3</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2e4</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2027" id="SG Dirt Vertical">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2c5</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2d5</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2e5</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2028" id="SG Water Light">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c6</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <Sink/>
+    </Ground>
+    <Ground type="0x2029" id="SG Water Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d6</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <NoWalk/>
+        <Sink/>
+    </Ground>
+    <Ground type="0x202A" id="SG Water Dark">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2e6</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <NoWalk/>
+        <Sink/>
+    </Ground>
+    <Ground type="0x202B" id="SG White Water Light">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x286</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <NoWalk/>
+        <Sink/>
+    </Ground>
+    <Ground type="0x202C" id="SG White Water Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x296</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <NoWalk/>
+        <Sink/>
+    </Ground>
+    <Ground type="0x202D" id="SG White Water Dark">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2A6</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+        <NoWalk/>
+        <Sink/>
+    </Ground>
+    <Ground type="0x202E" id="SG White Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x270</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x202F" id="SG White Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x271</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2030" id="SG White Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x272</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2031" id="SG White Mid Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x280</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2032" id="SG White Mid Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x281</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2033" id="SG White Mid Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x282</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2034" id="SG White Bottom Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x290</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2035" id="SG White Bottom Mid">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x291</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2036" id="SG White Bottom Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x292</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2037" id="SG White Corner Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x283</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2038" id="SG White Corner Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x284</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2039" id="SG White Bottom Corner Left">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x293</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203A" id="SG White Bottom Corner Right">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x294</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203B" id="SG White Dirt">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x273</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x274</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x275</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x276</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203C" id="SG White Vert 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2a5</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203D" id="SG White Vert 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x295</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203E" id="SG White Vert 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x285</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x203F" id="SG White Horiz 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2a2</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2040" id="SG White Horiz 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2a3</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2041" id="SG White Horiz 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2a4</Index>
+        </Texture>
+        <BlendPriority>0</BlendPriority>
+    </Ground>
+    <Ground type="0x2042" id="ASG Grey 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xe6</Index>
+        </Texture>
+        <BlendPriority>10</BlendPriority>
+    </Ground>
+    <Ground type="0x2043" id="ASG Red Horizontal">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xe7</Index>
+        </Texture>
+        <BlendPriority>11</BlendPriority>
+    </Ground>
+    <Ground type="0x2044" id="ASG Red Vertical">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xe8</Index>
+        </Texture>
+        <BlendPriority>11</BlendPriority>
+    </Ground>
+    <Ground type="0x2045" id="ASG Red Wave">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xe9</Index>
+        </Texture>
+        <BlendPriority>9</BlendPriority>
+    </Ground>
+    <Ground type="0x2046" id="ASG Red Patch">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xeA</Index>
+        </Texture>
+        <BlendPriority>8</BlendPriority>
+    </Ground>
+    <Ground type="0x2047" id="ASG Red Crack">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xeB</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+    <Ground type="0x2048" id="ASG Red Dot">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xec</Index>
+        </Texture>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+    <Ground type="0x2049" id="ASG Grey 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xeD</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x204A" id="ASG Grey 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xeE</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x204B" id="ASG Red Shart">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0xeF</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x204C" id="FM Gravel">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cf</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2df</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ef</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ff</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+    <Ground type="0x204D" id="FM Grass">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cb</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cc</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cd</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ce</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>6</BlendPriority>
+    </Ground>
+    <Ground type="0x204E" id="ASG HDL Gray 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b9</Index>
+        </Texture>
+        <BlendPriority>-3</BlendPriority>
+    </Ground>
+    <Ground type="0x204F" id="ASG HDL Gray 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1bA</Index>
+        </Texture>
+        <BlendPriority>-2</BlendPriority>
+    </Ground>
+    <Ground type="0x2050" id="ASG HDL Gray 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1bB</Index>
+        </Texture>
+        <BlendPriority>-1</BlendPriority>
+    </Ground>
+    <Ground type="0x2051" id="ASG Rainbow 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b0</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2052" id="ASG Rainbow 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b1</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2053" id="ASG Rainbow 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b2</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2054" id="ASG Rainbow 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b3</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2055" id="ASG Rainbow 5">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b4</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2056" id="ASG Rainbow 6">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b5</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2057" id="ASG Rainbow 7">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b6</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2058" id="ASG Rainbow 8">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b7</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x2059" id="ASG Rainbow 9">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1b8</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x205A" id="ASG Loki Tile 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1bc</Index>
+        </Texture>
+        <BlendPriority>-4</BlendPriority>
+    </Ground>
+    <Ground type="0x205B" id="ASG Loki Tile 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1bD</Index>
+        </Texture>
+        <BlendPriority>-5</BlendPriority>
+    </Ground>
+    <Ground type="0x205C" id="ILLU Light Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x48</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+    </Ground>
+    <Ground type="0x205D" id="ILLU Grey Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x49</Index>
+        </Texture>
+        <BlendPriority>1</BlendPriority>
+    </Ground>
+    <Ground type="0x205E" id="ILLU Dark Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x4A</Index>
+        </Texture>
+        <BlendPriority>3</BlendPriority>
+    </Ground>
+    <Ground type="0x205F" id="TODD Tile 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x075</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2060" id="TODD Tile 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x076</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2061" id="TODD A Tile 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x077</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2062" id="TODD A Tile 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x078</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2063" id="TODD A Tile 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x079</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2064" id="TODD A Tile 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x07a</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2065" id="TODD A Tile 5">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x085</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2066" id="TODD A Tile 6">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x086</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2067" id="TODD A Tile 7">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x087</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2068" id="TODD A Tile 8">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x088</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x2069" id="TODD A Tile 9">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x089</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x206A" id="TODD A Tile 10">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x08a</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x206B" id="TODD A Tile 11">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x08b</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x206C" id="TODD A Tile 12">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x08c</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x206D" id="TODD Tile 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x095</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x206E" id="TODD Tile 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0a5</Index>
+        </Texture>
+        <BlendPriority>2</BlendPriority>
+    </Ground>
+    <Ground type="0x206F" id="TODD B Tile 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x096</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2070" id="TODD B Tile 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x097</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2071" id="TODD B Tile 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x098</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2072" id="TODD B Tile 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x099</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2073" id="TODD B Tile 5">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x09a</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2074" id="TODD B Tile 6">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x09b</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2075" id="TODD B Tile 7">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x09c</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2076" id="TODD B Tile 8">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0a6</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2077" id="TODD B Tile 9">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0a7</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2078" id="TODD B Tile 10">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0a8</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x2079" id="TODD B Tile 11">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0a9</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x207A" id="TODD B Tile 12">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0aa</Index>
+        </Texture>
+        <Sink/>
+        <Speed>0.6</Speed>
+    </Ground>
+    <Ground type="0x207b" id="ASG Tile15">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1be</Index>
+        </Texture>
+    </Ground>
+
+    <Ground type="0x207c" id="ASG Tile16">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x1bf</Index>
+        </Texture>
+    </Ground>
+    <Ground type="0x207d" id="Snake Venom Tile">
+        <DisplayId>Venom</DisplayId>
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x265</Index>
+        </Texture>
+        <MinDamage>75</MinDamage>
+        <MaxDamage>75</MaxDamage>
+        <Sink/>
+        <Speed>0.8</Speed>
+        <Animate dx="0.3" dy="0.3">Wave</Animate>
+    </Ground>
+
+    <Ground type="0x50fd" id="GL Frostwood">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x303</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x304</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x305</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x306</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x50fe" id="GL Frostwood Kriomag Border TL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x300</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x50ff" id="GL Frostwood Kriomag Border T">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x301</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5100" id="GL Frostwood Kriomag Border TR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x302</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5101" id="GL Frostwood Kriomag Border L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x310</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5102" id="GL Frostwood Kriomag Border R">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x312</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5103" id="GL Frostwood Kriomag Border BL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x320</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5104" id="GL Frostwood Kriomag Border B">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x321</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5105" id="GL Frostwood Kriomag Border BR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x322</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5106" id="GL Frostwood on Kriomag">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x311</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5107" id="GL Kriomag on Frostwood">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x331</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x5108" id="GL Frostwood ITL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x313</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5109" id="GL Frostwood ITR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x314</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510a" id="GL Frostwood IBL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x323</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510b" id="GL Frostwood IBR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x324</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510c" id="GL Frostwood IVT">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x315</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510d" id="GL Frostwood IVM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x325</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510e" id="GL Frostwood IVB">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x335</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x510f" id="GL Frostwood IHL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x332</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5110" id="GL Frostwood IHM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x333</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5111" id="GL Frostwood IHR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x334</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5112" id="GL Snowplains">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x307</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x308</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x309</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x30a</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>8</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5113" id="GL Snowplains Kriomag Border TL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x317</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5114" id="GL Snowplains Kriomag Border T">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x318</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5115" id="GL Snowplains Kriomag Border TR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x319</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5116" id="GL Snowplains Kriomag Border L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x327</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5117" id="GL Snowplains Kriomag Border R">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x329</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5118" id="GL Snowplains Kriomag Border BL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x337</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5119" id="GL Snowplains Kriomag Border B">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x338</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x511a" id="GL Snowplains Kriomag Border BR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x339</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x511b" id="GL Snowplains on Kriomag">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x328</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x511c" id="GL Kriomag on Snowplains">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x30b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x511d" id="GL Snowplains ITL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x31a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x511e" id="GL Snowplains ITR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x31b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x511f" id="GL Snowplains IBL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x32a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5120" id="GL Snowplains IBR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x32b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5121" id="GL Snowplains IVT">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x30c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5122" id="GL Snowplains IVM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x31c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5123" id="GL Snowplains IVB">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x32c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5124" id="GL Snowplains IHL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x33a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5125" id="GL Snowplains IHM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x33b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x5126" id="GL Snowplains IHR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x33c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x50fa" id="GL Kriomag L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x316</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>9</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x50fb" id="GL Kriomag M">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x326</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>8</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x50fc" id="GL Kriomag D">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x336</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>7</BlendPriority>
+        <NoWalk/>
+    </Ground>
+    <Ground type="0x51AA" id="Pokerface Tile">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x03c</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x03d</Index>
+            </Texture>
+        </RandomTexture>
+    </Ground>
+    <Ground type="0x51AB" id="GL Flamefeather Grass">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cb</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cc</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cd</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ce</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51AC" id="GL Flamefeather Dirt">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2cf</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2df</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ef</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ff</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51AD" id="GL Flamefeather Grass Border TL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c8</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51AE" id="GL Flamefeather Grass Border T">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2c9</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51AF" id="GL Flamefeather Grass Border TR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ca</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B0" id="GL Flamefeather Grass Border L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d8</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B1" id="GL Flamefeather Grass Border R">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2da</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B2" id="GL Flamefeather Grass Border BL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2e8</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B3" id="GL Flamefeather Grass Border B">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2e9</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B4" id="GL Flamefeather Grass Border BR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ea</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B5" id="GL Flamefeather Dirt on Grass">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2d9</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B6" id="GL Grass on Flamefeather Dirt">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2f9</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B7" id="GL Flamefeather Dirt ITL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2db</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B8" id="GL Flamefeather Dirt ITR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2dc</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51B9" id="GL Flamefeather Dirt IBL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2eb</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BA" id="GL Flamefeather Dirt IBR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ec</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BB" id="GL Flamefeather Dirt IVT">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2dd</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BC" id="GL Flamefeather Dirt IVM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ed</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BD" id="GL Flamefeather Dirt IVB">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2fd</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BE" id="GL Flamefeather Dirt IHL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2fa</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51BF" id="GL Flamefeather Dirt IHM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2fb</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C0" id="GL Flamefeather Dirt IHR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2fc</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+    <Ground type="0x51C1" id="GL Splinterspire Grass">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b8</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2b9</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2ba</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x2bb</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>8</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C2" id="GL Splinterspire Rock">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x27b</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x27c</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x27d</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x27e</Index>
+            </Texture>
+        </RandomTexture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C3" id="GL Splinterspire Water L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x28e</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>9</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x51C4" id="GL Splinterspire Water M">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x29e</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>8</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x51C5" id="GL Splinterspire Water D">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ae</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>7</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x51C6" id="GL Splinterspire Rock Water Border TL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x278</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C7" id="GL Splinterspire Rock Water Border T">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x279</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C8" id="GL Splinterspire Rock Water Border TR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x27a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51C9" id="GL Splinterspire Rock Water Border L">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x288</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51CA" id="GL Splinterspire Rock Water Border R">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x28a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Cb" id="GL Splinterspire Rock Water Border BL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x298</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Cc" id="GL Splinterspire Rock Water Border B">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x299</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Cd" id="GL Splinterspire Rock Water Border BR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x29a</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Ce" id="GL Splinterspire Rock on Water">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x289</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Cf" id="GL Water on Splinterspire Rock">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2a9</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+        <NoWalk/>
+    </Ground>
+
+    <Ground type="0x51D0" id="GL Splinterspire Rock ITL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x28b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D1" id="GL Splinterspire Rock ITR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x28c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D2" id="GL Splinterspire Rock IBL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x29b</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D3" id="GL Splinterspire Rock IBR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x29c</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D4" id="GL Splinterspire Rock IVT">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x28d</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D5" id="GL Splinterspire Rock IVM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x29d</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D6" id="GL Splinterspire Rock IVB">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ad</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D7" id="GL Splinterspire Rock IHL">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2aa</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D8" id="GL Splinterspire Rock IHM">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ab</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51D9" id="GL Splinterspire Rock IHR">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x2ac</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51DA" id="RotfTile3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x052</Index>
+        </Texture>
+    </Ground>
+
+    <Ground type="0x51DB" id="AG G 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0e6</Index>
+        </Texture>
+        <BlendPriority>10</BlendPriority>
+    </Ground>
+
+
+
+    <Ground type="0x51DC" id="SF Motherland 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x157</Index>
+        </Texture>
+        <BlendPriority>12</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51DD" id="AG G 6">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0eb</Index>
+        </Texture>
+        <BlendPriority>7</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51DF" id="AG G 7">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0ec</Index>
+        </Texture>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+    <Ground type="0x51E0" id="AG G 8">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0ed</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51E1" id="AG G 9">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0ee</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51E2" id="AG G 10">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0ef</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51E3" id="AG G 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0e7</Index>
+        </Texture>
+        <BlendPriority>11</BlendPriority>
+    </Ground>
+    <Ground type="0x51E4" id="AG G 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0e8</Index>
+        </Texture>
+        <BlendPriority>11</BlendPriority>
+    </Ground>
+    <Ground type="0x51E5" id="AG G 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0e9</Index>
+        </Texture>
+        <BlendPriority>9</BlendPriority>
+    </Ground>
+    <Ground type="0x51E6" id="AG G 5">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x0ea</Index>
+        </Texture>
+        <BlendPriority>8</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51E7" id="SF Goldenvein">
+        <RandomTexture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x153</Index>
+            </Texture>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x156</Index>
+            </Texture>
+        </RandomTexture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>4</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+
+    <Ground type="0x51E8" id="SP Water 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x350</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>1</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+
+    <Ground type="0x51E9" id="SP Water 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x351</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>1</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+
+    <Ground type="0x51EA" id="SP Water 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x352</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <BlendPriority>1</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+
+    <Ground type="0x51EB" id="SP Stone 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x340</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51EC" id="SP Stone 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x341</Index>
+        </Texture>
+        <NoWalk/>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51ED" id="SP Stone 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x342</Index>
+        </Texture>
+        <NoWalk/>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51EE" id="SP Thing 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x343</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51EF" id="SP Thing 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x344</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F0" id="SP Thing 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x345</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F1" id="SP Thing 4">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x346</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F2" id="SP Thing 5">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x347</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F3" id="SP Thing 6">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x356</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F4" id="SP Thing 7">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x357</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51F5" id="SP Thing 8">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x380</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F6" id="SP Thing 9">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x381</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F7" id="SP Thing 10">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x382</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+    <Ground type="0x51F8" id="SP Thing 11">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x383</Index>
+        </Texture>
+        <BlendPriority>4</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51F9" id="SP Grass 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x353</Index>
+        </Texture>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51FA" id="SP Grass 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x354</Index>
+        </Texture>
+        <NoWalk/>
+        <BlendPriority>5</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51FB" id="SP Grass 3">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x355</Index>
+        </Texture>
+        <NoWalk/>
+        <BlendPriority>6</BlendPriority>
+    </Ground>
+
+    <Ground type="0x51Fc" id="SP Lava 1">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x364</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <MinDamage>70</MinDamage>
+        <MaxDamage>90</MaxDamage>
+        <BlendPriority>9</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+
+    <Ground type="0x51Fd" id="SP Lava 2">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x365</Index>
+        </Texture>
+        <Animate dx="0.7" dy="0.7">Wave</Animate>
+        <MinDamage>90</MinDamage>
+        <MaxDamage>100</MaxDamage>
+        <BlendPriority>9</BlendPriority>
+        <Speed>0.8</Speed>
+        <Sink/>
+    </Ground>
+    <Ground type="0x51FE" id="SP Top Tile">
+        <Texture>
+            <File>custom8x8</File>
+            <Index>0x341</Index>
+        </Texture>
+        <Top>
+            <Texture>
+                <File>custom8x8</File>
+                <Index>0x372</Index>
+            </Texture>
+        </Top>
+    </Ground>
+</GroundTypes>

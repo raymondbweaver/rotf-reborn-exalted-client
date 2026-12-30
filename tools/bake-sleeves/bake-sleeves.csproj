@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Hangs the cloth of our own sleeves (World3D/SleeveForge.cs) once, at leisure, and keeps the folds in StreamingAssets/Hands. "dotnet run -c Release" bakes; with "look out.ppm" behind it, it draws them. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UnityManaged>C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Managed\UnityEngine</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\SleeveForge.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\HandForge.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\HandRig.cs" />
+    <Reference Include="$(UnityManaged)\UnityEngine.CoreModule.dll" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The drawing maths of Scripts/WorldView without Unity running: vectors and colours are plain C# in Unity's own assembly. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <UnityManaged>C:\Program Files\Unity\Hub\Editor\6000.6.12f1\Editor\Data\Managed\UnityEngine</UnityManaged>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\WorldView\WorldCamera.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\WorldView\Bitmap.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\WorldView\VectorShape.cs" />
+    <Reference Include="$(UnityManaged)\UnityEngine.CoreModule.dll" />
+  </ItemGroup>
+</Project>
