@@ -13,7 +13,7 @@ namespace RotfReborn.World3D
         {
             int black = g.Mat(Stuff.Horn, 0x1E1E24), steel = g.Mat(Stuff.Steel, 0x9CA2AC, 1, 0, 3), bright = g.Mat(Stuff.Steel, 0xE4E8EE, 1.2f, 0, 4), wood = g.Mat(Stuff.Wood, 0x3A2A22), dark = g.Mat(Stuff.Wood, 0x241A18), brass = g.Mat(Stuff.Gold, 0xB08A48), hide = g.Mat(Stuff.Leather, 0x2A2022), cord = g.Mat(Stuff.Leather, 0x58443A);
             var b = new BwBow(g, new[] { 0.016f, 0.112f, 0.080f, 0.108f, 0.150f, 0.082f, 0.210f, 0.034f, 0.246f, -0.018f, 0.262f, -0.026f }) { Tie = 0.93f, Shaft = 0.43f, Over = 0.046f }; b.Nock.z = b.P(b.Tie, 1).z - 0.006f; b.Nock.x = -0.0105f;
-            BwTiller(g, wood, bright, -0.170f, 0.135f, t => new Vector2(0.0125f + 0.010f * Mathf.Pow(1 - t, 5) + 0.003f * Mathf.Pow(t, 6), 0.0118f + 0.003f * Mathf.Pow(1 - t, 6)), 0.020f);
+            BwTiller(g, wood, bright, -0.170f, 0.135f, t => new Vector2(0.0125f + 0.010f * Sure.Powf(1 - t, 5) + 0.003f * Sure.Powf(t, 6), 0.0118f + 0.003f * Sure.Powf(1 - t, 6)), 0.020f);
             b.Both(m =>
             {
                 // three leaves of steel, each shorter than the last, held by clamps

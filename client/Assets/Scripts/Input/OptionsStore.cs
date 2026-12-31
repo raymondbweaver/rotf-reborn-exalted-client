@@ -15,6 +15,8 @@ namespace RotfReborn.Controls
         public const double DefaultAngle = Math.PI * 7 / 4;
 
         private readonly Dictionary<string, object> data = new Dictionary<string, object>(); // bool, double, string, or null
+        // Files saved by v2.3 hold "Quest" though nobody chose it: it was the default. They change over once; who picks Quest afterwards keeps it.
+        private const string PlayersOnce = "minimapPlayersOnce";
         private static readonly HashSet<string> keyNames = new HashSet<string>();
         private static readonly Dictionary<string, object> defaults = new Dictionary<string, object>();
         private int version;
@@ -40,7 +42,7 @@ namespace RotfReborn.Controls
                 ("showStatistics", false), ("disableAllParticles", false), ("hideParticles", 2.0), ("uiQuality", false), ("FS", true), ("disableAllyParticles", true), ("hideList", 0.0), ("cursorSelect", "4"),
                 ("HPBarcolors", true), ("showTierTag", true), ("reduceParticles", 2.0), ("itemDataOutlines", 0.0), ("toggleBarText", 1.0), ("sellMaxyPots", 2.0), ("smartProjectiles", false), ("projOutline", true),
                 ("dynamicHPcolor", true), ("playerObjectType", 782.0), ("musicVolume", 0.5), ("playSFX", true), ("playPewPew", true), ("centerOnPlayer", true), ("preferredServer", null),
-                ("cameraAngle", DefaultAngle), ("defaultCameraAngle", DefaultAngle), ("showQuestPortraits", true), ("minimapTooltipPriority", "Quest"), ("allowRotation", true), ("charIdUseMap", "{}"), ("drawShadows", true), ("textBubbles", true), ("showGlobalChat", true), ("showTellChat", true), ("showPartyChat", true), ("showGuildChat", true),
+                ("cameraAngle", DefaultAngle), ("defaultCameraAngle", DefaultAngle), ("showQuestPortraits", true), ("minimapTooltipPriority", "Players") /* the AIR client: Quest */, (PlayersOnce, true), ("allowRotation", true), ("charIdUseMap", "{}"), ("drawShadows", true), ("textBubbles", true), ("showGlobalChat", true), ("showTellChat", true), ("showPartyChat", true), ("showGuildChat", true),
                 ("showTradePopup", true), ("paymentMethod", null), ("showGuildInvitePopup", true), ("contextualClick", true), ("inventorySwap", true), ("GPURender", true), ("eyeCandyParticles", true),
                 ("hpBars", true), ("allyShots", false), ("allyDamage", true), ("noAllyNotifications", false), ("fps", 60.0), ("noParticlesMaster", false), ("dynamicDamage", true), ("damageHpInfo", true),
                 ("popupScale", 1.0), ("chatScale", 1.0), ("containerPreview", 0.0), ("containerPreviewScope", 0.0),
@@ -153,6 +155,7 @@ namespace RotfReborn.Controls
                 if (i >= json.Length) return null; i++; return b.ToString();
             }
             if (!Is('{')) return;
+            Put(PlayersOnce, false);
             do
             {
                 string name = Text(); if (name == null || !Is(':')) break; Space(); if (i >= json.Length) break;
@@ -162,6 +165,7 @@ namespace RotfReborn.Controls
                 if (word == "true" || word == "false") Put(name, word == "true"); else if (word == "null") Put(name, null);
                 else if (double.TryParse(word, NumberStyles.Float, CultureInfo.InvariantCulture, out double d) && !double.IsNaN(d) && !double.IsInfinity(d)) Put(name, d); else break;
             } while (Is(','));
+            if (!Get(PlayersOnce, false)) { Put(PlayersOnce, true); Put("minimapTooltipPriority", "Players"); }
             SetDefaults();
         }
     }

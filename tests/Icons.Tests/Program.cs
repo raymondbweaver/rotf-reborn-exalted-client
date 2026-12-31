@@ -11,12 +11,17 @@ static class Program
         if (a.Length > 1 && a[1] == "sheet") { Sheet(a); return 0; }
         try { HeadBook.Load(Read("World3D/heads.bin")); MoveBook.Load(Read("World3D/moves.bin")); HairBook.Load(Read("World3D/hair.bin")); Note.Load(System.Text.Encoding.UTF8.GetString(Read("Data/Figures.tsv"))); } catch (IOException) { }
         if (a.Length > 4 && a[1] == "photo") return Photo.Run(a, lib, sheets, Png);
+        // .NET turns what is no number into 0, Mono into a far negative index: a model with such a corner fails only in the game
+        int hollow = 0; Parallel.ForEach(lib.Objects.Values.Where(o => o.IsItem && o.SlotType != 10 && o.SlotType != 26), new ParallelOptions { MaxDegreeOfParallelism = Math.Max(2, Environment.ProcessorCount / 3) }, d =>
+        {
+            var f = FlatOf(d); if (f == null) return; foreach (bool fine in new[] { true, false }) { try { var st = Sculptor.Item(d.Id, d.SlotType, f, d.Type * 7919 & 0xFFFF, fine, out _); if (st == null) continue; int n = st.Corners.Count(c => !float.IsFinite(c.At.x + c.At.y + c.At.z + c.Normal.x + c.Normal.y + c.Normal.z)); if (n > 0) { System.Threading.Interlocked.Increment(ref hollow); Console.WriteLine($"NO NUMBER {d.Id} ({(fine ? "fine" : "far")}): {n} of {st.Corners.Count} corners, in " + string.Join(", ", st.Corners.Where(c => !float.IsFinite(c.At.x + c.At.y + c.At.z + c.Normal.x + c.Normal.y + c.Normal.z)).GroupBy(c => c.Slot).Select(g => $"{st.Slots[g.Key].Stuff} x{g.Count()}"))); } } catch (Exception e) { System.Threading.Interlocked.Increment(ref hollow); Console.WriteLine($"FAILED {d.Id}: {e.Message}"); } }
+        }); Console.WriteLine($"{hollow} models with corners that are no number"); if (a.Length > 1 && a[1] == "numbers") return hollow == 0 ? 0 : 1;
         int bad = 0, models = 0, all = 0; long most = 0; var gate = new object(); var clock = System.Diagnostics.Stopwatch.StartNew();
         Parallel.ForEach(lib.Objects.Values.Where(o => o.IsItem && (o.SlotType != 10 || o.Type % 7 == 0)), () => new IconPainter(), (d, _, painter) =>
         {
             var f = FlatOf(d); if (f == null) return painter; var c = System.Diagnostics.Stopwatch.StartNew(); try { var px = IconArt.Make(d.Id, d.SlotType, d.Tier, f, d.Type * 7919 & 0xFFFF, 128, painter, out bool model, Woven(d)); int solid = px.Count(q => q.a > 128); lock (gate) { all++; if (model) models++; most = Math.Max(most, c.ElapsedMilliseconds); if (solid < 300 || solid > 15800) { bad++; Console.WriteLine($"{d.Id} ({d.SlotType}): {solid} points"); } } } catch (Exception e) { lock (gate) { bad++; Console.WriteLine(d.Id + ": " + e); } } return painter;
         }, _ => { });
-        Console.WriteLine($"{all} items, {models} as models, {bad} bad, slowest {most} ms, all {clock.ElapsedMilliseconds} ms"); return bad == 0 ? 0 : 1;
+        Console.WriteLine($"{all} items, {models} as models, {bad} bad, slowest {most} ms, all {clock.ElapsedMilliseconds} ms"); return bad + hollow == 0 ? 0 : 1;
     }
 
     static void Sheet(string[] a)

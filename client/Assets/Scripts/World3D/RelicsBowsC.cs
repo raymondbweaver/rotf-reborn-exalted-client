@@ -41,7 +41,7 @@ namespace RotfReborn.World3D
                 b.Limb(wine, m, t => new Vector2(0.0105f - 0.0055f * t, 0.0105f - 0.0055f * t) * (1 + 0.08f * Sn(t * 40)), null, false, 0, 1, 34);
                 // the blade: from the limb's middle it sweeps out and forward past the grip
                 Vector3[] back = { b.P(0.90f, m, 0, 0.002f), V(0, m * 0.286f, 0.022f), V(0, m * 0.232f, 0.082f), V(0, m * 0.150f, 0.126f), V(0, m * 0.066f, 0.146f) }; var o = new[] { new Vector2(1, 0), new Vector2(0.35f, 1), new Vector2(-1, 0.75f), new Vector2(-1, -0.75f), new Vector2(0.35f, -1) };
-                g.S.Loft(steel, Curve(g.N(24), t => BwThrough(back, t) - V(0, m * 0.020f, 0.012f) * (Sn(Math.Min(1, t * 1.15f) * 2.75f))), t => new Vector2(0.0275f * Mathf.Pow(Sn((0.10f + 0.90f * t) * 3.14159f), 0.7f) + 0.0004f, 0.0040f * (1.05f - t)), o, V(0, -m, -0.7f).normalized, thing, true, 195, 0, 255, new[] { edge, steel, wine, steel, edge });
+                g.S.Loft(steel, Curve(g.N(24), t => BwThrough(back, t) - V(0, m * 0.020f, 0.012f) * (Sn(Math.Min(1, t * 1.15f) * 2.75f))), t => new Vector2(0.0275f * Sure.Powf(Sn((0.10f + 0.90f * t) * 3.14159f), 0.7f) + 0.0004f, 0.0040f * (1.05f - t)), o, V(0, -m, -0.7f).normalized, thing, true, 195, 0, 255, new[] { edge, steel, wine, steel, edge });
                 b.Band(gold, 0.885f, m, new Vector2(0.0088f, 0.0092f), 0.010f, true); b.Band(gold, 0.55f, m, new Vector2(0.0100f, 0.0100f), 0.005f); g.Skull(bone, soul, b.P(0.80f, m, 0, 0.004f), 0.024f); g.Horn(bone, b.P(0.99f, m), b.D(1, m), b.N(1, m) * -0.5f, 0.040f, 0.0058f, 30, 7);
                 for (int i = 0; i < (g.Fine ? 4 : 2); i++) { float p = i * 1.57f + 0.6f; g.Tube(hair, Curve(g.N(18), t => b.P(0.03f + (0.40f + 0.06f * i) * t, m, (0.0135f + 0.012f * t * Sn(t * 5 + p)) * Cs(p + t * 7), (0.0135f + 0.010f * t) * Sn(p + t * 7))), t => 0.0050f * (1.05f - t), 7); }
             });
@@ -60,7 +60,7 @@ namespace RotfReborn.World3D
             var o = new[] { new Vector2(0.55f, 1), new Vector2(1, 0.45f), new Vector2(1, -0.45f), new Vector2(0.55f, -1), new Vector2(-0.55f, -1), new Vector2(-1, -0.45f), new Vector2(-1, 0.45f), new Vector2(-0.55f, 1) };
             b.Both(m =>
             {
-                float Deep(float t) => 0.0150f + 0.0190f * Mathf.Pow(Sn(Math.Min(1, t * 1.25f) * 3.1416f), 1.2f) - 0.0070f * t; b.Limb(plate, m, t => new Vector2(0.0135f - 0.0055f * t, Deep(t)), o, true, 0, 0.98f, 26, 190); b.Limb(violet, m, t => new Vector2(0.0152f - 0.0055f * t, Deep(t) * 0.55f), o, true, 0.08f, 0.76f, 20, 190);
+                float Deep(float t) => 0.0150f + 0.0190f * Sure.Powf(Math.Max(0, Sn(Math.Min(1, t * 1.25f) * 3.1416f)), 1.2f) - 0.0070f * t; b.Limb(plate, m, t => new Vector2(0.0135f - 0.0055f * t, Deep(t)), o, true, 0, 0.98f, 26, 190); b.Limb(violet, m, t => new Vector2(0.0152f - 0.0055f * t, Deep(t) * 0.55f), o, true, 0.08f, 0.76f, 20, 190);
                 BwRunes(b, rune, m, 0.14f, 0.70f, 5, t => 0.0154f - 0.0055f * t, 0.0085f);
                 // knotwork: two strands that cross
                 if (g.Fine) foreach (float x in new[] { -1f, 1 }) for (int k = 0; k < 2; k++) { float p = k * 3.14159f; g.S.Loft(silver, b.Way(m, 0.10f, 0.74f, 54, t => new Vector2(x * (0.0146f - 0.0055f * t + 0.0012f * Cs(t * 60 + p)), Deep(t) * 0.80f + 0.0034f * Sn(t * 60 + p))), t => Vector2.one * 0.0014f, Statue.Edge4, Vector3.right, thing, true, 170); }

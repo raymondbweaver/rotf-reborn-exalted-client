@@ -151,7 +151,7 @@ namespace RotfReborn.World3D
             /// <summary>A petal, leaf or feather with a body: from at along way, its face toward face, curling up by curl.</summary>
             public void Petal(int slot, Vector3 at, Vector3 way, Vector3 face, float len, float wide, float curl = 0.25f, float cup = 0.25f, float point = 0.5f, int vein = -1, int nu = 6, int nv = 7, float thick = 0.0014f)
             {
-                way = Statue.Unit(way, Vector3.up); var x = Statue.Unit(Vector3.Cross(face, way), Vector3.right); var n = Vector3.Cross(way, x); float Wide(float v) => wide * (float)Math.Pow(Math.Max(0, Sn(0.10f + 3.04f * (float)Math.Pow(v, 0.8f + 0.7f * (1 - point)))), 0.75f); Vector3 At(float u, float v) { float q = 2 * u - 1; return at + way * (len * v) + x * (q * Wide(v)) + n * (len * curl * v * v + wide * cup * q * q); }
+                way = Statue.Unit(way, Vector3.up); var x = Statue.Unit(Vector3.Cross(face, way), Vector3.right); var n = Vector3.Cross(way, x); float Wide(float v) => wide * (float)Sure.Pow(Math.Max(0, Sn(0.10f + 3.04f * (float)Sure.Pow(v, 0.8f + 0.7f * (1 - point)))), 0.75f); Vector3 At(float u, float v) { float q = 2 * u - 1; return at + way * (len * v) + x * (q * Wide(v)) + n * (len * curl * v * v + wide * cup * q * q); }
                 ShSkin(G, slot, G.N(nu), G.N(nv), At, q => n, false, (u, v) => 0.80f + 0.20f * v, 150); if (thick > 0) ShSkin(G, slot, G.N(nu), G.N(nv), (u, v) => At(u, v) - n * thick, q => -n, false, (u, v) => 0.6f); if (vein >= 0) G.Loft(vein, Curve(G.N(6), t => At(0.5f, 0.03f + 0.9f * t) + n * 0.0004f), t => Vector2.one * wide * 0.055f * (1.1f - 0.8f * t), Statue.Edge4, x);
             }
             /// <summary>Stitches along a line on a surface.</summary>
@@ -190,7 +190,7 @@ namespace RotfReborn.World3D
         {
             public readonly Vector3 C; public readonly float M, R; private readonly Vector3 axis, up; private readonly float flare; public Func<float, float, float> Form; public Vector3 Scale = Vector3.one;
             public HvPad(HvSmith h, float m, float r, float el, float fl) { g = h.G; M = m; R = r * (0.4f + 0.6f * h.W); flare = fl; C = Sculptor.M(h.Arm, m) + V(m * -0.014f, -0.004f, -0.001f); axis = V(m * Cs(el), Sn(el), 0); up = V(-m * Sn(el), Cs(el), 0); out_ = q => q - C; }
-            public override Vector3 P(float x, float y, float lift = 0) { float l = (float)Math.Sqrt(x * x + y * y), t = l / R, s = l < 1e-6f ? 0 : Sn(t) / l; var d = axis * Cs(t) + Vector3.forward * (x * s) + up * (y * s); float r = R + lift + (Form == null ? 0 : Form(x, y)) + (y < 0 ? flare * y * y / R : 0); return C + new Vector3(d.x * Scale.x, d.y * Scale.y, d.z * Scale.z) * r; }
+            public override Vector3 P(float x, float y, float lift = 0) { float l = (float)Sure.Sqrt(x * x + y * y), t = l / R, s = l < 1e-6f ? 0 : Sn(t) / l; var d = axis * Cs(t) + Vector3.forward * (x * s) + up * (y * s); float r = R + lift + (Form == null ? 0 : Form(x, y)) + (y < 0 ? flare * y * y / R : 0); return C + new Vector3(d.x * Scale.x, d.y * Scale.y, d.z * Scale.z) * r; }
             public override Vector3 N(float x, float y) { const float e = 0.003f; var q = Vector3.Cross(P(x, y + e) - P(x, y - e), P(x + e, y) - P(x - e, y)); var o = P(x, y) - C; return Statue.Unit(Vector3.Dot(q, o) < 0 ? -q : q, o); }
         }
         /// <summary>A limb: x round it (0 its front), y from its lower end upward.</summary>

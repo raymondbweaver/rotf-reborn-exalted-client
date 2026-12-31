@@ -65,7 +65,7 @@ namespace RotfReborn.World3D
             void Tie(int a, int b, float l, float how, float push, bool fa, bool fb) { if (fa && fb) return; ta.Add(a); tb.Add(b); rest.Add(l); pullA.Add(fa ? 0 : fb ? how : how * 0.5f); pullB.Add(fb ? 0 : fa ? how : how * 0.5f); kind.Add(push); }
             for (int j = 0; j < rows; j++)
             {
-                bool h = held[j], h1 = j + 1 < rows && held[j + 1], h2 = j + 2 < rows && held[j + 2]; int at = j * w; float diag = (float)Math.Sqrt(across[j] * across[j] + down * down);
+                bool h = held[j], h1 = j + 1 < rows && held[j + 1], h2 = j + 2 < rows && held[j + 2]; int at = j * w; float diag = (float)Sure.Sqrt(across[j] * across[j] + down * down);
                 for (int i = 0; i < w; i++) { int a = at + i, r = i + 1 < w ? a + 1 : Closed ? at : -1, r2 = i + 2 < w ? a + 2 : Closed ? at + i + 2 - w : -1; if (r >= 0) Tie(a, r, across[j], 0.9f, 0.50f, h, h); if (r2 >= 0) Tie(a, r2, across[j] * 2, 0.10f + 0.35f * stiff, -1, h, h); if (j + 1 < rows) { Tie(a, a + w, down, 0.95f, 1, h, h1); if (r >= 0) { Tie(a, r + w, diag, 0.22f, 0.15f, h, h1); Tie(r, a + w, diag, 0.22f, 0.15f, h, h1); } } if (j + 2 < rows) Tie(a, a + w * 2, down * 2, 0.08f + 0.25f * stiff, -1, h, h2); }
             }
             if (gap != null && !Closed) for (int j = 0; j < rows; j++) Tie(j * w, j * w + w - 1, gap(j / (rows - 1f)), 0.5f, 1, held[j], held[j]); // the two front edges do not part farther than this
@@ -75,7 +75,7 @@ namespace RotfReborn.World3D
                 float drag = step < steps * 3 / 4 ? 0.965f : 0.80f; for (int j = 0; j < rows; j++) if (!held[j]) for (int i = j * w, e = i + w; i < e; i++) { float qx = x[i], qy = y[i], qz = z[i]; x[i] = qx + (qx - ox[i]) * drag; y[i] = qy + (qy - oy[i]) * drag - pull; z[i] = qz + (qz - oz[i]) * drag; if (gather > 0) { x[i] -= qx * gather; z[i] -= qz * gather; } /* a skirt falls in on itself: so its width becomes folds */ ox[i] = qx; oy[i] = qy; oz[i] = qz; }
                 for (int it = 0; it < 4; it++) for (int t = 0; t < m; t++)
                 {
-                    int a = A[t], b = B[t]; float dx = x[b] - x[a], dy = y[b] - y[a], dz = z[b] - z[a], ll = dx * dx + dy * dy + dz * dz, l0 = L[t], k = 1; if (ll < l0 * l0) { k = S[t]; if (k < 0) k = 1; } else if (S[t] < 0) continue; if (ll < 1e-14f) continue; float l = (float)Math.Sqrt(ll); k *= (l - l0) / l; float ka = k * KA[t], kb = k * KB[t]; x[a] += dx * ka; y[a] += dy * ka; z[a] += dz * ka; x[b] -= dx * kb; y[b] -= dy * kb; z[b] -= dz * kb; // cloth can be pulled, hardly pushed
+                    int a = A[t], b = B[t]; float dx = x[b] - x[a], dy = y[b] - y[a], dz = z[b] - z[a], ll = dx * dx + dy * dy + dz * dz, l0 = L[t], k = 1; if (ll < l0 * l0) { k = S[t]; if (k < 0) k = 1; } else if (S[t] < 0) continue; if (ll < 1e-14f) continue; float l = (float)Sure.Sqrt(ll); k *= (l - l0) / l; float ka = k * KA[t], kb = k * KB[t]; x[a] += dx * ka; y[a] += dy * ka; z[a] += dz * ka; x[b] -= dx * kb; y[b] -= dy * kb; z[b] -= dz * kb; // cloth can be pulled, hardly pushed
                 }
                 for (int j = 0; j < rows; j++) if (!held[j]) for (int i = j * w, e = i + w; i < e; i++) { var q = new Vector3(x[i], y[i], z[i]); for (int o = 0; o < body.Length; o++) Out(body[o], ref q); if (under != null) under.Off(ref q); if (q.y < 0.004f) { q.y = 0.004f; ox[i] += (q.x - ox[i]) * 0.6f; oy[i] += (q.y - oy[i]) * 0.6f; oz[i] += (q.z - oz[i]) * 0.6f; } x[i] = q.x; y[i] = q.y; z[i] = q.z; }
             }
@@ -83,17 +83,17 @@ namespace RotfReborn.World3D
         }
         private static void Out(in Solid s, ref Vector3 q)
         {
-            float hi = Math.Max(s.A.y + s.Ra, s.B.y + s.Rb), lo = Math.Min(s.A.y - s.Ra, s.B.y - s.Rb); if (q.y > hi || q.y < lo) return; var d = s.B - s.A; float ll = d.x * d.x + d.y * d.y + d.z * d.z, t = ll < 1e-9f ? 0 : Mathf.Clamp01(((q.x - s.A.x) * d.x + (q.y - s.A.y) * d.y + (q.z - s.A.z) * d.z) / ll), r = s.Ra + (s.Rb - s.Ra) * t; float x = q.x - s.A.x - d.x * t, y = q.y - s.A.y - d.y * t, z = (q.z - s.A.z - d.z * t) / s.Flat, l2 = x * x + y * y + z * z; if (l2 >= r * r || l2 < 1e-10f) return; float k = r / (float)Math.Sqrt(l2); q.x += x * (k - 1); q.y += y * (k - 1); q.z += z * (k - 1) * s.Flat;
+            float hi = Math.Max(s.A.y + s.Ra, s.B.y + s.Rb), lo = Math.Min(s.A.y - s.Ra, s.B.y - s.Rb); if (q.y > hi || q.y < lo) return; var d = s.B - s.A; float ll = d.x * d.x + d.y * d.y + d.z * d.z, t = ll < 1e-9f ? 0 : Mathf.Clamp01(((q.x - s.A.x) * d.x + (q.y - s.A.y) * d.y + (q.z - s.A.z) * d.z) / ll), r = s.Ra + (s.Rb - s.Ra) * t; float x = q.x - s.A.x - d.x * t, y = q.y - s.A.y - d.y * t, z = (q.z - s.A.z - d.z * t) / s.Flat, l2 = x * x + y * y + z * z; if (l2 >= r * r || l2 < 1e-10f) return; float k = r / (float)Sure.Sqrt(l2); q.x += x * (k - 1); q.y += y * (k - 1); q.z += z * (k - 1) * s.Flat;
         }
         // how far out this cloth reaches, by the way round and the height: what the next layer lies on
         private const int Round = 48, Rows = 14; private const double Tau = Math.PI * 2; private volatile float[] far; private float top, low;
         private void Reach()
         {
-            if (far != null) return; var r = new float[(Round + 1) * (Rows + 1)]; float hi = 0, lo = 9; foreach (var q in P) { hi = Math.Max(hi, q.y); lo = Math.Min(lo, q.y); } for (int j = 0; j <= Rows; j++) for (int i = 0; i < Round; i++) { float best = 0; for (int k = -1; k <= 1; k++) for (int h = -1; h <= 1; h++) { float u = (i + k * 0.5f) / Round; var q = At(u - (float)Math.Floor(u), Mathf.Clamp01((j + h * 0.5f) / Rows)); best = Math.Max(best, (float)Math.Sqrt(q.x * q.x + q.z * q.z)); } r[j * (Round + 1) + i] = best; } for (int j = 0; j <= Rows; j++) r[j * (Round + 1) + Round] = r[j * (Round + 1)]; top = hi; low = lo; far = r;
+            if (far != null) return; var r = new float[(Round + 1) * (Rows + 1)]; float hi = 0, lo = 9; foreach (var q in P) { hi = Math.Max(hi, q.y); lo = Math.Min(lo, q.y); } for (int j = 0; j <= Rows; j++) for (int i = 0; i < Round; i++) { float best = 0; for (int k = -1; k <= 1; k++) for (int h = -1; h <= 1; h++) { float u = (i + k * 0.5f) / Round; var q = At(u - (float)Math.Floor(u), Mathf.Clamp01((j + h * 0.5f) / Rows)); best = Math.Max(best, (float)Sure.Sqrt(q.x * q.x + q.z * q.z)); } r[j * (Round + 1) + i] = best; } for (int j = 0; j <= Rows; j++) r[j * (Round + 1) + Round] = r[j * (Round + 1)]; top = hi; low = lo; far = r;
         }
         private void Off(ref Vector3 q)
         {
-            var f = far; float y = (top - q.y) / (top - low) * Rows; if (y < 0 || y > Rows + 0.5f) return; float x = (float)(Math.Atan2(q.x, q.z) / Tau) * Round; if (x < 0) x += Round; int i = Math.Min(Round - 1, (int)x), j = Math.Min(Rows - 1, (int)y), a = j * (Round + 1) + i; x -= i; y = Math.Min(1, y - j); float r = Mathf.Lerp(Mathf.Lerp(f[a], f[a + 1], x), Mathf.Lerp(f[a + Round + 1], f[a + Round + 2], x), y) + 0.0115f, l = (float)Math.Sqrt(q.x * q.x + q.z * q.z); if (l >= r || l < 1e-5f) return; q.x *= r / l; q.z *= r / l;
+            var f = far; float y = (top - q.y) / (top - low) * Rows; if (y < 0 || y > Rows + 0.5f) return; float x = (float)(Math.Atan2(q.x, q.z) / Tau) * Round; if (x < 0) x += Round; int i = Math.Min(Round - 1, (int)x), j = Math.Min(Rows - 1, (int)y), a = j * (Round + 1) + i; x -= i; y = Math.Min(1, y - j); float r = Mathf.Lerp(Mathf.Lerp(f[a], f[a + 1], x), Mathf.Lerp(f[a + Round + 1], f[a + Round + 2], x), y) + 0.0115f, l = (float)Sure.Sqrt(q.x * q.x + q.z * q.z); if (l >= r || l < 1e-5f) return; q.x *= r / l; q.z *= r / l;
         }
         private void Normals()
         {

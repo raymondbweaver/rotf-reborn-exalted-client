@@ -18,7 +18,7 @@ namespace RotfReborn.World3D
         /// <summary>Works out what every measurement needs again.</summary>
         public void Ready()
         {
-            Vector3 lo = Vector3.one * 1e9f, hi = -lo; Box(ref lo, ref hi); Mid = (lo + hi) / 2; Ball = (hi - lo).magnitude / 2; if (Kind != Kinds.Cone) return; dir = B - A; len = dir.magnitude; dir = len > 1e-6f ? dir / len : Vector3.up; slope = len > 1e-6f ? Mathf.Clamp((Ra - Rb) / len, -0.98f, 0.98f) : 0; sx = Size.x > 0 ? 1 / Size.x : 1; cosine = (float)Math.Sqrt(1 - slope * slope);
+            Vector3 lo = Vector3.one * 1e9f, hi = -lo; Box(ref lo, ref hi); Mid = (lo + hi) / 2; Ball = (hi - lo).magnitude / 2; if (Kind != Kinds.Cone) return; dir = B - A; len = dir.magnitude; dir = len > 1e-6f ? dir / len : Vector3.up; slope = len > 1e-6f ? Mathf.Clamp((Ra - Rb) / len, -0.98f, 0.98f) : 0; sx = Size.x > 0 ? 1 / Size.x : 1; cosine = (float)Sure.Sqrt(1 - slope * slope);
         }
 
         public float Along(Vector3 p) => Kind == Kinds.Cone ? Mathf.Clamp01(Vector3.Dot(p - A, dir) / Math.Max(1e-5f, len)) : Kind == Kinds.Skirt ? Mathf.Clamp01((A.y - p.y) / Math.Max(1e-5f, Size.y)) : 0;
@@ -31,31 +31,31 @@ namespace RotfReborn.World3D
                 case Kinds.Cone:
                 {
                     if (sx != 1) { float u = (x * X.x + y * X.y + z * X.z) * (sx - 1); x += X.x * u; y += X.y * u; z += X.z * u; } // flat sections: narrower space across X
-                    float h = x * dir.x + y * dir.y + z * dir.z, rr = (float)Math.Sqrt(Math.Max(0, x * x + y * y + z * z - h * h)), c = cosine, t = h * c - rr * slope; // round cone
-                    if (t <= 0) return (float)Math.Sqrt(h * h + rr * rr) - Ra; if (t >= len * c) { float e = h - len; return (float)Math.Sqrt(e * e + rr * rr) - Rb; } return rr * c + h * slope - Ra;
+                    float h = x * dir.x + y * dir.y + z * dir.z, rr = (float)Sure.Sqrt(Math.Max(0, x * x + y * y + z * z - h * h)), c = cosine, t = h * c - rr * slope; // round cone
+                    if (t <= 0) return (float)Sure.Sqrt(h * h + rr * rr) - Ra; if (t >= len * c) { float e = h - len; return (float)Sure.Sqrt(e * e + rr * rr) - Rb; } return rr * c + h * slope - Ra;
                 }
                 case Kinds.Ball:
                 {
-                    float a = x * X.x + y * X.y + z * X.z, b = x * Y.x + y * Y.y + z * Y.z, c = x * Z.x + y * Z.y + z * Z.z; a /= Size.x; b /= Size.y; c /= Size.z; float k0 = (float)Math.Sqrt(a * a + b * b + c * c); a /= Size.x; b /= Size.y; c /= Size.z; float k1 = (float)Math.Sqrt(a * a + b * b + c * c);
+                    float a = x * X.x + y * X.y + z * X.z, b = x * Y.x + y * Y.y + z * Y.z, c = x * Z.x + y * Z.y + z * Z.z; a /= Size.x; b /= Size.y; c /= Size.z; float k0 = (float)Sure.Sqrt(a * a + b * b + c * c); a /= Size.x; b /= Size.y; c /= Size.z; float k1 = (float)Sure.Sqrt(a * a + b * b + c * c);
                     return k1 < 1e-6f ? -Math.Min(Size.x, Math.Min(Size.y, Size.z)) : k0 * (k0 - 1) / k1;
                 }
                 case Kinds.Box:
                 {
                     float a = x * X.x + y * X.y + z * X.z, b = x * Y.x + y * Y.y + z * Y.z, c = x * Z.x + y * Z.y + z * Z.z, w = 1 + Taper * b / Size.y; if (Deep != 0) c -= Deep * (1 - a * a / (Size.x * Size.x)); // bent round the body
-                    a = Math.Abs(a) - Size.x * w + Round; b = Math.Abs(b) - Size.y + Round; c = Math.Abs(c) - Size.z + Round; float o = (float)Math.Sqrt(Math.Max(a, 0) * Math.Max(a, 0) + Math.Max(b, 0) * Math.Max(b, 0) + Math.Max(c, 0) * Math.Max(c, 0));
+                    a = Math.Abs(a) - Size.x * w + Round; b = Math.Abs(b) - Size.y + Round; c = Math.Abs(c) - Size.z + Round; float o = (float)Sure.Sqrt(Math.Max(a, 0) * Math.Max(a, 0) + Math.Max(b, 0) * Math.Max(b, 0) + Math.Max(c, 0) * Math.Max(c, 0));
                     return o + Math.Min(0, Math.Max(a, Math.Max(b, c))) - Round;
                 }
                 case Kinds.Band:
                 {
-                    float a = x * X.x + y * X.y + z * X.z, b = x * Y.x + y * Y.y + z * Y.z, c = x * Z.x + y * Z.y + z * Z.z; float qa = a / Size.x, qc = c / Size.z, l = (float)Math.Sqrt(qa * qa + qc * qc), g = (float)Math.Sqrt(qa * qa / (Size.x * Size.x) + qc * qc / (Size.z * Size.z)), dr = g < 1e-5f ? -Size.x : l * (l - 1) / g;
-                    float u = Math.Abs(dr) - Ra + Round, v = Math.Abs(b) - Size.y + Round; return (float)Math.Sqrt(Math.Max(u, 0) * Math.Max(u, 0) + Math.Max(v, 0) * Math.Max(v, 0)) + Math.Min(0, Math.Max(u, v)) - Round;
+                    float a = x * X.x + y * X.y + z * X.z, b = x * Y.x + y * Y.y + z * Y.z, c = x * Z.x + y * Z.y + z * Z.z; float qa = a / Size.x, qc = c / Size.z, l = (float)Sure.Sqrt(qa * qa + qc * qc), g = (float)Sure.Sqrt(qa * qa / (Size.x * Size.x) + qc * qc / (Size.z * Size.z)), dr = g < 1e-5f ? -Size.x : l * (l - 1) / g;
+                    float u = Math.Abs(dr) - Ra + Round, v = Math.Abs(b) - Size.y + Round; return (float)Sure.Sqrt(Math.Max(u, 0) * Math.Max(u, 0) + Math.Max(v, 0) * Math.Max(v, 0)) + Math.Min(0, Math.Max(u, v)) - Round;
                 }
                 default: // a bell of cloth from A down: B.x and B.z how wide at the hem, Size.x and .z at the top
                 {
-                    float t = Mathf.Clamp01(-y / Size.y), s = (float)Math.Pow(t, Taper <= 0 ? 1 : Taper), rx = Size.x + (B.x - Size.x) * s, rz = Size.z + (B.z - Size.z) * s; float l = (float)Math.Sqrt(x * x / (rx * rx) + z * z / (rz * rz)), r = (float)Math.Sqrt(x * x + z * z);
+                    float t = Mathf.Clamp01(-y / Size.y), s = (float)Sure.Pow(t, Taper <= 0 ? 1 : Taper), rx = Size.x + (B.x - Size.x) * s, rz = Size.z + (B.z - Size.z) * s; float l = (float)Sure.Sqrt(x * x / (rx * rx) + z * z / (rz * rz)), r = (float)Sure.Sqrt(x * x + z * z);
                     if (Folds > 0 && r > 1e-4f) { float an = (float)Math.Atan2(z, x), f = (float)Math.Cos(an * Folds + 1.7 * Math.Sin(an * 2 + 1)) * 0.65f + (float)Math.Cos(an * (Folds * 0.6f + 1) + 2) * 0.35f; l -= f * Deep * t / Math.Min(rx, rz); }
                     float d = (l - 1) * Math.Min(rx, rz) * 0.92f, e = Math.Max(-Size.y - y, y); if (Ra > 0) d = Math.Abs(d) - Ra; // a shell
-                    float u = Math.Max(d + Round, 0), v = Math.Max(e + Round, 0); return (float)Math.Sqrt(u * u + v * v) + Math.Min(0, Math.Max(d, e) + Round) - Round;
+                    float u = Math.Max(d + Round, 0), v = Math.Max(e + Round, 0); return (float)Sure.Sqrt(u * u + v * v) + Math.Min(0, Math.Max(d, e) + Round) - Round;
                 }
             }
         }
@@ -93,7 +93,7 @@ internal float Far(Vector3 p) => Far(p, null, 0, L.Length);
             if (Rough > 0) { float f = RoughSize; d += Rough * (float)(Math.Sin(p.x * f + 1.3 * Math.Sin(p.y * f * 0.7)) * Math.Sin(p.y * f * 1.1 + 1.1 * Math.Sin(p.z * f * 0.8 + 2)) * Math.Sin(p.z * f * 0.9 + 1.2 * Math.Sin(p.x * f * 0.6 + 4))); } return d;
         }
         private static float Melt(float a, float b, float k) { if (k <= 0) return Math.Min(a, b); float h = Math.Max(k - Math.Abs(a - b), 0) / k; return Math.Min(a, b) - h * h * k * 0.25f; }
-        internal float Outside(Vector3 p) { float x = Math.Max(0, Math.Max(Lo.x - p.x, p.x - Hi.x)), y = Math.Max(0, Math.Max(Lo.y - p.y, p.y - Hi.y)), z = Math.Max(0, Math.Max(Lo.z - p.z, p.z - Hi.z)); return x + y + z <= 0 ? 0 : (float)Math.Sqrt(x * x + y * y + z * z); }
+        internal float Outside(Vector3 p) { float x = Math.Max(0, Math.Max(Lo.x - p.x, p.x - Hi.x)), y = Math.Max(0, Math.Max(Lo.y - p.y, p.y - Hi.y)), z = Math.Max(0, Math.Max(Lo.z - p.z, p.z - Hi.z)); return x + y + z <= 0 ? 0 : (float)Sure.Sqrt(x * x + y * y + z * z); }
     }
 
     /// <summary>A corner of a figure's mesh: how open the place is, whether it is an edge (above 128) or a hollow, and up to four bones that move it.</summary>
@@ -125,6 +125,9 @@ internal float Far(Vector3 p) => Far(p, null, 0, L.Length);
                 int ring = i - o.Length + rings.Length; bool kept = false; if (ring >= 0) foreach (var k in Kept) kept |= ring >= k.from && ring < k.to; if (kept) { o[i].Open = (byte)(o[i].Open * Mathf.Clamp01(1.06f - Dark(o[i].At, o[i].Normal, s, Inside) * 0.92f)); Corners.Add(o[i]); continue; }
                 float dark = Dark(o[i].At, o[i].Normal, s); if (i >= o.Length - rings.Length && i - o.Length + rings.Length < thin.Count && thin[i - o.Length + rings.Length]) dark = Math.Min(dark, Dark(o[i].At, -o[i].Normal, s)); o[i].Open = (byte)(Mathf.Clamp01(1.06f - dark * 0.92f) * 255); Corners.Add(o[i]);
             }
+#if !UNITY_5_3_OR_NEWER
+            foreach (var c in Corners) if (!float.IsFinite(c.At.x + c.At.y + c.At.z + c.Normal.x + c.Normal.y + c.Normal.z)) { System.Threading.Interlocked.Increment(ref Hollow); break; }
+#endif
             int end = Corners.Count; Corners.AddRange(Extra); foreach (int i in ExtraIndex) Index.Add(end + i);
             Clock = $"nets {t1}, buried {t2 - t1}, thin {t3 - t2}, dark {clock.ElapsedMilliseconds - t3}; {clayIndex / 3} triangles before";
         }
@@ -139,6 +142,8 @@ internal float Far(Vector3 p) => Far(p, null, 0, L.Length);
             }
         }
         public static string Clock;
+        /// <summary>For the tests: how many had corners that are no number.</summary>
+        public static int Hollow;
         /// <summary>The same with fewer triangles, for when it is small on the screen and for its shadow.</summary>
         public (Corner[] corners, int[] index) Lighter(int goal, double most = 1e9, float sag = 0) { var c = new List<Corner>(Corners); var x = new List<int>(Index.Count); bool near = sag > 0; bool Lining(int i) => !near && Corners[i].U == 65535 && Corners[i].V == 0; for (int i = 0; i + 2 < Index.Count; i += 3) if (!Lining(Index[i]) || !Lining(Index[i + 1]) || !Lining(Index[i + 2])) { x.Add(Index[i]); x.Add(Index[i + 1]); x.Add(Index[i + 2]); } /* from afar a lining would only come through its cloth, close by it hides the hem */ RotfReborn.World3D.Thin.Out(c, x, c.Count, x.Count, goal, High * 0.011f, null, true, null, Dear(Slots), most, sag * sag * High * High); return (c.ToArray(), x.ToArray()); }
         /// <summary>What goes to Unity and to the disk: the whole, a few thousand triangles for across the field (below 210 pixels: more would be finer than those), 2400 for far away and for shadows, and of who is heavy 20 000 for between near and across the field (to 430 pixels).</summary>
@@ -157,7 +162,7 @@ internal float Far(Vector3 p) => Far(p, null, 0, L.Length);
             float dark = 0, w = 0.62f; for (int k = 1; k <= 3; k++, w *= 0.62f)
             {
                 float d = s * k * (0.6f + 0.35f * k), most = 0.74f * d, f = d, least = -d * 0.2f; var q = at + n * d; int x = (int)((q.x - nearLow.x) / nearBox), y = (int)((q.y - nearLow.y) / nearBox), z = (int)((q.z - nearLow.z) / nearBox); List<Part> some;
-                if (q.x < nearLow.x || q.y < nearLow.y || q.z < nearLow.z) continue; if (x >= nearX || y >= nearY || z >= nearZ) { if (nearX < 60 && nearY < 60 && nearZ < 60) continue; some = Parts; } else { int i = ((z * nearY + y) * nearX + x) * 3 + k - 1; some = near[i] ?? (near[i] = Within(nearLow + new Vector3(x + 0.5f, y + 0.5f, z + 0.5f) * nearBox, d + nearBox * 0.88f)); }
+                if (!(q.x >= nearLow.x && q.y >= nearLow.y && q.z >= nearLow.z)) continue; /* no number at all either: Mono makes a far negative index of it */ if (x >= nearX || y >= nearY || z >= nearZ) { if (nearX < 60 && nearY < 60 && nearZ < 60) continue; some = Parts; } else { int i = ((z * nearY + y) * nearX + x) * 3 + k - 1; some = near[i] ?? (near[i] = Within(nearLow + new Vector3(x + 0.5f, y + 0.5f, z + 0.5f) * nearBox, d + nearBox * 0.88f)); }
                 for (int i = 0; i < some.Count; i++) { var p = some[i]; if (p == but || p.Shy || p.L.Length == 0 || p.Outside(q) >= f) continue; f = Math.Min(f, p.Far(q)); if (f <= least) { f = least; break; } } if (f < most) dark += (most - f) / most * w;
             }
             return dark;
@@ -228,7 +233,7 @@ internal float Far(Vector3 p) => Far(p, null, 0, L.Length);
         }
 
         /// <summary>Of length one. Unity's own gives up below a hundred thousandth, which is what the sides of small things make.</summary>
-        public static Vector3 Unit(Vector3 v, Vector3 none) { float l = (float)Math.Sqrt((double)v.x * v.x + (double)v.y * v.y + (double)v.z * v.z); return l < 1e-15f ? none : new Vector3(v.x / l, v.y / l, v.z / l); }
+        public static Vector3 Unit(Vector3 v, Vector3 none) { float l = (float)Sure.Sqrt((double)v.x * v.x + (double)v.y * v.y + (double)v.z * v.z); return l < 1e-15f ? none : new Vector3(v.x / l, v.y / l, v.z / l); }
 
         // ---- things with edges: made of rings of corners, not of clay
 

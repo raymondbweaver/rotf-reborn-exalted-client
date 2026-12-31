@@ -42,7 +42,7 @@ namespace RotfReborn.World3D
             {
                 int was = G.Bone; G.Bone = 2; var n = Nock; float len = G.Fine ? Shaft : 0.44f, neck = len - 0.075f; if (!G.Fine) r = Math.Max(r, 0.0040f); if (shaft >= 0) G.Tube(shaft, n - V(0, 0, 0.004f), n + V(0, 0, neck + 0.004f), r, r * 0.92f, 8);
                 if (head != null) head(n + V(0, 0, neck)); else G.Loft(tip, new[] { n + V(0, 0, neck - 0.012f), n + V(0, 0, neck + 0.004f), n + V(0, 0, neck + 0.018f), n + V(0, 0, len) }, t => new Vector2(t < 0.1f ? r * 1.2f : t < 0.4f ? r * 1.4f : t < 0.7f ? 0.0165f : 0.0004f, t < 0.4f ? r * 1.3f : t < 0.7f ? 0.0046f : 0.0004f), Statue.Edge4, Vector3.up, true, 180);
-                if (fin >= 0) for (int i = 0; i < many; i++) { float a = i * Tau / many + (many == 3 ? 0 : 0.785f); var side = V(Sn(a), Cs(a), 0); var o = n; G.Sheet(fin, G.Fine ? 2 : 1, G.Fine ? 8 : 3, (u, v) => o + V(0, 0, 0.014f + fins * v - 0.014f * u * (1 - v)) + side * (r + u * high * (v < 0.12f ? 0.75f + 2 * v : Mathf.Pow(1.0001f - v, 0.6f) * 1.09f)), (u, v) => 0.80f + 0.20f * Sn(v * 60 + u * 9)); }
+                if (fin >= 0) for (int i = 0; i < many; i++) { float a = i * Tau / many + (many == 3 ? 0 : 0.785f); var side = V(Sn(a), Cs(a), 0); var o = n; G.Sheet(fin, G.Fine ? 2 : 1, G.Fine ? 8 : 3, (u, v) => o + V(0, 0, 0.014f + fins * v - 0.014f * u * (1 - v)) + side * (r + u * high * (v < 0.12f ? 0.75f + 2 * v : Sure.Powf(1.0001f - v, 0.6f) * 1.09f)), (u, v) => 0.80f + 0.20f * Sn(v * 60 + u * 9)); }
                 if (cord >= 0 && G.Fine) { foreach (float z in new[] { 0.010f, 0.018f + fins }) G.Wrap(cord, n + V(0, 0, z), n + V(0, 0, z + 0.009f), r * 1.05f, 5, 0.0011f, 0.0011f); } G.Bone = was;
             }
             /// <summary>What hangs on the arrow, or is one.</summary>

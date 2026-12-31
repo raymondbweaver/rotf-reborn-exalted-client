@@ -8,8 +8,8 @@ namespace RotfReborn.World3D
     // What shields and helms are made with: a surface that is bent (a board, a skull cap) and things that lie on it: lines, raised plates, studs, dents.
     public static partial class Sculptor
     {
-        private static float ShBell(float x, float w) => (float)Math.Exp(-(x / w) * (x / w)); private static float ShPow(double a, double b) => (float)Math.Pow(Math.Max(0, a), b); private static Vector2 P2(float x, float y) => new Vector2(x, y);
-        private static Vector3 ShUnit(Vector3 v) => v / (float)Math.Sqrt(Math.Max(1e-30, (double)v.x * v.x + (double)v.y * v.y + (double)v.z * v.z)); // Vector3.normalized gives nothing for what is shorter than a hundred thousandth
+        private static float ShBell(float x, float w) => (float)Math.Exp(-(x / w) * (x / w)); private static float ShPow(double a, double b) => (float)Sure.Pow(Math.Max(0, a), b); private static Vector2 P2(float x, float y) => new Vector2(x, y);
+        private static Vector3 ShUnit(Vector3 v) => v / (float)Sure.Sqrt(Math.Max(1e-30, (double)v.x * v.x + (double)v.y * v.y + (double)v.z * v.z)); // Vector3.normalized gives nothing for what is shorter than a hundred thousandth
         private static readonly Vector2[] ShBar = { new Vector2(1, -0.70f), new Vector2(1, 0.70f), new Vector2(0.35f, 1), new Vector2(-1, 1), new Vector2(-1, -1), new Vector2(0.35f, -1) }, ShRoof = { new Vector2(1, 0), new Vector2(-0.4f, 1), new Vector2(-1, 1), new Vector2(-1, -1), new Vector2(-0.4f, -1) };
 
         /// <summary>A closed outline through places (x, y, x, y...); a place named twice is a sharp corner. mirror: only the right half is given, from the top to the bottom.</summary>
@@ -75,7 +75,7 @@ namespace RotfReborn.World3D
                 int n = o.Length; var i1 = new Vector2[n]; for (int i = 0; i < n; i++) { var d = o[i] - m; float l = d.magnitude; i1[i] = m + d * (l < 1e-6f ? 1 : Math.Max(0.12f, 1 - bevel / l)); } if (g.C > 1.5f && !sharp && n > 14) { var o2 = new Vector2[n / 2]; var i2 = new Vector2[n / 2]; for (int i = 0; i < n / 2; i++) { o2[i] = o[2 * i]; i2[i] = i1[2 * i]; } o = o2; i1 = i2; n /= 2; }
                 Vector3 Place(Vector2 q, float h) => P(q.x, q.y, lift + h + (more == null ? 0 : more(q.x, q.y))); Vector2 R(Vector2[] w, float u) => w[(int)Math.Round(u * n) % n]; Vector3 Side(Vector3 q) => out_(q); var c = P(m.x, m.y, lift - 0.02f);
                 ShSkin(g, side < 0 ? slot : side, n, 1, (u, v) => v < 0.5f ? Place(R(o, u), low) : Place(R(o, u), high * 0.45f), q => q - c, true, null, 150, sharp); ShSkin(g, slot, n, 1, (u, v) => v < 0.5f ? Place(R(o, u), high * 0.45f) : Place(R(i1, u), high), q => (q - c) + Side(q) * 0.05f, true, null, 190, sharp);
-                float wide_ = 0; foreach (var q in o) wide_ = Math.Max(wide_, (q - m).sqrMagnitude); int k0 = g.C > 1.5f ? 1 : Math.Min(rings, 1 + (int)((float)Math.Sqrt(wide_) / 0.022f)); /* small ones need no rings to bend */ ShSkin(g, slot, n, k0, (u, v) => { var q = Vector2.Lerp(R(i1, u), m, v); return Place(q, high + belly * Sn(v * 1.5708f)); }, Side, true, null, 128, sharp);
+                float wide_ = 0; foreach (var q in o) wide_ = Math.Max(wide_, (q - m).sqrMagnitude); int k0 = g.C > 1.5f ? 1 : Math.Min(rings, 1 + (int)((float)Sure.Sqrt(wide_) / 0.022f)); /* small ones need no rings to bend */ ShSkin(g, slot, n, k0, (u, v) => { var q = Vector2.Lerp(R(i1, u), m, v); return Place(q, high + belly * Sn(v * 1.5708f)); }, Side, true, null, 128, sharp);
             }
             public void Stud(int slot, float x, float y, float r, float high = 0, float lift = 0, int sides = 8, bool sharp = false) => ShDome(g, slot, P(x, y, lift - 0.0005f), N(x, y), r, high > 0 ? high : r * 0.75f, sides, sharp, 3);
             /// <summary>Studs along a line, evenly.</summary>

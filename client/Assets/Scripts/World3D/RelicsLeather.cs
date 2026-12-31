@@ -22,7 +22,7 @@ namespace RotfReborn.World3D
                 Y0 = 0.40f; Y1 = 0.86f; body.Ready(); var row = new float[H + 1]; for (int j = 0; j <= H; j++) for (int i = 0; i < A; i++)
                 {
                     float a = i * Tau / A, y = Mathf.Lerp(Y0, Y1, j / (float)H), sn = Sn(a), cs = Cs(a), r = 0.27f; var d = V(sn, 0, cs); var o = V(0, y, -0.004f); for (int k = 0; k < 60 && r > 0.012f; k++) { float f = body.Far(o + d * r) - grow; if (f < 0.0003f) break; r -= Math.Max(0.0004f, f * 0.85f); }
-                    float down = Mathf.Clamp01((0.605f - y) / 0.19f), q = (float)Math.Pow(down, 0.80), rx = Mathf.Lerp(0.084f, hem, q) + grow, rz = Mathf.Lerp(0.066f, hem * 0.86f, q) + grow; if (down > 0) r = Math.Max(r, 1 / (float)Math.Sqrt(sn * sn / (rx * rx) + cs * cs / (rz * rz))); at[j * A + i] = o + d * r; row[j] += r / A;
+                    float down = Mathf.Clamp01((0.605f - y) / 0.19f), q = (float)Sure.Pow(down, 0.80), rx = Mathf.Lerp(0.084f, hem, q) + grow, rz = Mathf.Lerp(0.066f, hem * 0.86f, q) + grow; if (down > 0) r = Math.Max(r, 1 / (float)Sure.Sqrt(sn * sn / (rx * rx) + cs * cs / (rz * rz))); at[j * A + i] = o + d * r; row[j] += r / A;
                 }
                 for (int j = 0; j <= H; j++) for (int i = 0; i < A; i++) { var u = at[j * A + (i + 1) % A] - at[j * A + (i + A - 1) % A]; var v = at[Math.Min(H, j + 1) * A + i] - at[Math.Max(0, j - 1) * A + i]; var o = Statue.Unit(Vector3.Cross(v, u), Vector3.forward); if (Vector3.Dot(o, at[j * A + i] - V(0, at[j * A + i].y, -0.004f)) < 0) o = -o; n[j * A + i] = o; }
                 Rx = t => { float q = Mathf.Clamp01(t) * H; int j = Math.Min(H - 1, (int)q); return Mathf.Lerp(row[j], row[j + 1], q - j); }; Rz = Rx; Mid = t => V(0, 0, -0.004f);
@@ -84,7 +84,7 @@ namespace RotfReborn.World3D
             /// <summary>Scales, leaves or shingles over a stretch of anything given as a surface.</summary>
             public void Scale(int slot, Vector3 at, Vector3 way, Vector3 up, float wide, float len, float point = 0.5f, float ridge = 0.25f, float curl = 0.12f)
             {
-                way = way.normalized; var x = Vector3.Cross(way, up).normalized; var o = Vector3.Cross(x, way); int b = G.Bone; int nu = Stand ? 4 : 2, nv = Stand ? 6 : 4; S.Sheet(slot, nu, nv, (u, v) => { float q = 2 * u - 1, w = v < 0.45f ? 0.72f + 0.62f * v : (float)Math.Pow(Math.Max(0, 1 - (v - 0.45f) / 0.55f), point); return at + way * (len * v) + x * (q * wide * w) + o * (wide * ridge * (1 - Math.Abs(q)) * (0.4f + 0.6f * v) * (v > 0.98f ? 0 : 1) + len * curl * v * v); }, (u, v) => (b, b, 0), (u, v) => 0.62f + 0.38f * v);
+                way = way.normalized; var x = Vector3.Cross(way, up).normalized; var o = Vector3.Cross(x, way); int b = G.Bone; int nu = Stand ? 4 : 2, nv = Stand ? 6 : 4; S.Sheet(slot, nu, nv, (u, v) => { float q = 2 * u - 1, w = v < 0.45f ? 0.72f + 0.62f * v : (float)Sure.Pow(Math.Max(0, 1 - (v - 0.45f) / 0.55f), point); return at + way * (len * v) + x * (q * wide * w) + o * (wide * ridge * (1 - Math.Abs(q)) * (0.4f + 0.6f * v) * (v > 0.98f ? 0 : 1) + len * curl * v * v); }, (u, v) => (b, b, 0), (u, v) => 0.62f + 0.38f * v);
             }
             /// <summary>Rows of them on the trunk, each row over the one below. slot(row, place): -1 leaves one out.</summary>
             public void Scales(Func<int, int, int> slot, float y0, float y1, int rows, int around, float wide, float len, float a0 = 0, float a1 = Tau, float off = 0.004f, float point = 0.5f, float ridge = 0.25f, float curl = 0.12f, QvCase on = null, Func<float, float> dip = null)

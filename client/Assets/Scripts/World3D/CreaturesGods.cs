@@ -114,7 +114,7 @@ namespace RotfReborn.World3D
             public void Nemes(int gold, int cloth, int glow, float wide = 1)
             {
                 Seat f = H; int h = Head, nk = R.Neck; for (int i = 0; i < 17; i++) { float a0 = 1.00f + i * 0.262f; S.Sheet(i % 2 == 0 ? gold : cloth, 1, 8, (u, v) => { float a = a0 + 0.262f * u, w = (0.0580f + 0.032f * Sn(v * 2.0f) + (v > 0.4f ? 0.014f * (v - 0.4f) : 0)) * wide; bool side = Math.Abs(a - 3.1416f) > 0.9f; return f.P(Sn(a) * w, 0.096f - (side ? 0.170f : 0.150f) * v, Cs(a) * (0.064f + 0.012f * v) - 0.008f + (side ? 0.032f * v : 0)); }, (u, v) => (h, nk, v * 0.55f), (u, v) => 0.8f + 0.2f * v); }
-                for (int i = 0; i < 9; i++) { float a = i * 0.7f; S.Sheet(cloth, 2, 2, (u, v) => { float aa = a + 0.7f * u, w = 0.056f * wide * (1 - v); return f.P(Sn(aa) * w, 0.096f + 0.026f * (float)Math.Sqrt(v), Cs(aa) * w * 1.1f - 0.010f); }, (u, v) => (h, h, 0)); } S.Loft(gold, Curve(20, x => { float a = -1.3f + x * 2.6f; return f.P(Sn(a) * 0.0540f * wide, 0.0840f + 0.004f * Cs(a), Cs(a) * 0.0600f - 0.002f); }), x => new Vector2(0.004f, 0.0095f) * f.S, Statue.Square, Vector3.up, One(h), true, 180);
+                for (int i = 0; i < 9; i++) { float a = i * 0.7f; S.Sheet(cloth, 2, 2, (u, v) => { float aa = a + 0.7f * u, w = 0.056f * wide * (1 - v); return f.P(Sn(aa) * w, 0.096f + 0.026f * (float)Sure.Sqrt(v), Cs(aa) * w * 1.1f - 0.010f); }, (u, v) => (h, h, 0)); } S.Loft(gold, Curve(20, x => { float a = -1.3f + x * 2.6f; return f.P(Sn(a) * 0.0540f * wide, 0.0840f + 0.004f * Cs(a), Cs(a) * 0.0600f - 0.002f); }), x => new Vector2(0.004f, 0.0095f) * f.S, Statue.Square, Vector3.up, One(h), true, 180);
                 S.Loft(gold, Curve(10, t => f.P(0, 0.088f + 0.045f * Sn(t * 2.2f), 0.060f + 0.018f * Sn(t * 4.4f))), t => new Vector2(0.0085f * (0.6f + 0.8f * Sn(t * 2.8f)), 0.0040f) * f.S, Statue.Circle6, Vector3.right, One(h), false, 180); Stud(glow, f.P(0, 0.124f, 0.066f), 0.0050f * f.S, h);
             }
 
@@ -149,7 +149,7 @@ namespace RotfReborn.World3D
             /// <summary>One plate bent round an axis: at is the middle of its upper rim, t.Y the axis (it runs down it), angles from t.Z; dome: how far its top closes; its lower rim is beaded with trim.</summary>
             public void Lame(int slot, int trim, Vector3 at, Turn t, float rx, float rz, float from, float to, float len, float flare, float dome, int bone, int nu = 14, float rim = 0.0034f, float point = 0)
             {
-                Vector3 P(float u, float v) { float a = Mathf.Lerp(from, to, u), k = Mathf.Lerp(1 - dome, 1, (float)Math.Sqrt(v)) * (1 + flare * v), c = 1 - Math.Abs(u * 2 - 1); return at + t * V(Sn(a) * rx * k, -len * v * (1 + point * c), Cs(a) * rz * k); }
+                Vector3 P(float u, float v) { float a = Mathf.Lerp(from, to, u), k = Mathf.Lerp(1 - dome, 1, (float)Sure.Sqrt(v)) * (1 + flare * v), c = 1 - Math.Abs(u * 2 - 1); return at + t * V(Sn(a) * rx * k, -len * v * (1 + point * c), Cs(a) * rz * k); }
                 nu = Math.Max(5, nu * 3 / 4); S.Sheet(slot, nu, 3, P, (u, v) => (bone, bone, 0), (u, v) => 0.65f + 0.35f * v); if (trim >= 0) S.Loft(trim, Curve(nu, u => P(u, 1)), x => Vector2.one * rim, Statue.Edge4, t.Y, One(bone), false, 200);
             }
             /// <summary>A shoulder of plates, one under the other down the arm, with rivets.</summary>

@@ -19,14 +19,14 @@ namespace RotfReborn.World3D
         /// <summary>An arc in the plane of the face, from angle a to b (radians, 0 is right, up is a quarter turn).</summary>
         private static List<Vector3> StArc(Forge g, int n, Vector3 at, float r, float a, float b, float flat = 1) => g.Way(n, t => { float q = Mathf.Lerp(a, b, t); return at + V(Cs(q) * r, Sn(q) * r * flat, 0); });
         /// <summary>A curl that winds into itself: from its outer end, which looks along a, inward.</summary>
-        private static List<Vector3> StCurl(Forge g, Vector3 at, float r, float a, float turns, float inner = 0.12f) => g.Way((int)(16 * Math.Abs(turns)) + 4, t => StFace(at, a + t * turns * Tau, r * Mathf.Lerp(1, inner, (float)Math.Pow(t, 0.8))));
+        private static List<Vector3> StCurl(Forge g, Vector3 at, float r, float a, float turns, float inner = 0.12f) => g.Way((int)(16 * Math.Abs(turns)) + 4, t => StFace(at, a + t * turns * Tau, r * Mathf.Lerp(1, inner, (float)Sure.Pow(t, 0.8))));
 
         // ---- turned, twisted, bound
         /// <summary>Turned on a lathe: pairs of height and radius from below upward, its edges a little broken, as a smith leaves them.</summary>
         private static void StLathe(Forge g, int slot, Vector3 at, int sides, params float[] yr)
         {
             var y = new List<float>(); var r = new List<float>(); int n = yr.Length / 2; void Put(float a, float b) { if (y.Count > 0 && a <= y[y.Count - 1]) a = y[y.Count - 1] + 0.00008f; y.Add(a); r.Add(Math.Max(0.0002f, b)); }
-            for (int i = 0; i < n; i++) { float a = yr[i * 2], b = yr[i * 2 + 1]; if (i == 0 || i == n - 1 || !g.Fine) { Put(a, b); continue; } foreach (int m in new[] { -1, 1 }) { float c = yr[(i + m) * 2] - a, d = yr[(i + m) * 2 + 1] - b, l = (float)Math.Sqrt(c * c + d * d), q = l < 1e-6f ? 0 : Math.Min(0.0007f / l, 0.3f); Put(a + c * q, b + d * q); } }
+            for (int i = 0; i < n; i++) { float a = yr[i * 2], b = yr[i * 2 + 1]; if (i == 0 || i == n - 1 || !g.Fine) { Put(a, b); continue; } foreach (int m in new[] { -1, 1 }) { float c = yr[(i + m) * 2] - a, d = yr[(i + m) * 2 + 1] - b, l = (float)Sure.Sqrt(c * c + d * d), q = l < 1e-6f ? 0 : Math.Min(0.0007f / l, 0.3f); Put(a + c * q, b + d * q); } }
             var line = new Vector3[y.Count]; for (int i = 0; i < line.Length; i++) line[i] = at + V(0, y[i], 0); int last = line.Length - 1; g.Loft(slot, line, t => Vector2.one * r[Math.Min(last, (int)Math.Round(t * last))], Statue.Circle(Math.Max(6, (int)(sides / g.C))), Vector3.right, false, 168);
         }
         /// <summary>A collar round the shaft; kind 0: a plain band, 1: a bead between two rings, 2: a flared cup, 3: a stepped one.</summary>
@@ -66,7 +66,7 @@ namespace RotfReborn.World3D
         /// <summary>Last of all: makes the thing fit the hands. In the fist nothing is thicker than its hole; where a staff's second hand takes it (0.08 to 0.17 below) the shaft fills that hand and is smooth.</summary>
         private static void StFit(Forge g)
         {
-            var c = g.S.Corners; var most = new float[8 * 10]; bool staff = g.Slot == IStaff; float R(Vector3 v) => (float)Math.Sqrt(v.x * v.x + v.z * v.z);
+            var c = g.S.Corners; var most = new float[8 * 10]; bool staff = g.Slot == IStaff; float R(Vector3 v) => (float)Sure.Sqrt(v.x * v.x + v.z * v.z);
             if (staff) foreach (var q in c) { float r = R(q.At); if (q.At.y < -0.178f || q.At.y > -0.072f || r > 0.0135f) continue; int k = Math.Min(9, (int)((q.At.y + 0.178f) / 0.0106f)) * 8 + Math.Min(7, (int)((Math.Atan2(q.At.z, q.At.x) / Tau + 0.5) * 8)); most[k] = Math.Max(most[k], r); }
             float sum = 0; int n = 0; foreach (float m in most) if (m > 0.004f) { sum += m; n++; } float grow = n < 4 ? 1 : Mathf.Clamp(0.0114f / (sum / n), 0.95f, 1.45f);
             for (int i = 0; i < c.Count; i++) { var q = c[i]; float r = R(q.At), y = q.At.y, to = r; if (r < 1e-5f) continue; if (Math.Abs(y) < 0.0458f) to = Math.Min(r, 0.0126f); else if (Math.Abs(y) < 0.057f && r < 0.0155f) to = Mathf.Lerp(r, Math.Min(r, 0.0124f), (0.057f - Math.Abs(y)) / 0.0112f); else if (staff && y < -0.060f && y > -0.196f) { float w = Mathf.Clamp01((y + 0.196f) / 0.018f) * Mathf.Clamp01((-0.060f - y) / 0.014f); w = w * w * (3 - 2 * w); to = Mathf.Lerp(r, Math.Min(r * grow, 0.0125f), w); } if (to == r) continue; q.At = new Vector3(q.At.x * to / r, y, q.At.z * to / r); c[i] = q; }

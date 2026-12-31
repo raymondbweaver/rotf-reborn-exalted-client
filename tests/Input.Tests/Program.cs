@@ -103,6 +103,8 @@ static class Program
         Check("Zoom glide", System.Math.Abs(slow - fast) < 0.01f && slow > 1.9f && slow < 2 && end == 0.5f);
         var fresh = new OptionsStore(); var used = new System.Collections.Generic.HashSet<int>(); bool twice = false; foreach (string k in OptionsStore.KeyNames) { int c = fresh.Get(k, 0); if (c != 0 && !used.Add(c) && c != 116) twice = true; }
         Check("Zoom keys are free", !twice && fresh.Get("zoomIn", 0) == 221 && fresh.Get("zoomOut", 0) == 219 && fresh.Get("MouseWheelMScale", false));
+        const string tip = "minimapTooltipPriority"; var v23 = new OptionsStore(); v23.Load("{\"" + tip + "\": \"Quest\", \"fps\": 144}"); var chosen = new OptionsStore(); chosen.Set(tip, "Quest"); var again = new OptionsStore(); again.Load(chosen.ToJson()); var after = new OptionsStore(); after.Load(v23.ToJson());
+        Check("minimap: players before the quest, also for files of v2.3; a choice of Quest stays", fresh.Get(tip, "") == "Players" && v23.Get(tip, "") == "Players" && v23.Get("fps", 0) == 144 && again.Get(tip, "") == "Quest" && after.Get(tip, "") == "Players");
         p.Reset(new[] { "moveUp", "interact", "playMusic" }); Check("Reset", p.Get("moveUp", 0) == 87 && p.Get("interact", 0) == 48 && !p.Has("playMusic"));
         var q = new OptionsStore(); q.Load("{\"fps\": 144, \"hpBars\": fal"); Check("a damaged file keeps what it can", q.Get("fps", 0) == 144 && q.Get("hpBars", false)); q.Load(""); q.Load(null);
     }

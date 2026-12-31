@@ -136,8 +136,8 @@ namespace RotfReborn.World3D
         private static void SwFit(Forge g, float bottom, float top)
         {
             const float Half = 0.047f, Hole = 0.0125f, Inner = 0.022f, Fist = 0.0375f, Free = 0.062f; float lo = Math.Min(bottom, -Half), hi = Math.Max(top, Half), k = (hi - lo) / (top - bottom); Vector3 Y(Vector3 p) { p.y = p.y >= top ? p.y + hi - top : p.y <= bottom ? p.y + lo - bottom : lo + (p.y - bottom) * k; return p; }
-            var l = g.S.Corners; float most = 0; for (int i = 0; i < l.Count; i++) { var c = l[i]; c.At = Y(c.At); l[i] = c; float r = (float)Math.Sqrt(c.At.x * c.At.x + c.At.z * c.At.z); if (Math.Abs(c.At.y) < 0.040f && r < 0.0168f) most = Math.Max(most, r); } float fill = most < 0.004f ? 1 : Mathf.Clamp(Hole / most, 0.72f, 1.25f);
-            for (int i = 0; i < l.Count; i++) { var c = l[i]; float y = Math.Abs(c.At.y); if (y >= Half) continue; float r = (float)Math.Sqrt(c.At.x * c.At.x + c.At.z * c.At.z), q = r < 0.0168f ? Math.Min(Hole, r * fill) : r < Inner ? Hole : r < Free ? Mathf.Lerp(Fist, Free, (r - Inner) / (Free - Inner)) : r; if (r > 1e-6f) { c.At.x *= q / r; c.At.z *= q / r; l[i] = c; } }
+            var l = g.S.Corners; float most = 0; for (int i = 0; i < l.Count; i++) { var c = l[i]; c.At = Y(c.At); l[i] = c; float r = (float)Sure.Sqrt(c.At.x * c.At.x + c.At.z * c.At.z); if (Math.Abs(c.At.y) < 0.040f && r < 0.0168f) most = Math.Max(most, r); } float fill = most < 0.004f ? 1 : Mathf.Clamp(Hole / most, 0.72f, 1.25f);
+            for (int i = 0; i < l.Count; i++) { var c = l[i]; float y = Math.Abs(c.At.y); if (y >= Half) continue; float r = (float)Sure.Sqrt(c.At.x * c.At.x + c.At.z * c.At.z), q = r < 0.0168f ? Math.Min(Hole, r * fill) : r < Inner ? Hole : r < Free ? Mathf.Lerp(Fist, Free, (r - Inner) / (Free - Inner)) : r; if (r > 1e-6f) { c.At.x *= q / r; c.At.z *= q / r; l[i] = c; } }
             foreach (var p in g.S.Parts) for (int i = 0; i < p.Lumps.Count; i++) { var u = p.Lumps[i]; u.A = Y(u.A); if (u.Kind == Lump.Kinds.Cone) u.B = Y(u.B); p.Lumps[i] = u; }
         }
 

@@ -112,7 +112,7 @@ namespace RotfReborn.World3D
         {
             if (g.C < 1.2f) g.C = 1.3f; // much on it: a little less of each
             var b = new ShBoard(g, ShEdge(100, true, 0, 0.164f, 0.050f, 0.170f, 0.086f, 0.190f, 0.124f, 0.176f, 0.138f, 0.130f, 0.130f, 0.060f, 0.130f, -0.030f, 0.104f, -0.110f, 0.046f, -0.166f, 0, -0.190f), 0.034f); int white = g.Mat(Stuff.Stone, 0xF6F8FA, 1.25f), grey = g.Mat(Stuff.Stone, 0xB4BAC2, 1.05f), silver = g.Mat(Stuff.Steel, 0xE4ECF4, 1), deep = g.Mat(Stuff.Crystal, 0x24526C, 1, 0.10f), blue = g.Mat(Stuff.Crystal, 0x4C86B8, 1, 0.22f), foam = g.Mat(Stuff.Slime, 0xE8F6FF, 1.1f, 0.12f), drop = g.Mat(Stuff.Crystal, 0xBCE6FF, 1.05f, 0.6f), pearl = g.Mat(Stuff.Eye, 0xF4F0FF, 1.05f);
-            const float X = 0, Y = 0.012f; float Rip(float x, float y) { float r = (float)Math.Sqrt((x - X) * (x - X) + (y - Y) * (y - Y)); return 0.0034f * Cs(r * 260) * (float)Math.Exp(-r * 17) + 0.0008f * Sn(y * 160 + 3 * Sn(x * 50)); }
+            const float X = 0, Y = 0.012f; float Rip(float x, float y) { float r = (float)Sure.Sqrt((x - X) * (x - X) + (y - Y) * (y - Y)); return 0.0034f * Cs(r * 260) * (float)Math.Exp(-r * 17) + 0.0008f * Sn(y * 160 + 3 * Sn(x * 50)); }
             b.Face(deep, -0.002f, 0, 0.90f, g.Fine ? 26 : 9, null, false, Rip);
             foreach (float r in new[] { 0.024f, 0.048f, 0.072f }) b.Line(blue, ShShift(ShRound(36, r), X, Y), 0.0030f, 0.0030f, -0.001f, true, Statue.Edge4); b.Line(foam, ShShift(ShRound(30, 0.0125f), X, Y), 0.0018f, 0.0044f, 0, true, Statue.Circle6);
             b.Rim(white, 0.0150f, 0.0105f, 0.010f, 0, Statue.Circle8); b.Rim(silver, 0.0026f, 0.0040f, 0.0265f, 0.001f, ShRoof); b.Rim(grey, 0.0030f, 0.0125f, 0.007f, 0, Statue.Circle6);

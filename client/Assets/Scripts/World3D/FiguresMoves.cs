@@ -28,7 +28,7 @@ namespace RotfReborn.World3D
             {
                 much = q < 7 || q >= 23 ? legs : upper; if (much <= 0) continue; float keep = 1 - much;
                 float s = r[i + q] * r[j + q] + r[i + q + 1] * r[j + q + 1] + r[i + q + 2] * r[j + q + 2] + r[i + q + 3] * r[j + q + 3] < 0 ? -t : t, x = r[i + q] * (1 - t) + r[j + q] * s, y = r[i + q + 1] * (1 - t) + r[j + q + 1] * s, z = r[i + q + 2] * (1 - t) + r[j + q + 2] * s, w = r[i + q + 3] * (1 - t) + r[j + q + 3] * s; float g = much; if (to[q] * x + to[q + 1] * y + to[q + 2] * z + to[q + 3] * w < 0) g = -much;
-                x = to[q] * keep + x * g; y = to[q + 1] * keep + y * g; z = to[q + 2] * keep + z * g; w = to[q + 3] * keep + w * g; float l = (float)Math.Sqrt(x * x + y * y + z * z + w * w); if (l < 1e-5f) continue; to[q] = x / l; to[q + 1] = y / l; to[q + 2] = z / l; to[q + 3] = w / l;
+                x = to[q] * keep + x * g; y = to[q + 1] * keep + y * g; z = to[q + 2] * keep + z * g; w = to[q + 3] * keep + w * g; float l = (float)Sure.Sqrt(x * x + y * y + z * z + w * w); if (l < 1e-5f) continue; to[q] = x / l; to[q + 1] = y / l; to[q + 2] = z / l; to[q + 3] = w / l;
             }
         }
         /// <summary>How many whole steps (right and left) a second, for a speed in leg lengths a second.</summary>

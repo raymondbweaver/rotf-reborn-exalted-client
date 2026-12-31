@@ -80,7 +80,7 @@ namespace RotfReborn.Controls
             {
                 Choice("defaultCameraAngle", new[] { "45\u00b0", "0\u00b0" }, Numbers(OptionsStore.DefaultAngle, 0), "Default Camera Angle", "This toggles the default camera angle"),
                 Switch("centerOnPlayer", "Center On Player", "This toggles whether the player is centered or offset"), Switch("showQuestPortraits", "Show Quest Portraits", "This toggles whether quest portraits are displayed"),
-                Choice("minimapTooltipPriority", new[] { "Quest", "Players" }, new object[] { "Quest", "Players" }, "Minimap Tooltip Priority", "Choose which tooltip is shown when a quest marker and players overlap on the minimap."),
+                Choice("minimapTooltipPriority", new[] { "Players", "Quest" }, new object[] { "Players", "Quest" }, "Minimap Tooltip Priority", "Choose which tooltip is shown when a quest marker and players overlap on the minimap."),
                 Choice("toggleBarText", onOff, Numbers(1, 0), "Toggle HP/MP Text", "Always show text value for remaining HP/MP"), Switch("drawShadows", "Draw Shadows", "This toggles whether to draw shadows"),
                 Switch("textBubbles", "Draw Text Bubbles", "This toggles whether to draw text bubbles"),
                 Switch("showTradePopup", "Show Trade Request Panel", "This toggles whether to show trade requests in the lower-right panel or just in chat."),

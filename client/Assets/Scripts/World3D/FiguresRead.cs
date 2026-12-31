@@ -46,7 +46,7 @@ namespace RotfReborn.World3D
                 if (score > best && score > 0.55f) { best = score; EyeRow = y; Eyes.Clear(); Eyes.Add(new Vector2Int(l, y)); Eyes.Add(new Vector2Int(r, y)); }
             }
         }
-        private static float Far(Color32 a, Color32 b) { if (a.a < 90) return 0.25f; int r = a.r - b.r, g = a.g - b.g, c = a.b - b.b; return Math.Min(1, (float)Math.Sqrt(r * r + g * g + c * c) / 260f); }
+        private static float Far(Color32 a, Color32 b) { if (a.a < 90) return 0.25f; int r = a.r - b.r, g = a.g - b.g, c = a.b - b.b; return Math.Min(1, (float)Sure.Sqrt(r * r + g * g + c * c) / 260f); }
 
         /// <summary>The colour there is most of in a part of the body's box (0 to 1 across from the middle's left to its right, 0 to 1 down). rank 1: the second most.</summary>
         public Swatch Main(float u0, float v0, float u1, float v1, int rank = 0, Func<Color32, bool> which = null, bool held = false)

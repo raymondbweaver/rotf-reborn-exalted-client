@@ -72,7 +72,7 @@ namespace RotfReborn.World3D
         private static Vector3 Reach(Rig r, int a, int b, int end, Vector3 goal, Vector3 pole, float stretch = 1)
         {
             int p = r.Parent[a]; var from = place[p] + turn[p] * (r.Joint[a] - r.Joint[p]); float l1 = (r.Joint[b] - r.Joint[a]).magnitude, l2 = (r.Joint[end] - r.Joint[b]).magnitude; var d = goal - from; float far = d.magnitude, max = (l1 + l2) * 0.998f; if (far > max) { d *= max / far; far = max; goal = from + d; } far = Math.Max(far, Math.Abs(l1 - l2) + 1e-4f);
-            d = d.normalized; pole = (pole - d * Vector3.Dot(pole, d)).normalized; float c = Mathf.Clamp((l1 * l1 + far * far - l2 * l2) / (2 * l1 * far), -1, 1), s = Mathf.Sqrt(1 - c * c); var mid = from + d * (l1 * c) + pole * (l1 * s);
+            d = d.normalized; pole = (pole - d * Vector3.Dot(pole, d)).normalized; float c = Mathf.Clamp((l1 * l1 + far * far - l2 * l2) / (2 * l1 * far), -1, 1), s = Sure.Sqrtf(1 - c * c); var mid = from + d * (l1 * c) + pole * (l1 * s);
             var bindPole = Pole(r.Joint[a], r.Joint[b], r.Joint[end], pole); turn[a] = Turn.Along(mid - from, pole) * Turn.Along(r.Joint[b] - r.Joint[a], bindPole).Back(); place[a] = from; turn[b] = Turn.Along(goal - mid, pole) * Turn.Along(r.Joint[end] - r.Joint[b], bindPole).Back(); place[b] = mid; place[end] = goal; return goal;
         }
         // the way a limb was bent when it was modelled
@@ -82,7 +82,7 @@ namespace RotfReborn.World3D
         private static Vector3 Step(float s, float stand)
         {
             s -= (float)Math.Floor(s); if (s < stand) { float t = s / stand; return new Vector3(1 - 2 * t, 0, t > 0.6f ? (t - 0.6f) * 1.6f : t < 0.18f ? (t - 0.18f) * 2 : 0); }
-            float u = (s - stand) / (1 - stand), e = u * u * (3 - 2 * u); return new Vector3(-1 + 2 * e, Sin(Math.PI * Math.Pow(u, 0.8)), Mathf.Lerp(0.95f, -0.36f, Ease(u * 1.15f)));
+            float u = (s - stand) / (1 - stand), e = u * u * (3 - 2 * u); return new Vector3(-1 + 2 * e, Sin(Math.PI * Sure.Pow(u, 0.8)), Mathf.Lerp(0.95f, -0.36f, Ease(u * 1.15f)));
         }
 
         /// <summary>Steps a second and how far a foot reaches, for a speed in the figure's own lengths a second.</summary>
@@ -271,7 +271,7 @@ namespace RotfReborn.World3D
 
         // ---- abilities: wind up, strike, follow through, recover
 
-        private static Vector3 Key(float q, Vector3 a, float ta, Vector3 b, float tb, Vector3 c, float tc, Vector3 d) => q < ta ? Vector3.Lerp(a, b, Ease(q / ta)) : q < tb ? Vector3.Lerp(b, c, Mathf.Pow(Mathf.Clamp01((q - ta) / (tb - ta)), 1.7f)) : Vector3.Lerp(c, d, Ease((q - tb) / Math.Max(0.01f, tc - tb)));
+        private static Vector3 Key(float q, Vector3 a, float ta, Vector3 b, float tb, Vector3 c, float tc, Vector3 d) => q < ta ? Vector3.Lerp(a, b, Ease(q / ta)) : q < tb ? Vector3.Lerp(b, c, Sure.Powf(Mathf.Clamp01((q - ta) / (tb - ta)), 1.7f)) : Vector3.Lerp(c, d, Ease((q - tb) / Math.Max(0.01f, tc - tb)));
         private static float Key(float q, float a, float ta, float b, float tb, float c, float tc, float d) => Key(q, V(a, 0, 0), ta, V(b, 0, 0), tb, V(c, 0, 0), tc, V(d, 0, 0)).x;
 
         /// <summary>By the item's SlotType, the same motions our own hands make in first person. twist: the chest to the own right; duck: forward.</summary>
@@ -346,7 +346,7 @@ namespace RotfReborn.World3D
                 for (int j = 0; j < n; j++)
                 {
                     var d = back * (new Vector3(q[j].x, q[j].y, q[j].z) - from); float down = -d.y, x = side == 0 ? Math.Abs(d.x) : -side * d.x, near = 1 - Ease((x - (side == 0 ? 0.14f : 0.12f)) / 0.12f); if (down <= 0 || near <= 0) continue; /* x: how far inside the chain; below 0: outside */
-                    if (side != 0) near *= 1 - Ease((-x - 0.18f) / 0.08f); float deep = Ease(down / 0.05f) * (1 - Ease((down - far - 0.06f) / 0.06f)); if (side != 0) { float ahead = Ease((d.z + 0.05f) / 0.06f) * (1 - Ease((d.z - 0.20f) / 0.08f)) * Ease((0.10f - x) / 0.08f) * deep; if (ahead > 0) out_ = Math.Max(out_, ahead * (float)(Math.Atan2(-x, down) + Math.Asin(Mathf.Clamp((q[j].w + 0.0f) / Math.Max((float)Math.Sqrt(x * x + down * down), 0.05f), -1, 1)))); } near *= deep; if (near <= 0) continue; float h = (float)Math.Sqrt(d.y * d.y + d.z * d.z), angle = (float)(Math.Atan2(-d.z, down) + Math.Asin(Mathf.Clamp((q[j].w + 0.012f + (side == 0 ? 0 : Mathf.Clamp(0.03f - x, 0, 0.16f) * 0.9f)) / Math.Max(h, 0.05f), -1, 1))); most = Math.Max(most, angle * near);
+                    if (side != 0) near *= 1 - Ease((-x - 0.18f) / 0.08f); float deep = Ease(down / 0.05f) * (1 - Ease((down - far - 0.06f) / 0.06f)); if (side != 0) { float ahead = Ease((d.z + 0.05f) / 0.06f) * (1 - Ease((d.z - 0.20f) / 0.08f)) * Ease((0.10f - x) / 0.08f) * deep; if (ahead > 0) out_ = Math.Max(out_, ahead * (float)(Math.Atan2(-x, down) + Sure.Asin(Mathf.Clamp((q[j].w + 0.0f) / Math.Max((float)Sure.Sqrt(x * x + down * down), 0.05f), -1, 1)))); } near *= deep; if (near <= 0) continue; float h = (float)Sure.Sqrt(d.y * d.y + d.z * d.z), angle = (float)(Math.Atan2(-d.z, down) + Sure.Asin(Mathf.Clamp((q[j].w + 0.012f + (side == 0 ? 0 : Mathf.Clamp(0.03f - x, 0, 0.16f) * 0.9f)) / Math.Max(h, 0.05f), -1, 1))); most = Math.Max(most, angle * near);
                 }
                 most = Math.Min(most, 1.5f); out_ = Math.Min(out_, 1.1f); float Soft(int k, float goal) => keep[k] += (goal - keep[k]) * (goal > keep[k] ? give : fall); most = Soft(at + i * 2, most); out_ = Soft(at + i * 2 + 1, out_); if (most > 0 || out_ > 0) Set(r, a + i, Turn.Nod(most - carry * 0.85f) * Turn.Roll(side * (out_ - swung * 0.85f)) * own); carry = carry * 0.15f + most; swung = swung * 0.15f + out_;
             }

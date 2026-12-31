@@ -4,10 +4,21 @@ One entry each: what was seen, by whom, in which view, what is known, what becam
 
 | No | Reported | View | What was seen | State |
 |---|---|---|---|---|
+| 6 | 2026-12-30, a player with the Classic interface | all, both interfaces | On the minimap a quest's red dot hid the players standing on it: the tooltip and the click were for the quest. | mended after v2.3, seen in both interfaces |
+| 5 | 2026-12-30, found while recording scenes for the critics | all | Leaf Bow, Heavy Bow of the Asgard Guardian, Quiver of Elvish Mastery and Peppermint Wakizashi had neither a model in the hand nor a picture of it in the interface (v2 to v2.3). | mended after v2.3 |
 | 4 | 2026-12-30, play test of v2 | all | Enter sends the chat line, but the chat field stays open and the keys keep typing. | mended in v2.1, seen with real key presses from above and in first person |
 | 3 | 2026-12-30, a player | the dungeon Illusion; perhaps 3D | "Uvuewe boss sometimes disappears and starts lagging, and all boss illusions too can't see and bunch of lags." (There is also a realm boss `uvuvwevwevwe`.) | rebuilt as a scene; bosses were buried under their own shots: mended. The lag: this fight is drawn faster since v2 (3D 188 fps where it was 129 to 161, Magic 552 where it was 281 to 346, with three times the shots, on one fast laptop). The server's own fight has not been seen: to be confirmed by the player |
 | 2 | 2026-12-30, a player | Magic (flat, with real shots) | Some bosses disappear; in the 3D view they are there. | cause found and mended 2026-12-30, seen in a test; to be confirmed by the player |
 | 1 | 2026-12-30, a player | Classic (Normal, flat) | In the realm tiles begin to show the wrong tile, after some time of play. | very likely the same cause, mended 2026-12-30; to be confirmed by the player |
+
+## 6: the quest before the players
+Since 2.8.0 the owner's client shows only one tooltip where a quest and players overlap, by the option Minimap Tooltip Priority, and its default is Quest. Ours is now Players, for the tooltip and the click alike. Files saved by v2.3 hold
+"Quest" though nobody chose it, so they change over once (`minimapPlayersOnce`); who picks Quest on the Graphics page afterwards keeps it.
+Test: `-replay -socialdemo minimap {dir}` (add `-set uiStyle 1` for Classic) puts four players and a quest on one spot, hovers and clicks.
+
+## 5: corners that are no number
+A sine that ends a hair below zero (`Sn(3.1416)`) has no broken power: a few corners of these models were no number. The tests run on .NET, which reads that as 0 and went on; Mono, in the game, makes a far negative index of it and the
+model failed. Now the models use `Sure.Pow` and the like (`FiguresSure.cs`), which always give a number, `Statue.Dark` skips what is none, and `Icons.Tests . numbers` and `Figures.Tests . all` look for such corners in every item and enemy.
 
 ## 4: the chat field that stayed open
 The field sent and closed when Enter went up. Unity hands a key to the GUI before the game's own `Tick` of the same frame, so `Tick` found the field closed, saw the same Enter go up, which is also the key that opens the chat, and opened

@@ -41,7 +41,7 @@ namespace RotfReborn.World3D
             // passes with a rising limit: cheap collapses first, no queue needed
             double max = (double)slack * slack; int many = rough ? 30 : 9; /* for afar in small steps, so that everywhere goes first what shows least; in large ones the parts first in line lose all and the last nothing */ for (int pass = 0; pass < many && live > goal; pass++)
             {
-                double limit = rough ? max * 2e-4 * Math.Pow(1.55, pass) : max * (pass < 5 ? Math.Pow((pass + 1) / 5.0, 2.6) : (pass - 4) * (pass - 4) * 1.6); if (rough && limit > max * farthest) break; int before = live;
+                double limit = rough ? max * 2e-4 * Sure.Pow(1.55, pass) : max * (pass < 5 ? Sure.Pow((pass + 1) / 5.0, 2.6) : (pass - 4) * (pass - 4) * 1.6); if (rough && limit > max * farthest) break; int before = live;
                 for (int f = 0; f < t / 3 && live > goal; f++)
                 {
                     if (gone[f]) continue; for (int k = 0; k < 3; k++)

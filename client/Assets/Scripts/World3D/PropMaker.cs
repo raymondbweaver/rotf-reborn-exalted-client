@@ -20,7 +20,7 @@ namespace RotfReborn.World3D
         private uint s; public Rng(int seed) { s = (uint)seed * 2654435761u ^ 0x9E3779B9u; if (s == 0) s = 1; for (int i = 0; i < 4; i++) Next(); }
         private uint Next() { s ^= s << 13; s ^= s >> 17; s ^= s << 5; return s; }
         public float F() => (Next() >> 8) / 16777216f; public float R(float a, float b) => a + (b - a) * F(); public int I(int n) => (int)(F() * n); public bool Is(float p) => F() < p; public float Off(float a) => R(-a, a);
-        public Vector3 Ball() { while (true) { var v = new Vector3(Off(1), Off(1), Off(1)); float q = v.sqrMagnitude; if (q < 1 && q > 0.01f) return v / Mathf.Sqrt(q); } }
+        public Vector3 Ball() { while (true) { var v = new Vector3(Off(1), Off(1), Off(1)); float q = v.sqrMagnitude; if (q < 1 && q > 0.01f) return v / Sure.Sqrtf(q); } }
         public Vector3 Around(float up = 0) { float a = F() * 6.2832f; return new Vector3(Mathf.Cos(a), up, Mathf.Sin(a)); }
         public T Of<T>(T[] a) => a[I(a.Length)];
     }
@@ -224,7 +224,7 @@ namespace RotfReborn.World3D
             Next(parts + 1, 2); dir = dir.normalized; Vector3 side = Vector3.Cross(Vector3.up, dir); side = side.sqrMagnitude < 1e-3f ? Vector3.right : side.normalized; var turn = Turn(side, droop / parts); Vector3 p = foot, c = C, end = tip ?? c * 1.25f; int first = V.Count;
             for (int i = 0; i <= parts; i++)
             {
-                float t = i / (float)parts, h = wide / 2 * (belly > 0 ? Mathf.Sin(Mathf.PI * Mathf.Pow(Mathf.Clamp(t, 0.04f, 0.995f), Mathf.Log(0.5f) / Mathf.Log(belly))) : 1 - t * t * 0.97f); Vector3 up = Vector3.Cross(dir, side); C = Vector3.Lerp(c, end, t); float ao = Mathf.Lerp(ao0, 1, t * 1.5f), s = flutter * t * t;
+                float t = i / (float)parts, h = wide / 2 * (belly > 0 ? Mathf.Sin(Mathf.PI * Sure.Powf(Mathf.Clamp(t, 0.04f, 0.995f), Mathf.Log(0.5f) / Mathf.Log(belly))) : 1 - t * t * 0.97f); Vector3 up = Vector3.Cross(dir, side); C = Vector3.Lerp(c, end, t); float ao = Mathf.Lerp(ao0, 1, t * 1.5f), s = flutter * t * t;
                 Vert(p - side * h, up - side * 0.45f, 0, t, ao, s); Vert(p + side * h, up + side * 0.45f, 1, t, ao, s); if (i < parts) { int k = first + i * 2; Quad(k, k + 1, k + 3, k + 2); } p += dir * (len / parts); dir = turn * dir;
             }
             C = c;

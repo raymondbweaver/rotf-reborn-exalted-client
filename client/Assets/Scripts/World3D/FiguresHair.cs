@@ -57,13 +57,13 @@ namespace RotfReborn.World3D
         private static Vector3 Pressed(Vector3 q, Hat hat)
         {
             if (hat == Hat.None) return q; Vector3 mid = new Vector3(0, 34, -8), room; float much; if (hat == Hat.Band || hat == Hat.Crown) { float n = (q.y - (hat == Hat.Band ? 33 : 66)) / 24; much = (float)Math.Exp(-n * n); room = hat == Hat.Band ? new Vector3(80, 400, 96) : new Vector3(82, 400, 100); } else if (hat == Hat.Hood || hat == Hat.Cowl) { much = Mathf.Clamp01((q.y + 70) / 40); room = new Vector3(92, 90, 106); } else { much = Mathf.Clamp01((q.y + 45) / 40); room = new Vector3(83, 88, 99); }
-            var o = q - mid; float k = (float)Math.Sqrt(o.x * o.x / (room.x * room.x) + o.y * o.y / (room.y * room.y) + o.z * o.z / (room.z * room.z)); if (k <= 1 || much <= 0) return q; return Vector3.Lerp(q, mid + o / k * (1 + 0.03f * Math.Min(1, (k - 1) * 4)), much);
+            var o = q - mid; float k = (float)Sure.Sqrt(o.x * o.x / (room.x * room.x) + o.y * o.y / (room.y * room.y) + o.z * o.z / (room.z * room.z)); if (k <= 1 || much <= 0) return q; return Vector3.Lerp(q, mid + o / k * (1 + 0.03f * Math.Min(1, (k - 1) * 4)), much);
         }
         /// <summary>What hangs below the chin lies on the clothes, not in them.</summary>
         private static Vector3 Lying(Vector3 q, bool beard, bool draped, bool cape, bool plate)
         {
             float down = -118 - q.y; if (beard) { float front = draped ? 88 + down * 1.10f : 78 + down * (plate ? 0.85f : 0.42f); q.z = Math.Max(q.z, front + 0.12f * (q.z - 80)); return q; }
-            float r = draped ? 84 + down * 1.25f : 76 + down * (cape || plate ? 0.95f : 0.50f); r = Math.Min(r, draped ? 215 : cape || plate ? 168 : 128); float x = q.x, z = (q.z + 16) * 1.12f, l = (float)Math.Sqrt(x * x + z * z); if (l >= r || l < 1) return q; float by = 1 + (r / l - 1); q.x *= by; q.z = (q.z + 16) * by - 16; return q;
+            float r = draped ? 84 + down * 1.25f : 76 + down * (cape || plate ? 0.95f : 0.50f); r = Math.Min(r, draped ? 215 : cape || plate ? 168 : 128); float x = q.x, z = (q.z + 16) * 1.12f, l = (float)Sure.Sqrt(x * x + z * z); if (l >= r || l < 1) return q; float by = 1 + (r / l - 1); q.x *= by; q.z = (q.z + 16) * by - 16; return q;
         }
     }
 }

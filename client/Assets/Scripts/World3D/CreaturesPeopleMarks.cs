@@ -69,7 +69,7 @@ namespace RotfReborn.World3D
                 float into = PeSoft(-d / 1.7f); t.High = -deep * into + 0.7f * into * PeNoise(q, 3, net.Seed + 23); t.Dark = 0.5f * (float)Math.Exp(-(d + 1) * (d + 1) / 3); if (d < -0.5f) t.Raw = true; if (through && d < -1.8f) t.Gone = true;
             }
         };
-        private static Func<Vector3, float> PeOval(float x, float y, float z, float rx, float ry, float rz) => q => { float a = (q.x - x) / rx, b = (q.y - y) / ry, c = (q.z - z) / rz, k = (float)Math.Sqrt(a * a + b * b + c * c); return (k - 1) * Math.Min(rx, Math.Min(ry, rz)); };
+        private static Func<Vector3, float> PeOval(float x, float y, float z, float rx, float ry, float rz) => q => { float a = (q.x - x) / rx, b = (q.y - y) / ry, c = (q.z - z) / rz, k = (float)Sure.Sqrt(a * a + b * b + c * c); return (k - 1) * Math.Min(rx, Math.Min(ry, rz)); };
         /// <summary>The colour of rot: green, blue and black where the blood has settled.</summary>
         private static Func<PeNet, PeMark> PeRotten(int rgb, float strong) => PeSoil(rgb, strong, q => Mathf.Clamp01(0.45f + 0.5f * Hill(Math.Abs(q.x), 44, 16) * Hill(q.y, -40, 26) + 0.5f * peSunken(q)));
         /// <summary>No lips: the skin has drawn back from both rows of teeth.</summary>

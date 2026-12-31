@@ -21,7 +21,7 @@ namespace RotfReborn.Social
         public override void Tick(int now, int dt)
         {
             if (what == null || done || !(Ctx.Get<ISession>()?.InWorld ?? false) || Ctx.Screen != Screen.Game || Ctx.World.Player == null) return;
-            if (what == "keys") { Watch(); return; }
+            if (what == "keys") { Watch(); return; } if (what == "minimap") { Clump(now); return; }
             if (at < 0) at = now + 1500; if (now < at) return;
             done = true;
             if (what == "selftest") { test = Test().GetEnumerator(); return; }
@@ -46,6 +46,18 @@ namespace RotfReborn.Social
             }
         }
 
+        // -socialdemo minimap folder: four players and a quest stand on our spot, the mouse rests there; pictures of the tooltip as set by default, with Quest first, and of the menu a click opens
+        private Entity quest; private int clump, shown; private bool opened;
+        private void Clump(int now)
+        {
+            var w = Ctx.World; var me = w.Player; if (quest == null) { clump = now; w.Info.AllowPlayerTeleport = true; var d = Ctx.Get<IGameData>().Objects.First(x => x.IsEnemy && x.IsQuest && x.Class == "Character" && !x.NoMiniMap); quest = new Entity { Id = 98765432, Type = d.Type, Def = d }; w.Add(quest); Debug.Log("minimap: quest " + d.Id); }
+            int k = 0; foreach (var e in w.Entities.Values.Where(e => e.IsPlayer && e != me).Take(4).Append(quest)) { bool q = e == quest; e.X = e.ServerX = me.X + (q ? 0 : (k % 2 - 0.5f) * 0.8f); e.Y = e.ServerY = me.Y + (q ? 0 : (k / 2 - 0.5f) * 0.8f); e.MoveX = e.MoveY = 0; k++; }
+            Vector2 at = Panel(100, 100); int t = now - clump; Ui.FakeMouse = at; var o = Ctx.Get<IOptions>(); string dir = Environment.GetCommandLineArgs()[Array.IndexOf(Environment.GetCommandLineArgs(), "-socialdemo") + 2];
+            void Shot(string n) { ScreenCapture.CaptureScreenshot(System.IO.Path.Combine(dir, n + ".png")); Debug.Log("minimap: " + n + ", priority " + o.Get("minimapTooltipPriority", "") + ", " + (k - 1) + " players on the spot"); }
+            if (shown == 0 && t > 2500) { shown++; Shot("1-default"); } if (shown == 1 && t > 3200) { shown++; o.Set("minimapTooltipPriority", "Quest"); } if (shown == 2 && t > 4200) { shown++; Shot("2-quest-first"); }
+            if (shown == 3 && t > 4900) { shown++; o.Set("minimapTooltipPriority", "Players"); } if (shown == 4 && t > 5600) { shown++; test = Click<Hud.HudSystem>(at).GetEnumerator(); } if (shown == 5 && test == null && t < 6600 && Ctx.Get<ISocial>().MenuOpen && !opened) { opened = true; Debug.Log("minimap: the click opened a menu"); } if (shown == 5 && t > 6600) { shown++; Shot("3-click"); } if (shown == 6 && t > 7400) Application.Quit();
+        }
+
         private void Watch()
         {
             var keys = Ctx.Get<IInput>() as Controls.InputSystem; string is_ = $"focus {Application.isFocused}, chat {((Ctx.Get<IChat>() as ChatSystem)?.Typing == true ? "open" : "shut")}, keys to {(keys?.Captured == true ? "text" : "game")}, walk {keys?.Analog}, look {World3D.FirstPerson.Looking}";
@@ -54,14 +66,14 @@ namespace RotfReborn.Social
 
         // ---- selftest: one step per repaint; each runs events of its own through the real windows
         private System.Collections.Generic.IEnumerator<bool> test;
-        public override void DrawUi() { if (test != null && Ui.Repaint && !test.MoveNext()) { Debug.Log("selftest done"); test = null; } }
+        public override void DrawUi() { if (test == null || !Ui.Repaint) return; var rests = Ui.FakeMouse; Ui.FakeMouse = null; /* a click brings its own mouse */ bool more = test.MoveNext(); Ui.FakeMouse = rests; if (!more) { Debug.Log("selftest done"); test = null; } }
 
         private void Feed<T>(EventType type, Vector2 at = default, KeyCode key = KeyCode.None, char letter = '\0', int button = 0) where T : GameSystem
         {
             // Unity gives a made-up event the real mouse's place, whatever is written into it: shift the stage so that the place asked for lies there.
             var real = Event.current; var stage = GUI.matrix; var moved = stage; Vector2 mouse = real.mousePosition; moved.m03 = stage.m03 + (mouse.x - at.x) * stage.m00; moved.m13 = stage.m13 + (mouse.y - at.y) * stage.m11;
             try { Event.current = new Event { type = type, keyCode = key, character = letter, button = button }; GUI.matrix = moved; Vector2 seen = Event.current.mousePosition; if ((seen - at).sqrMagnitude > 1) Debug.Log($"selftest FAIL the mouse is at {seen}, not at {at}");
-                (Ctx.Get<T>() ?? Ctx.Get<IChat>() as T ?? Ctx.Get<IPanels>() as T)?.DrawUi(); }
+                (Ctx.Get<T>() ?? Ctx.Get<IChat>() as T ?? Ctx.Get<IPanels>() as T ?? Ctx.Get<IInventory>() as T)?.DrawUi(); }
             finally { Event.current = real; GUI.matrix = stage; }
         }
         private System.Collections.Generic.IEnumerable<bool> Click<T>(Vector2 at) where T : GameSystem { Feed<T>(EventType.MouseDown, at); yield return true; Feed<T>(EventType.MouseUp, at); yield return true; }

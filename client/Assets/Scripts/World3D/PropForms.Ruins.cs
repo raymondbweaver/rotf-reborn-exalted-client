@@ -17,7 +17,7 @@ namespace RotfReborn.World3D
             int n = p.Length - 1; var o = new Vector3[n + 1]; var u = new float[n + 1]; var h = new float[n]; for (int i = 0; i < n; i++) { h[i] = top(i); u[i + 1] = u[i] + (p[i + 1] - p[i]).magnitude; }
             for (int i = 0; i <= n; i++) { Vector3 a = i > 0 ? (p[i] - p[i - 1]).normalized : closed ? (p[n] - p[n - 1]).normalized : (p[1] - p[0]).normalized, b = i < n ? (p[i + 1] - p[i]).normalized : closed ? (p[1] - p[0]).normalized : a, d = (a + b).normalized; o[i] = V3(d.z, 0, -d.x); }
             void Face(Vector3 a, Vector3 b, Vector3 c1, Vector3 d, Vector3 na, Vector3 nb, float u0, float u1) { int k = m.Vert(a, na, u0, a.y); m.Vert(b, nb, u1, b.y); m.Vert(c1, nb, u1, c1.y); m.Vert(d, na, u0, d.y); m.Quad(k, k + 1, k + 2, k + 3); }
-            Vector3 Out(int i, float y) => p[i] + V3(0, y, 0) + o[i] * (batter > 0 ? batter * Mathf.Pow(1 - Mathf.Clamp01(y / 1.7f), 2) : 0); Vector3 In(int i, float y) => p[i] + V3(0, y, 0) - o[i] * thick;
+            Vector3 Out(int i, float y) => p[i] + V3(0, y, 0) + o[i] * (batter > 0 ? batter * Sure.Powf(1 - Mathf.Clamp01(y / 1.7f), 2) : 0); Vector3 In(int i, float y) => p[i] + V3(0, y, 0) - o[i] * thick;
             for (int i = 0; i < n; i++)
             {
                 if (h[i] <= 0) continue; m.Of(Mat.Masonry, c, 0.9f); float y0 = -0.5f; foreach (float y in batter > 0 ? new[] { 0.55f, 1.36f, h[i] } : new[] { h[i] }) { float y1 = Mathf.Min(y, h[i]); if (y1 <= y0 + 0.01f) continue; Face(Out(i, y0), Out(i + 1, y0), Out(i + 1, y1), Out(i, y1), o[i], o[i + 1], u[i], u[i + 1]); y0 = y1; }
@@ -29,8 +29,8 @@ namespace RotfReborn.World3D
         /// <summary>What fell down: blocks half sunk in a heap of earth or snow.</summary>
         private static void Rubble(PropMaker m, Rng r, Vector3 c, float wide, int n, float size, Vector3 stone, bool snowy, bool heap)
         {
-            if (heap) { float a1 = r.F() * 6; const int rows = 4, cols = 11; m.Of(Mat.Cliff, snowy ? Hue.Rgb(0x8A8780) : Hue.Rgb(0x6E6658), 0.95f); float Up(float x, float z) { float q = Mathf.Sqrt(x * x + z * z) / wide, a = Mathf.Atan2(z, x); return size * 1.5f * Mathf.Pow(Mathf.Clamp01(1.05f - q * (1 + 0.25f * Mathf.Sin(a * 2 + a1) + 0.15f * Mathf.Sin(a * 5))), 1.3f) - 0.16f; } m.Strip(rows, cols, (i, j) => { float q = Mathf.Pow(i / (rows - 1f), 0.8f) * wide * 1.15f, a = j * 6.28319f / (cols - 1); return c + V3(Mathf.Cos(a) * q, Up(Mathf.Cos(a) * q, Mathf.Sin(a) * q), Mathf.Sin(a) * q); }, (i, j, p) => { Vector3 d = p - c; const float e = 0.05f; return V3(-(Up(d.x + e, d.z) - Up(d.x - e, d.z)) / (2 * e), 1, -(Up(d.x, d.z + e) - Up(d.x, d.z - e)) / (2 * e)); }); }
-            for (int i = 0; i < n; i++) { float q = Mathf.Sqrt(r.F()), s = size * r.R(0.45f, 1.15f); m.Of(Mat.Stone, Vary(stone, r, 0.20f), 0.92f); Block(m, r, c + r.Around() * q * wide * 1.25f + V3(0, (1 - q) * size * (heap ? 1.2f : 0.2f) + s * 0.20f, 0), V3(s, s * 0.55f, s * 0.72f), PropMaker.Turn(r.Ball() + Vector3.up, r.R(5, 75)), 0.24f); }
+            if (heap) { float a1 = r.F() * 6; const int rows = 4, cols = 11; m.Of(Mat.Cliff, snowy ? Hue.Rgb(0x8A8780) : Hue.Rgb(0x6E6658), 0.95f); float Up(float x, float z) { float q = Sure.Sqrtf(x * x + z * z) / wide, a = Mathf.Atan2(z, x); return size * 1.5f * Sure.Powf(Mathf.Clamp01(1.05f - q * (1 + 0.25f * Mathf.Sin(a * 2 + a1) + 0.15f * Mathf.Sin(a * 5))), 1.3f) - 0.16f; } m.Strip(rows, cols, (i, j) => { float q = Sure.Powf(i / (rows - 1f), 0.8f) * wide * 1.15f, a = j * 6.28319f / (cols - 1); return c + V3(Mathf.Cos(a) * q, Up(Mathf.Cos(a) * q, Mathf.Sin(a) * q), Mathf.Sin(a) * q); }, (i, j, p) => { Vector3 d = p - c; const float e = 0.05f; return V3(-(Up(d.x + e, d.z) - Up(d.x - e, d.z)) / (2 * e), 1, -(Up(d.x, d.z + e) - Up(d.x, d.z - e)) / (2 * e)); }); }
+            for (int i = 0; i < n; i++) { float q = Sure.Sqrtf(r.F()), s = size * r.R(0.45f, 1.15f); m.Of(Mat.Stone, Vary(stone, r, 0.20f), 0.92f); Block(m, r, c + r.Around() * q * wide * 1.25f + V3(0, (1 - q) * size * (heap ? 1.2f : 0.2f) + s * 0.20f, 0), V3(s, s * 0.55f, s * 0.72f), PropMaker.Turn(r.Ball() + Vector3.up, r.R(5, 75)), 0.24f); }
         }
         /// <summary>A plate of rock with a broken outline and a worn rim.</summary>
         private static void Plate(PropMaker m, Rng r, Vector3 c, float wx, float wz, float y0, float y1, int n, float rim, float flare = 0.06f, float turn = 0, float[] like = null)
@@ -52,7 +52,7 @@ namespace RotfReborn.World3D
                 case "fartower":
                 {
                     int n = lean ? 10 : 16; float t = 1.30f, h = r.R(4.8f, 6.6f), a0 = r.F() * 6.28f, bite = r.R(0.30f, 0.62f); var p = Enumerable.Range(0, n + 1).Select(i => { float a = i * 6.28319f / n; return V3(Mathf.Cos(a) * t, 0, Mathf.Sin(a) * t); }).ToArray(); float[] jag = Enumerable.Range(0, 16).Select(i => r.R(-0.5f, 0.5f)).ToArray();
-                    float Top(int i) { float a = (i + 0.5f) / n * 6.28319f, q = Mathf.Clamp01(0.5f + 0.62f * Mathf.Cos(a - a0)); return Course(h * (1 - bite * Mathf.Pow(1 - q, 0.8f)) + jag[i * 16 / n] * 0.7f); }
+                    float Top(int i) { float a = (i + 0.5f) / n * 6.28319f, q = Mathf.Clamp01(0.5f + 0.62f * Mathf.Cos(a - a0)); return Course(h * (1 - bite * Sure.Powf(1 - q, 0.8f)) + jag[i * 16 / n] * 0.7f); }
                     Curtain(m, r, p, 0.30f, Top, true, 0.30f, c, c * 0.62f); Vector3 On(float a, float y, float o) => V3(Mathf.Cos(a) * (t + o), y, Mathf.Sin(a) * (t + o)); float Face(float a) => -a * Mathf.Rad2Deg - 90;
                     // a band of corbels under the old battlement, where it still stands; merlons on the highest part
                     for (int i = 0; i < n; i++) { float a = (i + 0.5f) / n * 6.28319f, y = Top(i); if (y > h * 0.72f) { m.Of(Mat.Stone, Vary(c * 1.10f, r, 0.10f), 0.9f); Block(m, r, On(a, h * 0.70f, 0.05f), V3(t * 3.1416f / n * 1.02f, 0.085f, 0.13f), PropMaker.Spin(Face(a)), 0.05f); } if (y > h * 0.90f && i % 2 == 0) { m.C = Vary(c, r, 0.12f); Block(m, r, On(a, y + 0.17f, -0.10f), V3(t * 2.6f / n, 0.19f, 0.17f), PropMaker.Spin(Face(a)), 0.12f); } }
@@ -108,7 +108,7 @@ namespace RotfReborn.World3D
         /// <summary>Ivy that has climbed a wall.</summary>
         private static void Creeper(PropMaker m, Rng r, Func<float, Vector3> foot, float high, float wide, int n)
         {
-            float moss = m.Moss; m.Moss = 0; for (int i = 0; i < n; i++) { float t = Mathf.Pow(r.F(), 0.8f), a = r.Off(wide) * (1 - t * 0.55f); Vector3 p = foot(a), o = V3(p.x, 0, p.z).normalized; m.Of(Mat.Leaf, Vary(Hue.Rgb(0x42552E), r, 0.22f), 0.55f); m.Card(p + V3(0, t * high, 0) + o * 0.03f, (o + r.Ball() * 0.35f).normalized, V3(r.Off(0.4f), -1, 0), r.R(0.32f, 0.55f), LeafCell.Ivy, o + Vector3.up * 0.4f, r.R(0.7f, 1)); } m.Moss = moss;
+            float moss = m.Moss; m.Moss = 0; for (int i = 0; i < n; i++) { float t = Sure.Powf(r.F(), 0.8f), a = r.Off(wide) * (1 - t * 0.55f); Vector3 p = foot(a), o = V3(p.x, 0, p.z).normalized; m.Of(Mat.Leaf, Vary(Hue.Rgb(0x42552E), r, 0.22f), 0.55f); m.Card(p + V3(0, t * high, 0) + o * 0.03f, (o + r.Ball() * 0.35f).normalized, V3(r.Off(0.4f), -1, 0), r.R(0.32f, 0.55f), LeafCell.Ivy, o + Vector3.up * 0.4f, r.R(0.7f, 1)); } m.Moss = moss;
         }
     }
 }

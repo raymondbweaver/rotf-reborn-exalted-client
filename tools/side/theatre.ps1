@@ -1,10 +1,10 @@
-# theatre.ps1 -Out folder [-Scenes gods,snow] [-First] [-Both] [-Cast "Name,Name"] [-Gear "Knight=Sword;Shield;Armour;Ring"] [-Boss Name] [-NoBuild]: plays the living scenes of World3D/TheatreScenes.cs one after
+# theatre.ps1 -Out folder [-Scenes gods,snow] [-First] [-Both] [-Cast "Name,Name"] [-Gear "Knight=Sword;Shield;Armour;Ring"] [-Boss Name] [-Also "-nostock"] [-NoBuild]: plays the living scenes of World3D/TheatreScenes.cs one after
 # the other in the real game, offline and on a desktop nobody sees, and leaves of each: stills (t*.png), the clip's frames (clip\f*.jpg, 15 a second), strips of twelve frames (strip-*.jpg) and clip.webp. docs/THEATRE.md
-param([Parameter(Mandatory)][string]$Out, [string[]]$Scenes = @('gods', 'snow', 'beach', 'crypt', 'throne', 'town', 'abilities', 'row', 'death', 'forms'), [switch]$First, [switch]$Both, [string]$Cast, [string]$Gear, [string]$Boss, [switch]$NoBuild)
+param([Parameter(Mandatory)][string]$Out, [string[]]$Scenes = @('gods', 'snow', 'beach', 'crypt', 'throne', 'town', 'abilities', 'row', 'death', 'forms'), [switch]$First, [switch]$Both, [string]$Cast, [string]$Gear, [string]$Boss, [string]$Also, [switch]$NoBuild)
 . "$PSScriptRoot\lib.ps1"; New-Item -ItemType Directory -Force $Out, "$Root\_local" | Out-Null; $Out = (Resolve-Path $Out).Path; $Scenes = @($Scenes | ForEach-Object { $_ -split ',' } | Where-Object { $_ })
 $views = if ($Both) { @('above', 'first') } elseif ($First) { @('first') } else { @('above') }; $work = "$Root\_local\theatre-$PID"; New-Item -ItemType Directory -Force $work | Out-Null
 $todo = @(foreach ($v in $views) { foreach ($s in $Scenes) {
-  $more = ''; if ($v -eq 'first') { $more += ' -first' }; if ($Cast) { $more += " -cast `"$Cast`"" }; if ($Gear) { $more += " -gear `"$Gear`"" }; if ($Boss) { $more += " -boss `"$Boss`"" }; if (Test-Path "$Out\$s-$v") { Remove-Item "$Out\$s-$v" -Recurse -Force -Confirm:$false }
+  $more = ''; if ($v -eq 'first') { $more += ' -first' }; if ($Cast) { $more += " -cast `"$Cast`"" }; if ($Gear) { $more += " -gear `"$Gear`"" }; if ($Boss) { $more += " -boss `"$Boss`"" }; if ($Also) { $more += " $Also" }; if (Test-Path "$Out\$s-$v") { Remove-Item "$Out\$s-$v" -Recurse -Force -Confirm:$false }
   # the capture only answers what the menus ask at the start; the theatre never connects to it
   "$s-$v|55050|capture|-offline {web} -theatre $s {dir}$more -screen-width 1920 -screen-height 1080" | Set-Content "$work\$s-$v.txt" -Encoding ascii; "$s-$v" } })
 if (-not $NoBuild) { '' | Set-Content "$work\none.txt" -Encoding ascii; $b = @(& "$PSScriptRoot\play.ps1" -Jobs "$work\none.txt" -Out $Out); if ($b -match ' error ') { $b; exit 1 } }

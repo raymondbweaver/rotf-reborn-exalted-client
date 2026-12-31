@@ -14,8 +14,10 @@
     <Compile Include="..\..\client\Assets\Scripts\Magic\ShotStyle.cs" />
     <Compile Include="..\..\client\Assets\Scripts\World3D\Prop*.cs" Exclude="..\..\client\Assets\Scripts\World3D\Props.cs;..\..\client\Assets\Scripts\World3D\Props.View.cs;..\..\client\Assets\Scripts\World3D\Props.Walls.cs;..\..\client\Assets\Scripts\World3D\Props.Shops.cs" />
     <Compile Include="..\..\client\Assets\Scripts\World3D\Mould.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\World3D\FiguresSure.cs" />
     <Compile Include="..\..\client\Assets\Scripts\World3D\GroundStyle.cs" />
     <Compile Include="..\..\client\Assets\Scripts\WorldView\WorldAtlas.cs" />
+    <Compile Include="..\..\client\Assets\Scripts\Core\Slow.cs" />
     <Compile Include="..\..\client\Assets\Scripts\WorldView\Bitmap.cs" />
     <Compile Include="..\..\client\Assets\Scripts\Protocol\**\*.cs" />
     <Compile Include="..\..\client\Assets\Scripts\Contracts\Defs.cs" />
