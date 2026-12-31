@@ -138,12 +138,14 @@ static class Program
 
     static void Nearby()
     {
+        string Of(string name, string to, int id) => new ChatLine { Name = name, Recipient = to, ObjectId = id }.Channel ?? "always";
+        Same("chat channels", string.Join(" ", Of("Dio", "*Guild*", 5), Of("Dio", "*Party*", 5), Of("Dio", "Cid", -1), Of("Dio", "", 5), Of("", "", -1), Of("*Error*", "", -1), Of("#Oryx", "", -1)), "showGuildChat showPartyChat showTellChat showGlobalChat always always always");
         var n = new NearbyPlayers(); n.SetList(0, new[] { "1", "425" }); n.SetList(1, new[] { "7" }); n.SetList(1, new[] { "8" });
         Check("locks add up, ignores are replaced", n.Locked.Count == 2 && n.Ignored.Count == 1 && n.Ignored.Contains(8));
         var list = new List<NearbyPlayers.Candidate>();
-        for (int i = 0; i < 9; i++) list.Add(new NearbyPlayers.Candidate { ObjectId = 100 + i, AccountId = 50 + i, DistSq = 90 - i * 10 });
+        for (int i = 0; i < 11; i++) list.Add(new NearbyPlayers.Candidate { ObjectId = 100 + i, AccountId = 50 + i, DistSq = 110 - i * 10 });
         list.Add(new NearbyPlayers.Candidate { ObjectId = 1, AccountId = 425, DistSq = 9000 }); list.Add(new NearbyPlayers.Candidate { ObjectId = 2, AccountId = 99, DistSq = 2501 });
-        n.Pick(list); Same("locked first, then nearest, six in all", string.Join(",", list.Select(p => p.ObjectId)), "1,108,107,106,105,104");
+        n.Pick(list); Same("locked first, then nearest, eight in all", string.Join(",", list.Select(p => p.ObjectId)), "1,110,109,108,107,106,105,104");
     }
 
     static void Capture(string file)

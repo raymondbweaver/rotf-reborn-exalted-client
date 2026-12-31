@@ -18,7 +18,7 @@ namespace RotfReborn.WorldView
         public ObjectView Player; public IOptions Options; public ISocial Social; public Vector2 Mouse;
 
         // read once a frame
-        private bool hpBars, shadows, smallIcons; private int hideList, preview, previewScope, barsFor;
+        private bool hpBars, shadows, smallIcons; private int preview, previewScope, barsFor;
 
         public WorldObjects(WorldBatch batch, WorldCamera cam, SpriteBaker baker, WorldGround ground, WorldText text, ISprites sprites, IGameData data)
         {
@@ -67,7 +67,7 @@ namespace RotfReborn.WorldView
         public void Begin(int frame, int now, IReadOnlyList<Extra> extras)
         {
             this.now = now; hallucinating = Player != null && Player.Hallucinating; under.Clear(); sorted = 0; float bottomless = 0;
-            hpBars = Options?.Get("hpBars", true) ?? true; barsFor = Options?.Get("hpBarsFor", 0) ?? 0; smallIcons = Options?.Get("smallConditions", false) ?? false; shadows = Options?.Get("drawShadows", true) ?? true; hideList = Options?.Get("hideList", 0) ?? 0;
+            hpBars = Options?.Get("hpBars", true) ?? true; barsFor = Options?.Get("hpBarsFor", 0) ?? 0; smallIcons = Options?.Get("smallConditions", false) ?? false; shadows = Options?.Get("drawShadows", true) ?? true;
             preview = Options?.Get("containerPreview", 0) ?? 0; previewScope = Options?.Get("containerPreviewScope", 0) ?? 0;
             for (int i = 0; i < List.Count; i++)
             {
@@ -152,12 +152,7 @@ namespace RotfReborn.WorldView
         }
 
         // Player.draw: the option that shows only locked, guild or party players
-        private bool Hidden(ObjectView v)
-        {
-            if (hideList == 0 || v == Player || Player == null) return false;
-            bool locked = Social?.Locked(v.E) ?? false, guild = GuildMate(v), party = PartyMember(v);
-            return hideList == 1 ? !locked : hideList == 2 ? !guild : hideList == 3 ? !party : hideList == 4 && !locked && !guild && !party;
-        }
+        private bool Hidden(ObjectView v) => Social?.Hidden(v.E) ?? false;
         private bool GuildMate(ObjectView v) { string g = Player?.E.Text(StatType.GuildName); return !string.IsNullOrEmpty(g) && v.E.Text(StatType.GuildName) == g; }
         private bool PartyMember(ObjectView v) { int p = Player?.E.Int(StatType.Partyid) ?? 0; return p != 0 && v.E.Int(StatType.Partyid) == p; }
         private int NameColor(ObjectView v) => PartyMember(v) ? 0xD98EFF : GuildMate(v) ? 0xA6FF5D : v.E.Int(StatType.NameChosen) != 0 ? 0xFCDF00 : 0xFFFFFF;

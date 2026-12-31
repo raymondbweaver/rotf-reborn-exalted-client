@@ -73,11 +73,14 @@ namespace RotfReborn.Controls
                 Key("tell", "Begin Tell", "This key will bring up a tell (private message) in the chat input box"), Key("guildChat", "Begin Guild Chat", "This key will bring up a guild chat in the chat input box"),
                 Key("partyChat", "Begin Party Chat", "This key will bring up a Party Chat in the chat input box"),
                 Key("scrollChatUp", "Scroll Chat Up", "This key will scroll up to older messages in the chat buffer"), Key("scrollChatDown", "Scroll Chat Down", "This key will scroll down to newer messages in the chat buffer"),
+                Switch("showGlobalChat", "Show Global Chat", "Show or hide player messages in global chat."), Switch("showTellChat", "Show Tell Chat", "Show or hide private messages."),
+                Switch("showPartyChat", "Show Party Chat", "Show or hide party messages."), Switch("showGuildChat", "Show Guild Chat", "Show or hide guild messages."),
             },
             new List<OptionEntry>
             {
                 Choice("defaultCameraAngle", new[] { "45\u00b0", "0\u00b0" }, Numbers(OptionsStore.DefaultAngle, 0), "Default Camera Angle", "This toggles the default camera angle"),
                 Switch("centerOnPlayer", "Center On Player", "This toggles whether the player is centered or offset"), Switch("showQuestPortraits", "Show Quest Portraits", "This toggles whether quest portraits are displayed"),
+                Choice("minimapTooltipPriority", new[] { "Quest", "Players" }, new object[] { "Quest", "Players" }, "Minimap Tooltip Priority", "Choose which tooltip is shown when a quest marker and players overlap on the minimap."),
                 Choice("toggleBarText", onOff, Numbers(1, 0), "Toggle HP/MP Text", "Always show text value for remaining HP/MP"), Switch("drawShadows", "Draw Shadows", "This toggles whether to draw shadows"),
                 Switch("textBubbles", "Draw Text Bubbles", "This toggles whether to draw text bubbles"),
                 Switch("showTradePopup", "Show Trade Request Panel", "This toggles whether to show trade requests in the lower-right panel or just in chat."),

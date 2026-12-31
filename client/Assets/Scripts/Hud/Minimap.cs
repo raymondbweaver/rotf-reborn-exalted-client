@@ -91,6 +91,7 @@ namespace RotfReborn.Hud
                     Ui.Panel(new Rect(x + In0, y + In0, Size - 2 * In0, Size - 2 * In0), 12, 0, 0, 0, 0, Ui.Edge, .30f, 1.2f);
                 }
                 else Arrow(c, cx + tx + me.X * z, cy + ty + me.Y * z);
+                if (near.Count > 0 && quest != null) { if (c.Get<IOptions>()?.Get("minimapTooltipPriority", "Quest") == "Players") quest = null; else near.Clear(); } // one tooltip, and the click is for the one shown
                 overPlayers.Clear(); overPlayers.AddRange(near); overQuest = quest;
                 var tips = c.Get<ITooltips>(); if (near.Count > 0) tips?.Players(overPlayers); else if (quest != null) tips?.Quest(quest);
             }

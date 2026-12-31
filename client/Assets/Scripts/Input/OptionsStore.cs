@@ -40,7 +40,7 @@ namespace RotfReborn.Controls
                 ("showStatistics", false), ("disableAllParticles", false), ("hideParticles", 2.0), ("uiQuality", false), ("FS", true), ("disableAllyParticles", true), ("hideList", 0.0), ("cursorSelect", "4"),
                 ("HPBarcolors", true), ("showTierTag", true), ("reduceParticles", 2.0), ("itemDataOutlines", 0.0), ("toggleBarText", 1.0), ("sellMaxyPots", 2.0), ("smartProjectiles", false), ("projOutline", true),
                 ("dynamicHPcolor", true), ("playerObjectType", 782.0), ("musicVolume", 0.5), ("playSFX", true), ("playPewPew", true), ("centerOnPlayer", true), ("preferredServer", null),
-                ("cameraAngle", DefaultAngle), ("defaultCameraAngle", DefaultAngle), ("showQuestPortraits", true), ("allowRotation", true), ("charIdUseMap", "{}"), ("drawShadows", true), ("textBubbles", true),
+                ("cameraAngle", DefaultAngle), ("defaultCameraAngle", DefaultAngle), ("showQuestPortraits", true), ("minimapTooltipPriority", "Quest"), ("allowRotation", true), ("charIdUseMap", "{}"), ("drawShadows", true), ("textBubbles", true), ("showGlobalChat", true), ("showTellChat", true), ("showPartyChat", true), ("showGuildChat", true),
                 ("showTradePopup", true), ("paymentMethod", null), ("showGuildInvitePopup", true), ("contextualClick", true), ("inventorySwap", true), ("GPURender", true), ("eyeCandyParticles", true),
                 ("hpBars", true), ("allyShots", false), ("allyDamage", true), ("noAllyNotifications", false), ("fps", 60.0), ("noParticlesMaster", false), ("dynamicDamage", true), ("damageHpInfo", true),
                 ("popupScale", 1.0), ("chatScale", 1.0), ("containerPreview", 0.0), ("containerPreviewScope", 0.0),

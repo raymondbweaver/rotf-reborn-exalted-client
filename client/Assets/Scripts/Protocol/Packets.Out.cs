@@ -537,7 +537,7 @@ namespace RotfReborn.Protocol
 
     public sealed class Hello : OutPacket
     {
-        public const string Build = "2.7.0";
+        public const string Build = "2.8.0";
         /// <summary>Guid and Password are already RSA encrypted (LoginCipher). Signature is empty here in the AIR client.</summary>
         public string BuildVersion = Build, Guid = "", Password = "", Signature = "", MapJson = "";
         public int GameId, ClientSize, KeyTime; public byte[] Key = new byte[0]; public bool AllyShots = true, OtherPlayerParticles = true;

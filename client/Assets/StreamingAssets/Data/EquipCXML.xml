@@ -15205,9 +15205,6 @@
     </Texture>
     <SlotType>17</SlotType>
     <Description>A commanding staff used by vile cult leaders. It has a strange force inside it that prevents it from facing forward of the user.</Description>
-    <ExtraTooltipData>
-      <EffectInfo name="" description="Shoots backwards" />
-    </ExtraTooltipData>
     <RateOfFire>0.55</RateOfFire>
     <Projectile>
       <ObjectId>Cultist Fire Shot</ObjectId>
@@ -15221,7 +15218,6 @@
     <BagType>6</BagType>
     <FameBonus>6</FameBonus>
     <NumProjectiles>4</NumProjectiles>
-    <ArcGap>345</ArcGap>
     <OldSound>magicShoot</OldSound>
     <feedPower>1200</feedPower>
     <ItemGlow>3</ItemGlow>

@@ -199,9 +199,11 @@ namespace RotfReborn.Combat
         private bool AlliesShown => Shown(Deep, Option("allyShots", false), Option("allyShotsDeep", true));
         internal static bool Shown(bool deep, bool flat, bool inDeep) => deep ? inDeep : flat;
         private bool Others(Shot s) => !s.HitsPlayers && world != null && s.OwnerId != world.PlayerId;
+        /// <summary>A shot of somebody the option Hide Players leaves out.</summary>
+        private bool OfHidden(Shot s) => Others(s) && world.Entities.TryGetValue(s.OwnerId, out var e) && (Ctx.Get<ISocial>()?.Hidden(e) ?? false);
         private void OnAllyShoot(AllyShoot p)
         {
-            if (field == null || !world.Entities.TryGetValue(p.OwnerId, out var e) || e.Dead) return;
+            if (field == null || !world.Entities.TryGetValue(p.OwnerId, out var e) || e.Dead || (Ctx.Get<ISocial>()?.Hidden(e) ?? false)) return;
             if (AlliesShown && (!Deep || field.Shots.Count < 260)) for (int i = 0; i < p.NumShots; i++) field.Add(p.ContainerType, 0, p.OwnerId, p.BulletId + i, p.StartAngle + i * p.AngleInc, Ctx.Now, e.X, e.Y, 0);
             BodyDef weapon = bodies.Get(p.ContainerType);
             if (e.IsPlayer) { if (weapon != null && weapon.HasRateOfFire) Attack(e, p.StartAngle, Volley.Period(e, weapon)); } // Player.setAttack
@@ -220,7 +222,7 @@ namespace RotfReborn.Combat
             {
                 Shot s = shots[i];
                 if (!(s.Look is ShotLook look)) s.Look = look = LookOf(s);
-                if (look.Def == null || hideOthers && Others(s)) continue; // switched off: also what is in the air already
+                if (look.Def == null || hideOthers && Others(s) || OfHidden(s)) continue; // switched off: also what is in the air already
                 if (magic != null && look.Style != null) { magic.Draw(s, look.Style, look.Size, !s.HitsPlayers && s.OwnerId != world.PlayerId, look.Design); if (look.Style.Form != Form.Thing || magic.Solid) continue; /* a thing's picture only while its body is being made, and in the flat world */ }
                 else if (s.Props.ParticleTrail && now - s.LastTrail >= 50 && trails && particles.CanSpawn)
                 {
@@ -234,7 +236,7 @@ namespace RotfReborn.Combat
         }
 
         private sealed class ShotLook { public int Pick; public Cell Cell; public World3D.ShotDesign Design; public ObjectDef Def; public SpriteRef Sprite; public float Size; public ShotStyle Style; }
-        private void OnShotEnded(Shot s, ShotEnd how) { if (Others(s) && !AlliesShown) return; if (how == ShotEnd.Target) World3D.Blows.Note(s.X, s.Y, s.Angle); if (how == ShotEnd.Target && s.OwnerId == world?.PlayerId) World3D.HandMoves.Struck(World3D.Scene3D.At(s.X, s.Y, s.Z)); else if (how != ShotEnd.Edge && s.OwnerId == world?.PlayerId) World3D.HandMoves.Fell(World3D.Scene3D.At(s.X, s.Y, how == ShotEnd.Wall ? s.Z : 0.02), how == ShotEnd.Wall); if (s.Look is ShotLook look && look.Style != null) Ctx.Get<MagicView>()?.Ended(s, look.Style, look.Size, how, look.Design); }
+        private void OnShotEnded(Shot s, ShotEnd how) { if (Others(s) && !AlliesShown || OfHidden(s)) return; if (how == ShotEnd.Target) World3D.Blows.Note(s.X, s.Y, s.Angle); if (how == ShotEnd.Target && s.OwnerId == world?.PlayerId) World3D.HandMoves.Struck(World3D.Scene3D.At(s.X, s.Y, s.Z)); else if (how != ShotEnd.Edge && s.OwnerId == world?.PlayerId) World3D.HandMoves.Fell(World3D.Scene3D.At(s.X, s.Y, how == ShotEnd.Wall ? s.Z : 0.02), how == ShotEnd.Wall); if (s.Look is ShotLook look && look.Style != null) Ctx.Get<MagicView>()?.Ended(s, look.Style, look.Size, how, look.Design); }
         private readonly Dictionary<ProjectileDef, List<ShotLook>> looks = new Dictionary<ProjectileDef, List<ShotLook>>();
         private int shotSeed;
 

@@ -17,8 +17,11 @@ static class Program
     static int Main(string[] args)
     {
         string root = args.Length > 0 ? args[0] : FindRoot();
-        string swf = Path.Combine(root, "_local", "client.swf");
-        var sig = new ClientSignature(System.IO.File.ReadAllBytes(swf));
+        // the captures are logins of 2.7.0; what we ship must say the same version as the client.swf of today
+        string swf = Path.Combine(root, "_local", "client.swf"), then = Path.Combine(root, "_local", "client-2.7.0.swf");
+        var today = System.IO.File.ReadAllBytes(swf); var said = System.Text.RegularExpressions.Regex.Match(Encoding.Latin1.GetString(today), @"release:</font> (\d+\.\d+\.\d+)");
+        Check("our version is client.swf's", said.Success && said.Groups[1].Value == Hello.Build, said.Groups[1].Value + ", ours " + Hello.Build); new ClientSignature(today);
+        var sig = new ClientSignature(System.IO.File.Exists(then) ? System.IO.File.ReadAllBytes(then) : today);
         foreach (string frames in Directory.GetFiles(Path.Combine(root, "_local"), "*.frames")) { Console.WriteLine(Path.GetFileName(frames)); Replay(frames, sig); }
         Check("login cipher gives a 1024-bit block", Convert.FromBase64String(LoginCipher.Encrypt("test@example.com")).Length == 128);
         Loopback();

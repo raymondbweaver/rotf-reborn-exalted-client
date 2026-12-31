@@ -7,6 +7,8 @@ namespace RotfReborn.Social
     public sealed class ChatLine
     {
         public int Time, ObjectId = -1, Stars = -1, NameColor, TextColor; public string Name = "", Recipient = "", Text = ""; public bool ToMe;
+        /// <summary>TextBoxMediator.isChatChannelEnabled: the option that can switch this line off, or null for what is always shown (the server, enemies without an object, errors).</summary>
+        public string Channel => Recipient == ChatFormat.ToGuild ? "showGuildChat" : Recipient == ChatFormat.ToParty ? "showPartyChat" : !string.IsNullOrEmpty(Recipient) ? "showTellChat" : ObjectId >= 0 && !string.IsNullOrEmpty(Name) ? "showGlobalChat" : null;
         /// <summary>The rows it wraps to, kept by the drawing side.</summary>
         internal List<ChatPiece> Laid; internal int Rows;
     }

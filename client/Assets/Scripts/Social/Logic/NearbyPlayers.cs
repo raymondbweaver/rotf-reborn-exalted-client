@@ -3,10 +3,10 @@ using System.Collections.Generic;
 
 namespace RotfReborn.Social
 {
-    /// <summary>The AIR client's Party: locked and ignored accounts, and the six players listed under the inventory.</summary>
+    /// <summary>The AIR client's Party: locked and ignored accounts, and the eight players listed under the inventory.</summary>
     public sealed class NearbyPlayers
     {
-        public const int Shown = 6, UpdateTime = 500; public const float DistanceSq = 2500;
+        public const int Shown = 8, UpdateTime = 500; public const float DistanceSq = 2500;
         public HashSet<int> Locked { get; } = new HashSet<int>();
         public HashSet<int> Ignored { get; } = new HashSet<int>();
 

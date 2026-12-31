@@ -283,6 +283,8 @@ namespace RotfReborn
     {
         /// <summary>Player.starred_, ignored_, isPartyMember_ (name colour 0xD98EFF) and isFellowGuild_ (0xA6FF5D). The party colour wins over the guild's.</summary>
         bool Locked(Entity e); bool Ignored(Entity e); bool PartyMember(Entity e); bool GuildMate(Entity e);
+        /// <summary>Player.isHiddenByHideList: the option Hide Players leaves them out, with their shots; the minimap still shows them. Never ourselves.</summary>
+        bool Hidden(Entity e);
         /// <summary>Player.teleportTo: checks pause, cooldown and invisibility, says why not in the chat, else sends Teleport.</summary>
         bool Teleport(Entity to);
         /// <summary>Ms until the next teleport is allowed (Player.msUtilTeleport).</summary>

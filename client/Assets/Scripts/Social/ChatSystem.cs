@@ -12,7 +12,7 @@ namespace RotfReborn.Social
     public sealed class ChatSystem : GameSystem, IChat
     {
         private const float FieldWidth = 600, Left = 2, Indent = 20, RowHeight = 16, BlockSpacing = 4, FontSize = 14, EmoteSpace = 5, Ascent = .75f * FontSize;
-        private const string Client = "*Client*", Connected = "Connected!", Label = "release: 2.7.0";
+        private const string Client = "*Client*", Connected = "Connected!", Label = "release: " + Hello.Build;
         private static readonly Fx Outline = Fx.Glow(0, 1, 3, 2);
 
         private readonly ChatLog log = new ChatLog();
@@ -47,7 +47,8 @@ namespace RotfReborn.Social
         public void Open(string prefix = "") { typing = input.Focused = true; input.Set(prefix); openedFrame = Time.frameCount; log.ResetTeller(); }
         public void Say(string text) => Ctx.Send(new PlayerText { Text = text });
 
-        private void Add(ChatLine line) { line.Time = Ctx.Now; log.Add(line, Me); }
+        private void Add(ChatLine line) { if (Off(line.Channel)) return; line.Time = Ctx.Now; log.Add(line, Me); }
+        private bool Off(string channel) => channel != null && !(Ctx.Get<IOptions>()?.Get(channel, true) ?? true);
         private string Me => Ctx.Get<IAccount>()?.Name is string n && n != "" ? n : Ctx.World.Player?.Name;
 
         // ---- keys (TextBox.onKeyUp; the input part raises these seven when the key goes up)

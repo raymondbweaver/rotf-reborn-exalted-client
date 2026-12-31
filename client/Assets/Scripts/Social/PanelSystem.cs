@@ -74,7 +74,7 @@ namespace RotfReborn.Social
             if (HudSystem.Shown <= .01f || !HudSystem.Ready && !Ui.Repaint) return;
             using (HudSystem.Fading()) using (Ui.Panel())
             {
-                if (Ui.Modern && Ui.Repaint) { bool any = invite != null || shown != null; int lines = any ? 3 : 0; if (!any) for (int i = 0; i < rows.Length; i++) if (rows[i] != null) lines = i / 2 + 1; if (lines > 0) Ui.Pane(new Rect(8, 502, 184, 6.5f + 29.5f * lines), 9, invite != null ? Ui.Accent : Ui.Edge, invite != null ? .8f : .24f); }
+                if (Ui.Modern && Ui.Repaint) { bool any = invite != null || shown != null; int lines = any ? 3 : 0; if (!any) for (int i = 0; i < rows.Length; i++) if (rows[i] != null) lines = i / 2 + 1; if (lines > 0) Ui.Pane(new Rect(8, 502, 184, lines > 3 ? 95 : 6.5f + 29.5f * lines), 9, invite != null ? Ui.Accent : Ui.Edge, invite != null ? .8f : .24f); }
                 if (invite != null) DrawInvite(); else if (shown != null) shown.DrawPanel(shownAt, Area); else DrawParty();
             }
         }
@@ -89,24 +89,24 @@ namespace RotfReborn.Social
             if (Ui.TextButton(x + Width * 3 / 4 - yes.x / 2, y + Height - yes.y - 4, 16, "Accept")) { invite = null; i.Accept(); }
         }
 
-        // ---- PartyPanel: two columns of three players
+        // ---- PartyPanel: two columns of four players; since 2.8.0 at 85 %. Modern draws up to six at full size and closes up for more
         private readonly Entity[] rows = new Entity[NearbyPlayers.Shown]; private bool hovering;
         private void DrawParty()
         {
             var social = Ctx.Get<SocialSystem>(); if (social == null) return;
             // Under the mouse or with a menu open the list stands still, so nobody else slides under the click.
             if (Ui.Repaint && !hovering && !social.MenuOpen) for (int i = 0; i < rows.Length; i++) rows[i] = i < social.Members.Count ? social.Members[i] : null;
-            bool over = false; int now = Ctx.Now;
+            bool over = false, many = rows[6] != null || rows[7] != null; int now = Ctx.Now; const float S = .85f;
             for (int i = 0; i < rows.Length; i++)
             {
                 var e = rows[i]; if (e == null) continue;
                 if (!Ctx.World.Entities.ContainsKey(e.Id)) { rows[i] = null; continue; }
-                float x = Area.x + i % 2 * 100, y = Area.y - 10 + i / 2 * 32;
+                float x = Area.x + i % 2 * 115 * S, y = Area.y + (i / 2 * 27 - 10) * S;
                 Color tint = Color.white;
                 if (e.Hp < e.MaxHp * .2f) { float v = (int)(Mathf.Abs(Mathf.Sin(now / 200f)) * 10) / 10f; tint = new Color(1, 1 - v * .5f, 1 - v * .5f); }
                 if (!social.Locked(e)) tint *= new Color(.6f, .6f, .6f);
-                tint.a = 1; var r = new Rect(x + 8, y + 6, 90, 22);
-                if (Ui.Modern) { r = new Rect(11 + i % 2 * 90, 506 + i / 2 * 29.5f, 88, 27.5f); PlayerRow.Modern(social, e, r, tint, r.Contains(Ui.Mouse)); } else PlayerRow.Short(social, e, x, y, tint);
+                tint.a = 1; var r = new Rect(x + 8 * S, y + 6 * S, 90 * S, 22 * S);
+                if (Ui.Modern) { r = many ? new Rect(11 + i % 2 * 90, 505 + i / 2 * 22.5f, 88, 21.5f) : new Rect(11 + i % 2 * 90, 506 + i / 2 * 29.5f, 88, 27.5f); PlayerRow.Modern(social, e, r, tint, r.Contains(Ui.Mouse)); } else using (Ui.At(x, y, S)) PlayerRow.Short(social, e, 0, 0, tint);
                 if (!r.Contains(Ui.Mouse)) continue;
                 over = true;
                 if (Ui.Repaint && !social.MenuOpen) Ctx.Get<ITooltips>()?.Player(e);

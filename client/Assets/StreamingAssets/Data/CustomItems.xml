@@ -376,9 +376,9 @@
 		</Texture>
 		<SlotType>7</SlotType>
 		<Description>A shattered armor taken from the body of a fallen warrior.</Description>
-		<ActivateOnEquip stat="20" amount="5">IncrementStat</ActivateOnEquip>
-		<ActivateOnEquip stat="21" amount="19">IncrementStat</ActivateOnEquip>
-		<ActivateOnEquip stat="0" amount="100">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="20" amount="8">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="21" amount="16">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="0" amount="125">IncrementStat</ActivateOnEquip>
 		<BagType>6</BagType>
 	</Object>
 	<Object type="0x4994" id="The Winged Wand" setType="0x2003" setName="Riverborn Set">
@@ -390,7 +390,7 @@
 		</Texture>
 		<SlotType>8</SlotType>
 		<Description>Riverborn's wings infused with magic allow the wielder a full control over the waters within the river.  Sprite credit: Omanoit</Description>
-		<RateOfFire>1</RateOfFire>
+		<RateOfFire>1.1</RateOfFire>
 		<Sound>weapon/wand_of_death</Sound>
 		<Projectile>
 			<ObjectId>RBP Winged Wand</ObjectId>
@@ -403,6 +403,8 @@
 			<PassesCover/>
 			<ParticleTrail lifetimeMS="250">0x1deecd</ParticleTrail>
 		</Projectile>
+		<ActivateOnEquip stat="20" amount="2">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="28" amount="4">IncrementStat</ActivateOnEquip>
 		<NumProjectiles>2</NumProjectiles>
 		<BagType>6</BagType>
 		<OldSound>magicShoot</OldSound>
@@ -454,14 +456,14 @@
 		</Texture>
 		<SlotType>8</SlotType>
 		<Description>This wand holds what's unknown to the universe. The power of the great realm giant</Description>
-		<RateOfFire>1.05</RateOfFire>
+		<RateOfFire>1.15</RateOfFire>
 		<Sound>weapon/wand_of_death</Sound>
 		<Projectile>
 			<ObjectId>Realm Power Bullet</ObjectId>
-			<Speed>110</Speed>
-			<LifetimeMS>750</LifetimeMS>
-			<MinDamage>150</MinDamage>
-			<MaxDamage>175</MaxDamage>
+			<Speed>160</Speed>
+			<LifetimeMS>500</LifetimeMS>
+			<MinDamage>155</MinDamage>
+			<MaxDamage>185</MaxDamage>
 			<ArmorPiercing />
 			<MultiHit />
 		</Projectile>
@@ -1611,9 +1613,12 @@
 		</Texture>
 		<SlotType>9</SlotType>
 		<Description>Unbeknown to most people, the Gravediggers often placed their souls into objects, so that their corpse would not be awakened to follow someone else.</Description>
+		<ActivateOnEquip stat="28" amount="4">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="20" amount="4">IncrementStat</ActivateOnEquip>
 		<ActivateOnEquip stat="21" amount="8">IncrementStat</ActivateOnEquip>
 		<ActivateOnEquip stat="22" amount="8">IncrementStat</ActivateOnEquip>
-		<ActivateOnEquip stat="0" amount="120">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="27" amount="8">IncrementStat</ActivateOnEquip>
+		<ActivateOnEquip stat="0" amount="160">IncrementStat</ActivateOnEquip>
 		<BagType>6</BagType>
 		<FameBonus>6</FameBonus>
 		<LegBonus>3</LegBonus>
@@ -1811,7 +1816,7 @@
 		<Activate>Shoot</Activate>
 		<NumProjectiles>4</NumProjectiles>
 		<MpCost>135</MpCost>
-		<Cooldown>5</Cooldown>
+		<Cooldown>2</Cooldown>
 		<BagType>6</BagType>
 		<LegBonus>5</LegBonus>
 		<FameBonus>6</FameBonus>
@@ -3598,9 +3603,10 @@
 		<BagType>6</BagType>
 		<FameBonus>6</FameBonus>
 		<MpCost>95</MpCost>
+		<Activate range="3" amount="75" useWisMod="true">HealNova</Activate>
 		<Activate stat="0" amount="80" duration="4" range="4.5" noStack="true" useWisMod="true">StatBoostAura</Activate>
-		<Activate effect="Healing" duration="4.5" range="4.5" color="0xff0080" target="player" center="player" visualEffect="5" useWisMod="true">GenericActivate</Activate>
-		<Activate effect="Damaging" duration="4.5" range="4.5" color="0xff0080" target="player" center="player" visualEffect="0" useWisMod="true">GenericActivate</Activate>
+		<Activate effect="Healing" duration="5.5" range="4.5" color="0xff0080" target="player" center="player" visualEffect="5" useWisMod="true">GenericActivate</Activate>
+		<Activate effect="Damaging" duration="5.5" range="4.5" color="0xff0080" target="player" center="player" visualEffect="0" useWisMod="true">GenericActivate</Activate>
 		<DisplayId>Seal of Perilous Divinity</DisplayId>
 		<Rarity>Galactic</Rarity>
 	</Object>
@@ -5614,7 +5620,7 @@
 		<FameBonus>10</FameBonus>
 		<MpCost>120</MpCost	>
 		<ActivateOnEquip stat="0" amount="150">IncrementStat</ActivateOnEquip>
-		<Activate range="4" amount="175" useWisMod="false">HealNova</Activate>
+		<Activate range="4" amount="175" useWisMod="true">HealNova</Activate>
 		<Activate effect="Speedy" duration="5">ConditionEffectSelf</Activate>
 		<Activate effect="Berserk" duration="4">ConditionEffectSelf</Activate>
 		<Activate effect="Damaging" duration="8" range="4">ConditionEffectAura</Activate>
@@ -5949,7 +5955,7 @@
 		<Usable />
 		<HpCost>275</HpCost>
 		<Activate>Shoot</Activate>
-		<Cooldown>4</Cooldown>
+		<Cooldown>2</Cooldown>
 		<NumProjectiles>6</NumProjectiles>
 		<BagType>6</BagType>
 		<feedPower>1600</feedPower>

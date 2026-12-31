@@ -15,7 +15,7 @@ namespace RotfReborn.Social
         private readonly NearbyPlayers picker = new NearbyPlayers();
         private readonly List<NearbyPlayers.Candidate> candidates = new List<NearbyPlayers.Candidate>();
         private int updatedAt = int.MinValue;
-        /// <summary>Party.members_: up to six, locked ones first, then the nearest.</summary>
+        /// <summary>Party.members_: up to eight, locked ones first, then the nearest.</summary>
         internal List<Entity> Members { get; } = new List<Entity>();
 
         protected override void Init() { Ctx.Provide<ISocial>(this); Ctx.Provide(this); }
@@ -34,6 +34,11 @@ namespace RotfReborn.Social
         {
             var me = Ctx.World.Player; string guild = me?.Text(StatType.GuildName);
             return e != null && e != me && e.IsPlayer && !string.IsNullOrEmpty(guild) && e.Text(StatType.GuildName) == guild;
+        }
+        public bool Hidden(Entity e)
+        {
+            int list = Ctx.Get<IOptions>()?.Get("hideList", 0) ?? 0; if (list == 0 || e == null || !e.IsPlayer || Ctx.World.Player == null || e == Ctx.World.Player) return false;
+            return list == 1 ? !Locked(e) : list == 2 ? !GuildMate(e) : list == 3 ? !PartyMember(e) : list == 4 && !Locked(e) && !GuildMate(e) && !PartyMember(e);
         }
         public bool Teleport(Entity to) => Session?.TeleportTo(to) ?? false;
         public int TeleportWait => Session?.MsUntilTeleport ?? 0;
@@ -236,9 +241,9 @@ namespace RotfReborn.Social
         /// <summary>A tile with the portrait, the name, and the health as a line below it.</summary>
         public static void Modern(SocialSystem social, Entity e, Rect r, Color tint, bool over)
         {
-            if (!Ui.Repaint) return; float share = e.MaxHp > 0 ? Mathf.Clamp01(e.Hp / (float)e.MaxHp) : 1; bool known = social.Locked(e) || social.PartyMember(e) || social.GuildMate(e); Ui.Tile(r, 6, Ui.Ease(Ui.IdOf(r, 32), over)); var s = Ui.PortraitOf(e); if (!Ui.PortraitPicture(e, r.x + 14.5f, r.y + 14, 24) && s.Valid) Ui.IconWhole(s, r.x + 14, r.y + 14, 21);
-            uint ink = social.NameColor(e, Draw.White); if (ink == 0xFCDF00) ink = Ui.Ink; using (Ui.Clip(new Rect(r.x + 27, r.y, r.width - 30, r.height))) Ui.Text(r.x + 27, Ui.MiddleY(r.y + 11.5f, Ui.Fit(SocialSystem.NameOf(e), NameSize, r.width - 33), true), SocialSystem.NameOf(e), Ui.Fit(SocialSystem.NameOf(e), NameSize, r.width - 33), ink, true, Ui.Soft, alpha: known ? 1 : .86f);
-            var bar = new Rect(r.x + 29, r.yMax - 8, r.width - 35, 3); Ui.Panel(bar, 1.5f, 0, .6f, 0, .6f); bar.width *= share; uint c = tint.g < tint.r ? 0xFF7A70u : share < .35f ? 0xF0584Eu : share < .7f ? 0xF2B24Bu : 0x7FD673u; if (share > 0) Ui.Panel(bar, 1.5f, c, 1, c, .85f);
+            if (!Ui.Repaint) return; float share = e.MaxHp > 0 ? Mathf.Clamp01(e.Hp / (float)e.MaxHp) : 1; bool known = social.Locked(e) || social.PartyMember(e) || social.GuildMate(e); Ui.Tile(r, 6, Ui.Ease(Ui.IdOf(r, 32), over)); var s = Ui.PortraitOf(e); float k = r.height / 27.5f; if (!Ui.PortraitPicture(e, r.x + 14.5f, r.y + 14 * k, 24 * k) && s.Valid) Ui.IconWhole(s, r.x + 14, r.y + 14 * k, 21 * k);
+            uint ink = social.NameColor(e, Draw.White); if (ink == 0xFCDF00) ink = Ui.Ink; using (Ui.Clip(new Rect(r.x + 27, r.y, r.width - 30, r.height))) Ui.Text(r.x + 27, Ui.MiddleY(r.y + 11.5f * k, Ui.Fit(SocialSystem.NameOf(e), NameSize, r.width - 33), true), SocialSystem.NameOf(e), Ui.Fit(SocialSystem.NameOf(e), NameSize, r.width - 33), ink, true, Ui.Soft, alpha: known ? 1 : .86f);
+            var bar = new Rect(r.x + 29, r.yMax - 8 * k + (1 - k) * 3, r.width - 35, 3 * k); Ui.Panel(bar, 1.5f, 0, .6f, 0, .6f); bar.width *= share; uint c = tint.g < tint.r ? 0xFF7A70u : share < .35f ? 0xF0584Eu : share < .7f ? 0xF2B24Bu : 0x7FD673u; if (share > 0) Ui.Panel(bar, 1.5f, c, 1, c, .85f);
         }
 
         private static string LongText(Entity e)

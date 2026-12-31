@@ -111,13 +111,14 @@ namespace RotfReborn.WorldView
         // ---- arrows
 
         private sealed class Arrow { public Entity Who; public Vector2 At; public float Turn; public bool Shown, Over, IsQuest; public readonly List<Entity> More = new List<Entity>(); public int Size; public Picture Picture; public int PictureTurn = int.MinValue, PictureSize; public float PictureScale; }
-        private readonly Arrow[] arrows = { new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow { IsQuest = true } };
+        private readonly Arrow[] arrows = { new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow(), new Arrow { IsQuest = true } };
+        private const int Most = NearbyPlayers.Shown;
         private readonly List<ObjectView> members = new List<ObjectView>(); private int membersAt = int.MinValue; private int quest = -1, questAt; private float arrowScale = 1;
 
         /// <summary>map/Quest: a new quest shows 200 ms later.</summary>
         public void QuestCompleted(int now) => questAt = now + 200;
 
-        // objects/Party: the six nearest players within 50 tiles, locked ones first and from anywhere
+        // objects/Party: the eight nearest players within 50 tiles, locked ones first and from anywhere
         private void FindMembers(int now)
         {
             if (membersAt != int.MinValue && now < membersAt + 500) return;
@@ -129,7 +130,7 @@ namespace RotfReborn.WorldView
                 bool la = Social?.Locked(a.E) ?? false, lb = Social?.Locked(b.E) ?? false; if (la != lb) return la ? -1 : 1;
                 int c = Far(a).CompareTo(Far(b)); return c != 0 ? c : a.E.Id.CompareTo(b.E.Id);
             });
-            if (members.Count > 6) members.RemoveRange(6, members.Count - 6);
+            if (members.Count > Most) members.RemoveRange(Most, members.Count - Most);
         }
         private Comparison<ObjectView> nearest;
         private float Far(ObjectView v) { float x = v.E.X - objects.Player.E.X, y = v.E.Y - objects.Player.E.Y; return x * x + y * y; }
@@ -139,7 +140,7 @@ namespace RotfReborn.WorldView
         {
             if (objects.Player == null) return;
             FindMembers(now); arrowScale = Math.Min(cam.Width, cam.Height) / 600;
-            for (int i = 0; i < 6; i++)
+            for (int i = 0; i < Most; i++)
             {
                 var a = arrows[i];
                 if (!a.Over)
@@ -157,10 +158,10 @@ namespace RotfReborn.WorldView
                 }
                 Aim(a, mouse, panel); if (a.Shown) if (Ui.Modern) DrawArrow(a, 0x0E1014, 0x5FD08A); else DrawArrow(a, 0xFFFFFF, 0x3FC752);
             }
-            var q = arrows[6]; if (world.QuestId != quest) { if (quest == -1 && world.QuestId != -1) questAt = now + 200; quest = world.QuestId; }
+            var q = arrows[Most]; if (world.QuestId != quest) { if (quest == -1 && world.QuestId != -1) questAt = now + 200; quest = world.QuestId; }
             if (!q.Over) q.Who = now >= questAt && world.Entities.TryGetValue(quest, out var e) ? e : null;
             Aim(q, mouse, panel); if (q.Shown) { if (Ui.Modern) DrawArrow(q, 0x0E1014, 0xF08A3C); else DrawArrow(q, 0xF98441, 0xC52222); DrawQuestTip(q); }
-            for (int i = 0; i < 6; i++) if (arrows[i].Shown && arrows[i].Over) DrawPlayersTip(arrows[i]);
+            for (int i = 0; i < Most; i++) if (arrows[i].Shown && arrows[i].Over) DrawPlayersTip(arrows[i]);
         }
 
         // GameObjectArrow.draw
@@ -195,8 +196,8 @@ namespace RotfReborn.WorldView
         public bool Hovered(out Entity questObject, List<Entity> players)
         {
             questObject = null; players.Clear();
-            if (arrows[6].Shown && arrows[6].Over) questObject = arrows[6].Who;
-            for (int i = 0; i < 6; i++) if (arrows[i].Shown && arrows[i].Over) { players.Add(arrows[i].Who); players.AddRange(arrows[i].More); }
+            if (arrows[Most].Shown && arrows[Most].Over) questObject = arrows[Most].Who;
+            for (int i = 0; i < Most; i++) if (arrows[i].Shown && arrows[i].Over) { players.Add(arrows[i].Who); players.AddRange(arrows[i].More); }
             return questObject != null || players.Count > 0;
         }
 
